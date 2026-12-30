@@ -259,7 +259,12 @@ const GPU_WEAK = /\bGMA\b|Mobile Intel|Sandybridge|Ivybridge|Ironlake|Bay ?Trail
 /* Profil Minimale en vigueur au lancement (choisi, ou mode automatique sur une puce de GPU_WEAK ou en rendu logiciel) : ce qui ne se change qu'en
    recompilant tous les shaders se décide ici, une fois (ombres calculées coupées, pas de pré-passe, pas de gazon, tissus simulés comme sur téléphone).
    Le reste du profil (QUALITY.ultra) s'applique à chaud ; choisir ou quitter Minimale dans les Options propose de relancer le jeu (qualityBootCheck). */
-function ultraAtBoot(q) { return q === 'ultra' || (q === 'auto' && (GPU_SOFT || GPU_WEAK)); }
+/* Celulares: los de chip modesto arrancan en Mínima. Y se recuerda 14 días lo que el juego tuvo que bajar en este aparato
+   (dc_lento: 1 = de potente a Baja, 2 = a Mínima), para no volver a empezar lento. ?debil lo fuerza para probar. */
+const MOVIL_DEBIL = COARSE && (/Adreno \(TM\) (5\d\d|6[01]\d|70\d)\b|Mali-G(3\d|5\d)\b|PowerVR (Rogue )?G[EM]|PowerVR Rogue/i.test(GPU_NAME) || /[?&]debil\b/.test(location.search));
+const LENTO = (() => { if (!COARSE) return 0; try { const v = JSON.parse(localStorage.getItem('dc_lento') || 'null'); return v && Date.now() - v.t < 14 * 864e5 ? +v.n || 0 : 0; } catch (e) { return 0; } })();
+function lentoAprende(n) { if (!COARSE) return; try { const v = JSON.parse(localStorage.getItem('dc_lento') || 'null'); localStorage.setItem('dc_lento', JSON.stringify({ n: Math.max(n, v && Date.now() - v.t < 14 * 864e5 ? +v.n || 0 : 0), t: Date.now() })); } catch (e) { /* sin memoria */ } }
+function ultraAtBoot(q) { return q === 'ultra' || (q === 'auto' && (GPU_SOFT || GPU_WEAK || MOVIL_DEBIL || LENTO >= 2)); }
 const ULTRA = ultraAtBoot(gfxSet('quality'));
 const SHADOWS = (() => {
   const q = /[?&]ombres=([01])\b/.exec(location.search);
@@ -287,24 +292,25 @@ renderer.shadowMap.enabled = !NO_SHADOWS;
    grass    brins d'herbe des pelouses (02nb-gazon.js) : part des brins dessinés, portée (m), fin du gabarit détaillé (m) ;
    lean     profil allégé (Basse, Minimale) : textures réduites, ni relief par parallaxe ni paillettes, une seule cascade d'ombre avec les petits objets. */
 /* Celular potente (Snapdragon 8 y parecidos): perfil propio, más cercano al de un computador */
-const FUERTE = COARSE && !Settings.gfxSafe && (() => {
-  try { const gl = renderer.getContext(), e = gl.getExtension('WEBGL_debug_renderer_info'), n = String(gl.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : gl.RENDERER) || ''); return /Adreno \(TM\) (7[3-9]\d|8\d\d)|Immortalis|Mali-G7[1-9]\d|Xclipse 9\d\d/i.test(n) || /[?&]fuerte\b/.test(location.search); } catch (e) { return false; }
+const FUERTE = COARSE && !Settings.gfxSafe && !ULTRA && LENTO < 1 && (() => {
+  try { const gl = renderer.getContext(), e = gl.getExtension('WEBGL_debug_renderer_info'), n = String(gl.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : gl.RENDERER) || ''); return /Adreno \(TM\) (7[3-9]0|8[3-9]\d)\b|Immortalis|Mali-G7[12]5|Xclipse 9[4-9]\d/i.test(n) || /[?&]fuerte\b/.test(location.search); } catch (e) { return false; }
 })();
 // sin límite de 30 cuadros en un celular potente (una vez; luego manda lo que elija el jugador en Opciones)
+if (COARSE && !FUERTE && Settings.fuerteV) { Settings.fuerteV = 0; Settings.eco = true; saveSettings(); } // dejó de contarse como potente: vuelve el ahorro
 if (FUERTE && !Settings.fuerteV) { Settings.fuerteV = 1; Settings.eco = false; Settings.ecoAsk = false; saveSettings(); }
 const QUALITY = {
-  // celular potente: imagen nítida, texturas completas, bordes suaves, sombras finas y brillo; sin relieve por paralaje (programas pesados para el teléfono)
-  movil: { label: _t('Haute'), pr: 1.75, scaleMin: 0.6, msaa: 4, shadow: 1536, bloom: true, rays: false, lights: 0, lodPx: 130, detail: 60, scatter: 30, pom: [0, 0, 1, 0], grass: null },
+  // celular potente: imagen nítida, texturas completas, bordes suaves y sombras; sin relieve por paralaje (programas pesados para el teléfono)
+  movil: { label: _t('Haute'), pr: 1.45, scaleMin: 0.6, msaa: 2, shadow: 1024, bloom: false, rays: false, lights: 0, lodPx: 150, detail: 48, scatter: 24, pom: [0, 0, 1, 0], grass: null },
   high: { label: _t('Haute'), pr: 1.5, scaleMin: 0.6, msaa: 4, shadow: 2048, bloom: true, rays: true, lights: 4, lodPx: 110, detail: 90, scatter: 44, pom: [12, 10, 16, 1], grass: [1, 40, 14] },
   medium: { label: _t('Moyenne'), pr: 1.0, scaleMin: 0.6, msaa: 4, shadow: 1536, bloom: true, rays: true, lights: 4, lodPx: 140, detail: 70, scatter: 38, pom: [8, 6, 10, 0.85], grass: [0.8, 34, 11] },
   // palier réservé au mode automatique : sur les puces intégrées, l'anticrénelage 2x coûte nettement moins cher
   // en bande passante que le 4x et laisse une résolution plus haute, avant de devoir passer en Basse
   medium2: { label: _t('Moyenne allégée'), pr: 1.0, scaleMin: 0.65, msaa: 2, shadow: 1536, bloom: true, rays: true, lights: 3, lodPx: 150, detail: 60, scatter: 32, pom: [0, 0, 1, 0], grass: [0.65, 28, 9] },
-  low: { label: _t('Basse'), pr: GFX_SAFE ? 0.6 : COARSE ? 1.15 : 0.75, scaleMin: 0.6, msaa: 0, shadow: GFX_SAFE ? 512 : 1024, bloom: false, rays: false, lights: COARSE || GFX_SAFE ? 0 : 2, lodPx: 180, detail: 40, scatter: 24, pom: [0, 0, 1, 0], grass: [0.5, 22, 7], lean: true },
+  low: { label: _t('Basse'), pr: GFX_SAFE ? 0.6 : COARSE ? 1 : 0.75, scaleMin: 0.6, msaa: 0, shadow: GFX_SAFE ? 512 : 1024, bloom: false, rays: false, lights: COARSE || GFX_SAFE ? 0 : 2, lodPx: COARSE ? 210 : 180, detail: COARSE ? 32 : 40, scatter: COARSE ? 16 : 24, pom: [0, 0, 1, 0], grass: [0.5, 22, 7], lean: true },
   // pour les machines trop faibles pour Basse (Intel HD 3000, vieux téléphones) : en plus de Basse, sans éclairs de tir ni gazon, menus détails et
   // dispersion au sol plus proches, modèle détaillé des soldats de plus près, plancher de résolution plus bas ; lancé ainsi, sans ombres calculées
   // (le soleil garde son ombre, cuite dans l'éclairage), sans pré-passe, textures au tiers (ULTRA)
-  ultra: { label: _t('Minimale'), pr: GFX_SAFE ? 0.6 : 0.75, scaleMin: 0.5, msaa: 0, shadow: 512, bloom: false, rays: false, lights: 0, lodPx: 260, detail: 24, scatter: 14, pom: [0, 0, 1, 0], grass: null, lean: true },
+  ultra: { label: _t('Minimale'), pr: GFX_SAFE ? 0.6 : COARSE ? 0.9 : 0.75, scaleMin: 0.5, msaa: 0, shadow: 512, bloom: false, rays: false, lights: 0, lodPx: 260, detail: 24, scatter: 14, pom: [0, 0, 1, 0], grass: null, lean: true },
 };
 /* Échelle du mode automatique, du plus beau au plus léger : [profil, plus petit et plus grand facteur de résolution].
    On renonce d'abord à ce qui se voit le moins (anticrénelage 4x puis 2x) ; la résolution ne descend qu'ensuite, par
@@ -313,7 +319,7 @@ const QUALITY = {
    montant, en bas). Le mode automatique part du profil de la carte graphique, à la résolution 1 (plus si le temps GPU
    mesuré le permet, jusqu'à la densité de l'écran), et ne remonte jamais au-dessus. Un profil fixe ne fait varier que
    sa résolution (1 à scaleMin). Changer de résolution ne recrée rien (RS) ; changer de profil recrée les cibles. */
-const AUTO_LADDER = FUERTE ? [['movil', 0.6, 1], ['low', 0.7, 1], ['ultra', 0.5, 0.7]] : [['high', 0.8, 1], ['medium', 1, 1], ['medium2', 0.7, 1], ['low', 0.7, 1], ['ultra', 0.5, 0.7]];
+const AUTO_LADDER = FUERTE ? [['movil', 0.6, 1], ['low', 0.7, 1], ['ultra', 0.5, COARSE ? 0.85 : 0.7]] : [['high', 0.8, 1], ['medium', 1, 1], ['medium2', 0.7, 1], ['low', 0.7, 1], ['ultra', 0.5, COARSE ? 0.85 : 0.7]];
 /* Profil de départ en mode automatique : carte graphique dédiée → Haute, puce intégrée (Intel Iris/UHD,
    Radeon intégrées, Apple M) → Moyenne, téléphone → Basse, rendu logiciel et puce trop faible (GPU_WEAK) → Minimale.
    La résolution dynamique fait le reste. */
@@ -338,7 +344,7 @@ function resolveQuality() {
   return RQ.q;
 }
 /* Nouveau réglage de qualité : le mode automatique repart de son échelon de départ */
-function qualityReset() { RQ.rung = -1; RQ.scale = 1; applyQuality(); }
+function qualityReset() { try { localStorage.removeItem('dc_lento'); } catch (e) { /* sin memoria */ } RQ.rung = -1; RQ.scale = 1; applyQuality(); }
 resolveQuality();
 /* Pas de pré-passe de profondeur sur téléphone ni en mode économique : les puces mobiles à rendu par tuiles écartent déjà les surfaces cachées (la pré-passe
    n'y gagne rien) et son hypothèse, la même surface calculée par deux programmes donne la même profondeur, n'y tient pas toujours (mondes noirs) */
@@ -1354,7 +1360,7 @@ const HF = { k: 1 };
 function hfUpdate(fps) { HF.k = fps > (HF.k >= 3 ? 290 : 340) ? 3 : fps > (HF.k >= 2 ? 150 : 175) ? 2 : 1; }
 /* ring : les 256 derniers intervalles entre deux images (hors chargement et onglet masqué) ; la médiane des images par seconde cache les images lentes
    isolées, que le joueur ressent comme des à-coups : worst et low1 (le 1 % le plus lent) les montrent (dynStat) */
-const DYN = { win: [], cpu: 0, gpu: 0, good: 0, need: 4, lastUp: -1e9, slow: 0, lagN: 0, stat: { fps: 0, ms: 0, worst: 0, worstC: 0, low1: 0 }, ring: new Float32Array(256), ringC: new Float32Array(256), tmp: new Float32Array(256), ri: 0 };
+const DYN = { win: [], cpu: 0, gpu: 0, good: 0, need: 4, lastUp: -1e9, slow: 0, racha: 0, lagN: 0, stat: { fps: 0, ms: 0, worst: 0, worstC: 0, low1: 0 }, ring: new Float32Array(256), ringC: new Float32Array(256), tmp: new Float32Array(256), ri: 0 };
 function dynStat() {
   const r = DYN.ring, t = DYN.tmp, n = Math.min(DYN.ri, 256); if (n < 30) return DYN.stat;
   let w = 0; for (let i = 0; i < n; i++) { t[i] = r[i]; if (r[i] > r[w]) w = i; }
@@ -1465,12 +1471,14 @@ function stepQuality(dir, step = 0.05) {
   if (r < RQ.rungMin || r >= AUTO_LADDER.length || (dir > 0 && RQ.scale < hi)) return false;
   if (dir < 0 ? DYN.slow < 2 : DYN.good < DYN.need * 2) return 'wait';
   RQ.rung = r; RQ.scale = AUTO_LADDER[r][dir < 0 ? 2 : 1]; resolveQuality(); applyQuality();
+  if (dir < 0) lentoAprende(RQ.tier === 'ultra' ? 2 : 1);
   return true;
 }
 /* Pas de descente : proportionnel au temps GPU mesuré quand il dépasse le budget (le coût suit le nombre de pixels, le carré de l'échelle ;
    visé : 75 % du budget), de 5 à 20 % ; sans mesure, 10 % pour des images très en retard, 5 % sinon */
 function dynDown(med) {
   const b = frameBudget();
+  if (COARSE) return DYN.racha < 2 ? 0.1 : DYN.cpu > med * 0.7 ? 1 : med > b * 1.8 ? 0.3 : med > b * 1.3 ? 0.2 : 0.1; // celular: un tropiezo suelto baja poco; lentitud sostenida, rápido (sin tiempo de GPU medido); si se ahoga el procesador, directo al nivel siguiente
   if (DYN.gpu > b * 0.85) return clamp(RQ.scale * (1 - Math.sqrt((b * 0.75) / DYN.gpu)), 0.05, 0.2);
   return med > b * 1.4 ? 0.1 : 0.05;
 }
@@ -1490,7 +1498,7 @@ function updateDynRes(now, intervalMs, cpuMs) {
   const slow = med > budget * 1.12 || p90 > budget * 1.6 || gpuHot;
   // le GPU n'est le goulot que si son temps mesuré explique l'essentiel de l'intervalle entre deux images : à 20 images par seconde pour 14 ms de GPU,
   // baisser la qualité n'y changerait rien
-  const gpuBound = DYN.gpu ? DYN.gpu > budget * 0.8 && DYN.gpu > med * 0.55 : DYN.cpu < med * 0.7;
+  const gpuBound = DYN.gpu ? DYN.gpu > budget * 0.8 && DYN.gpu > med * 0.55 : COARSE || DYN.cpu < med * 0.7; // en celular bajar de nivel también alivia al procesador (menos objetos)
   // barrières signalées en retard : la file courte saute plus d'une image sur quatre et la cadence tombe loin sous ce que le GPU tiendrait
   const skipped = LAG.n - DYN.lagN; DYN.lagN = LAG.n;
   LAG.bad = LAG.on && skipped > 2 ? LAG.bad + 1 : 0;
@@ -1504,11 +1512,11 @@ function updateDynRes(now, intervalMs, cpuMs) {
   const onTime = med <= budget * 1.04 && p90 < budget * 1.25;
   const roomy = onTime && (!DYN.gpu || DYN.gpu < budget * 0.6);
   if (slow && (gpuBound || RQ.scale > 1)) {
-    DYN.good = 0; DYN.slow++;
+    DYN.good = 0; DYN.slow++; DYN.racha++;
     if (now - DYN.lastUp < 3000) DYN.need = Math.min(DYN.need * 2, 96); // la remontée précédente était de trop
     if (stepQuality(-1, dynDown(med)) === true) DYN.slow = 0;
   } else if (roomy) {
-    DYN.slow = 0;
+    DYN.slow = 0; DYN.racha = 0;
     if (++DYN.good >= DYN.need) { const r = stepQuality(1); if (r !== 'wait') DYN.good = 0; if (r === true) DYN.lastUp = now; }
   } else { DYN.slow = 0; DYN.good = Math.max(0, DYN.good - 1); }
 }

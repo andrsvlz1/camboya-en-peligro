@@ -118,10 +118,14 @@ function j2Mallas() {
 }
 /* Matas y árboles del barrio: copias por celdas de 24 m, ocultas de lejos las pequeñas */
 function j2Plantas() {
-  const CEL = 40; J2.matas = [];
+  J2.matas = [];
   for (const v of J2.bin.v) {
+    // pocas copias livianas: celdas grandes (menos órdenes de dibujo); muchas: celdas de 40 m, que se ocultan mejor
+    const peso = v.k * (v.liso.length + v.foto.length) / 3, CEL = peso < 7e4 ? 160 : peso < 2e5 ? 80 : 40;
     const chica = v.es === 'v' && v.p.reduce((a, y, i) => (i % 3 === 1 ? Math.max(a, y) : a), 0) < 0.75, cel = new Map();
     for (let k = 0; k < v.k; k++) { const c = Math.floor(v.m[k * 9] / CEL) + ',' + Math.floor(v.m[k * 9 + 2] / CEL); if (!cel.has(c)) cel.set(c, []); cel.get(c).push(k); }
+    // orden revuelto (siempre igual): al dibujar solo una parte de la celda, se aclara parejo
+    for (const L of cel.values()) for (let i = L.length - 1, r = 7919; i > 0; i--) { r = (r * 48271) % 2147483647; const k = r % (i + 1), t = L[i]; L[i] = L[k]; L[k] = t; }
     for (const [I, foto] of [[v.liso, false], [v.foto, true]]) {
       if (!I.length) continue; const G = new GeoBuf(v.n, I.length);
       for (let i = 0; i < v.n; i++) G.vert(v.p[i * 3], v.p[i * 3 + 1], v.p[i * 3 + 2], v.no[i * 3], v.no[i * 3 + 1], v.no[i * 3 + 2], v.u ? v.u[i * 2] : 0, v.u ? v.u[i * 2 + 1] : 0, foto ? 1 : v.c[i * 3], foto ? 1 : v.c[i * 3 + 1], foto ? 1 : v.c[i * 3 + 2], 1);
@@ -132,12 +136,21 @@ function j2Plantas() {
         const o = new THREE.InstancedMesh(g, mat, L.length); let y0 = 1e9, y1 = -1e9;
         L.forEach((k, i) => { const a = k * 9; q.setFromAxisAngle(Y, v.m[a + 3]); m4.compose(new V3(v.m[a], v.m[a + 1], v.m[a + 2]), q, new V3(v.m[a + 4], v.m[a + 5], v.m[a + 4])); o.setMatrixAt(i, m4); o.setColorAt(i, co.setRGB(Math.min(1.3, v.m[a + 6]), Math.min(1.3, v.m[a + 7]), Math.min(1.3, v.m[a + 8]))); y0 = Math.min(y0, v.m[a + 1]); y1 = Math.max(y1, v.m[a + 1]); });
         const [i, j] = c.split(',').map(Number), s = new THREE.Sphere(new V3((i + 0.5) * CEL, (y0 + y1) / 2 + 3, (j + 0.5) * CEL), CEL * 0.75 + (y1 - y0) / 2 + 6); g.boundingSphere = s;
-        o.castShadow = v.es === 'a'; o.receiveShadow = true; o.matrixAutoUpdate = false; o.name = 'map:mata'; o.userData.noPrepass = true; mapAdd(o); if (v.es === 'v') J2.matas.push([o, s, chica ? 26 : 62]);
+        o.castShadow = v.es === 'a'; o.receiveShadow = true; o.matrixAutoUpdate = false; o.name = 'map:mata'; o.userData.noPrepass = true; mapAdd(o); J2.matas.push([o, s, v.es === 'v' ? (chica ? 26 : 62) : 0, L.length]);
       }
     }
   }
 }
-function j2Vista() { const p = camera.position; if (J2.matas) for (const [o, s, d] of J2.matas) o.visible = p.distanceTo(s.center) - s.radius < d; }
+/* Vegetación según la calidad: [alcance de las matas, parte que queda al fondo, parte de los árboles que queda lejos]. Los árboles nunca desaparecen del todo */
+const J2_VERDE = { ultra: [0.42, 0.2, 0.4], low: [0.62, 0.35, 0.55], movil: [0.85, 0.6, 0.8] };
+function j2Vista() {
+  if (!J2.matas) return; const p = camera.position, V = J2_VERDE[RQ.tier];
+  for (const [o, s, d, n] of J2.matas) {
+    const e = p.distanceTo(s.center) - s.radius;
+    if (d) o.visible = e < d * (V ? V[0] : 1);
+    if (V) o.count = Math.max(1, Math.ceil(n * (d ? lerp(1, V[1], clamp(e / (d * V[0]), 0, 1)) : lerp(1, V[2], clamp((e - 15) / 45, 0, 1))))); else if (o.count !== n) o.count = n;
+  }
+}
 /* Choques de lo construido fuera de las casas (peldaños altos, muros bajos, antejardines y rejas): vienen calculados (juan23/empaca.py) */
 function j2Choques() { const c = J2.bin.ch; for (let i = 0; i < c.length; i += 6) DECOR.T.col({ x0: c[i], x1: c[i + 1], z0: c[i + 2], z1: c[i + 3], y0: c[i + 4], y1: c[i + 5] }, 'concrete', false, false); return c.length / 6; }
 function juan23Level() {
