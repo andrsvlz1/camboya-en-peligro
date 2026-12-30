@@ -1,0 +1,929 @@
+{
+ "nombre": "Carrera 99cc",
+ "zona": "juan23",
+ "largo": 137,
+ "puntos": [
+  {
+   "n": 1,
+   "s": 4.0,
+   "x": -77.2,
+   "z": 149.7,
+   "rumbo": 70,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264294,-75.614341&heading=340&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264294,-75.614341&heading=160&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264294,-75.614341&heading=70&pitch=8&fov=90"
+  },
+  {
+   "n": 2,
+   "s": 13.0,
+   "x": -68.8,
+   "z": 146.6,
+   "rumbo": 70,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264321,-75.614264&heading=340&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264321,-75.614264&heading=160&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264321,-75.614264&heading=70&pitch=8&fov=90"
+  },
+  {
+   "n": 3,
+   "s": 22.0,
+   "x": -60.3,
+   "z": 143.6,
+   "rumbo": 60,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264349,-75.614187&heading=330&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264349,-75.614187&heading=150&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264349,-75.614187&heading=60&pitch=8&fov=90"
+  },
+  {
+   "n": 4,
+   "s": 31.0,
+   "x": -52.8,
+   "z": 138.6,
+   "rumbo": 56,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264394,-75.614120&heading=326&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264394,-75.614120&heading=146&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264394,-75.614120&heading=56&pitch=8&fov=90"
+  },
+  {
+   "n": 5,
+   "s": 40.0,
+   "x": -45.5,
+   "z": 133.4,
+   "rumbo": 39,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264441,-75.614054&heading=309&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264441,-75.614054&heading=129&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264441,-75.614054&heading=39&pitch=8&fov=90"
+  },
+  {
+   "n": 6,
+   "s": 49.0,
+   "x": -40.9,
+   "z": 125.7,
+   "rumbo": 22,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264511,-75.614012&heading=292&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264511,-75.614012&heading=112&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264511,-75.614012&heading=22&pitch=8&fov=90"
+  },
+  {
+   "n": 7,
+   "s": 58.0,
+   "x": -41.1,
+   "z": 116.8,
+   "rumbo": 356,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264591,-75.614014&heading=266&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264591,-75.614014&heading=86&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264591,-75.614014&heading=356&pitch=8&fov=90"
+  },
+  {
+   "n": 8,
+   "s": 67.0,
+   "x": -41.8,
+   "z": 107.9,
+   "rumbo": 356,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264672,-75.614020&heading=266&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264672,-75.614020&heading=86&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264672,-75.614020&heading=356&pitch=8&fov=90"
+  },
+  {
+   "n": 9,
+   "s": 76.0,
+   "x": -43.8,
+   "z": 99.1,
+   "rumbo": 343,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264751,-75.614038&heading=253&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264751,-75.614038&heading=73&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264751,-75.614038&heading=343&pitch=8&fov=90"
+  },
+  {
+   "n": 10,
+   "s": 85.0,
+   "x": -46.4,
+   "z": 90.5,
+   "rumbo": 345,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264829,-75.614062&heading=255&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264829,-75.614062&heading=75&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264829,-75.614062&heading=345&pitch=8&fov=90"
+  },
+  {
+   "n": 11,
+   "s": 94.0,
+   "x": -48.6,
+   "z": 81.8,
+   "rumbo": 346,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264908,-75.614082&heading=256&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264908,-75.614082&heading=76&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264908,-75.614082&heading=346&pitch=8&fov=90"
+  },
+  {
+   "n": 12,
+   "s": 103.0,
+   "x": -50.6,
+   "z": 73.0,
+   "rumbo": 348,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264987,-75.614100&heading=258&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264987,-75.614100&heading=78&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.264987,-75.614100&heading=348&pitch=8&fov=90"
+  },
+  {
+   "n": 13,
+   "s": 112.0,
+   "x": -52.5,
+   "z": 64.2,
+   "rumbo": 348,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.265067,-75.614117&heading=258&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.265067,-75.614117&heading=78&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.265067,-75.614117&heading=348&pitch=8&fov=90"
+  },
+  {
+   "n": 14,
+   "s": 121.0,
+   "x": -53.8,
+   "z": 55.3,
+   "rumbo": 353,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.265147,-75.614129&heading=263&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.265147,-75.614129&heading=83&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.265147,-75.614129&heading=353&pitch=8&fov=90"
+  },
+  {
+   "n": 15,
+   "s": 130.0,
+   "x": -54.8,
+   "z": 46.4,
+   "rumbo": 353,
+   "izq": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.265228,-75.614138&heading=263&pitch=8&fov=90",
+   "der": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.265228,-75.614138&heading=83&pitch=8&fov=90",
+   "frente": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=6.265228,-75.614138&heading=353&pitch=8&fov=90"
+  }
+ ],
+ "casas": [
+  {
+   "casa": 6504,
+   "c": [
+    -89.2,
+    155.3
+   ],
+   "lado": "der",
+   "s": 0.0,
+   "a_la_via": 6.9,
+   "frente_m": 7.5,
+   "alto": 5.7,
+   "pisos": 2,
+   "piso_m": 3.0,
+   "p": [
+    -86.9,
+    154.55
+   ],
+   "techo": "zinc",
+   "vanos": 6,
+   "estado": "copiada",
+   "n": 1
+  },
+  {
+   "casa": 6595,
+   "c": [
+    -88.7,
+    164.4
+   ],
+   "lado": "der",
+   "s": 0.0,
+   "a_la_via": 9.9,
+   "frente_m": 3.8,
+   "alto": 3.1,
+   "pisos": 1,
+   "piso_m": 3.2,
+   "p": [
+    -85.19,
+    159.93
+   ],
+   "techo": "zinc",
+   "vanos": 3,
+   "estado": "copiada",
+   "n": 2
+  },
+  {
+   "casa": 6810,
+   "c": [
+    -70.5,
+    157.3
+   ],
+   "lado": "der",
+   "s": 6.9,
+   "a_la_via": 4.1,
+   "frente_m": 10.1,
+   "alto": 6.7,
+   "pisos": 2,
+   "piso_m": 3.35,
+   "p": [
+    -73.1,
+    152.54
+   ],
+   "techo": "zinc",
+   "vanos": 7,
+   "estado": "copiada",
+   "n": 3
+  },
+  {
+   "casa": 6808,
+   "c": [
+    -62.6,
+    154.4
+   ],
+   "lado": "der",
+   "s": 15.1,
+   "a_la_via": 3.8,
+   "frente_m": 6.3,
+   "alto": 6.6,
+   "pisos": 2,
+   "piso_m": 3.2,
+   "p": [
+    -65.45,
+    149.53
+   ],
+   "techo": "zinc",
+   "vanos": 8,
+   "estado": "copiada",
+   "n": 4
+  },
+  {
+   "casa": 6809,
+   "c": [
+    -53.7,
+    150.5
+   ],
+   "lado": "der",
+   "s": 26.6,
+   "a_la_via": 4.7,
+   "frente_m": 6.7,
+   "alto": 2.4,
+   "pisos": 2,
+   "piso_m": 2.05,
+   "p": [
+    -53.83,
+    144.99
+   ],
+   "techo": "zinc",
+   "vanos": 1,
+   "estado": "copiada",
+   "n": 5
+  },
+  {
+   "casa": 6511,
+   "c": [
+    -30.9,
+    117.9
+   ],
+   "lado": "der",
+   "s": 56.2,
+   "a_la_via": 3.2,
+   "frente_m": 3.4,
+   "alto": 3.1,
+   "pisos": 1,
+   "piso_m": 2.7,
+   "p": [
+    -37.73,
+    118.42
+   ],
+   "techo": "zinc",
+   "vanos": 1,
+   "estado": "copiada",
+   "n": 6
+  },
+  {
+   "casa": 6514,
+   "c": [
+    -28.6,
+    109.1
+   ],
+   "lado": "der",
+   "s": 62.1,
+   "a_la_via": 3.7,
+   "frente_m": 4.9,
+   "alto": 3.8,
+   "pisos": 1,
+   "piso_m": 2.3,
+   "p": [
+    -37.72,
+    112.5
+   ],
+   "techo": "zinc",
+   "vanos": 4,
+   "estado": "color",
+   "n": 7
+  },
+  {
+   "casa": 6465,
+   "c": [
+    -33.9,
+    97.0
+   ],
+   "lado": "der",
+   "s": 74.8,
+   "a_la_via": 3.5,
+   "frente_m": 6.6,
+   "alto": 6.5,
+   "pisos": 2,
+   "piso_m": 2.8,
+   "p": [
+    -40.05,
+    99.26
+   ],
+   "techo": "zinc",
+   "vanos": 5,
+   "estado": "copiada",
+   "n": 8
+  },
+  {
+   "casa": 6467,
+   "c": [
+    -37.8,
+    91.1
+   ],
+   "lado": "der",
+   "s": 82.0,
+   "a_la_via": 3.9,
+   "frente_m": 5.4,
+   "alto": 6.7,
+   "pisos": 2,
+   "piso_m": 2.8,
+   "p": [
+    -41.79,
+    92.22
+   ],
+   "techo": "teja",
+   "vanos": 5,
+   "estado": "copiada",
+   "n": 9
+  },
+  {
+   "casa": 6516,
+   "c": [
+    -34.6,
+    84.7
+   ],
+   "lado": "der",
+   "s": 87.6,
+   "a_la_via": 4.1,
+   "frente_m": 5.5,
+   "alto": 3.4,
+   "pisos": 1,
+   "piso_m": 2.9,
+   "p": [
+    -43.04,
+    86.95
+   ],
+   "techo": "zinc",
+   "vanos": 2,
+   "estado": "copiada",
+   "n": 10
+  },
+  {
+   "casa": 6463,
+   "c": [
+    -36.2,
+    78.6
+   ],
+   "lado": "der",
+   "s": 93.7,
+   "a_la_via": 4.1,
+   "frente_m": 6.6,
+   "alto": 2.3,
+   "pisos": 1,
+   "piso_m": 2.8,
+   "p": [
+    -44.47,
+    81.04
+   ],
+   "techo": "zinc",
+   "vanos": 2,
+   "estado": "copiada",
+   "n": 11
+  },
+  {
+   "casa": 6672,
+   "c": [
+    -37.3,
+    71.9
+   ],
+   "lado": "der",
+   "s": 100.4,
+   "a_la_via": 5.8,
+   "frente_m": 6.5,
+   "alto": 3.3,
+   "pisos": 1,
+   "piso_m": 2.8,
+   "p": [
+    -44.42,
+    74.31
+   ],
+   "techo": "zinc",
+   "vanos": 4,
+   "estado": "copiada",
+   "n": 12
+  },
+  {
+   "casa": 6668,
+   "c": [
+    -37.9,
+    65.3
+   ],
+   "lado": "der",
+   "s": 107.3,
+   "a_la_via": 7.4,
+   "frente_m": 6.5,
+   "alto": 2.8,
+   "pisos": 1,
+   "piso_m": 2.9,
+   "p": [
+    -44.26,
+    67.27
+   ],
+   "techo": "zinc",
+   "vanos": 2,
+   "estado": "copiada",
+   "n": 13
+  },
+  {
+   "casa": 6679,
+   "c": [
+    -41.4,
+    59.3
+   ],
+   "lado": "der",
+   "s": 112.1,
+   "a_la_via": 3.4,
+   "frente_m": 3.9,
+   "alto": 6.2,
+   "pisos": 2,
+   "piso_m": 2.9,
+   "p": [
+    -49.25,
+    63.42
+   ],
+   "techo": "zinc",
+   "vanos": 4,
+   "estado": "copiada",
+   "n": 14
+  },
+  {
+   "casa": 6774,
+   "c": [
+    -42.7,
+    53.2
+   ],
+   "lado": "der",
+   "s": 121.0,
+   "a_la_via": 4.0,
+   "frente_m": 6.4,
+   "alto": 3.0,
+   "pisos": 1,
+   "piso_m": 3.0,
+   "p": [
+    -49.78,
+    54.82
+   ],
+   "techo": "zinc",
+   "vanos": 3,
+   "estado": "copiada",
+   "n": 15
+  },
+  {
+   "casa": 21672,
+   "c": [
+    -44.5,
+    47.2
+   ],
+   "lado": "der",
+   "s": 127.3,
+   "a_la_via": 3.3,
+   "frente_m": 5.4,
+   "alto": 2.6,
+   "pisos": 1,
+   "piso_m": 2.8,
+   "p": [
+    -51.25,
+    48.7
+   ],
+   "techo": "zinc",
+   "vanos": 1,
+   "estado": "copiada",
+   "n": 16
+  },
+  {
+   "casa": 6768,
+   "c": [
+    -45.0,
+    40.1
+   ],
+   "lado": "der",
+   "s": 132.8,
+   "a_la_via": 4.4,
+   "frente_m": 6.6,
+   "alto": 6.0,
+   "pisos": 2,
+   "piso_m": 3.0,
+   "p": [
+    -51.45,
+    42.1
+   ],
+   "techo": "zinc",
+   "vanos": 6,
+   "estado": "copiada",
+   "n": 17
+  },
+  {
+   "casa": 6501,
+   "c": [
+    -90.3,
+    149.0
+   ],
+   "lado": "izq",
+   "s": 0.0,
+   "a_la_via": 7.6,
+   "frente_m": 5.0,
+   "alto": 5.3,
+   "pisos": 2,
+   "piso_m": 2.6,
+   "p": [
+    -88.1,
+    148.32
+   ],
+   "techo": "zinc",
+   "vanos": 5,
+   "estado": "copiada",
+   "n": 18
+  },
+  {
+   "casa": 6850,
+   "c": [
+    -75.6,
+    138.1
+   ],
+   "lado": "izq",
+   "s": 11.4,
+   "a_la_via": 5.9,
+   "frente_m": 4.3,
+   "alto": 5.3,
+   "pisos": 2,
+   "piso_m": 2.7,
+   "p": [
+    -72.26,
+    141.56
+   ],
+   "techo": "losa",
+   "vanos": 4,
+   "estado": "copiada",
+   "n": 19
+  },
+  {
+   "casa": 6858,
+   "c": [
+    -57.1,
+    130.4
+   ],
+   "lado": "izq",
+   "s": 28.4,
+   "a_la_via": 2.9,
+   "frente_m": 8.4,
+   "alto": 9.5,
+   "pisos": 3,
+   "piso_m": 2.66,
+   "p": [
+    -56.59,
+    137.72
+   ],
+   "techo": "zinc",
+   "vanos": 8,
+   "estado": "copiada",
+   "n": 20
+  },
+  {
+   "casa": 6824,
+   "c": [
+    -48.2,
+    122.3
+   ],
+   "lado": "izq",
+   "s": 47.3,
+   "a_la_via": 5.4,
+   "frente_m": 6.7,
+   "alto": 6.6,
+   "pisos": 2,
+   "piso_m": 3.4,
+   "p": [
+    -46.48,
+    124.66
+   ],
+   "techo": "losa",
+   "vanos": 6,
+   "estado": "copiada",
+   "n": 21
+  },
+  {
+   "casa": 6861,
+   "c": [
+    -52.4,
+    114.8
+   ],
+   "lado": "izq",
+   "s": 61.8,
+   "a_la_via": 7.1,
+   "frente_m": 3.5,
+   "alto": 4.9,
+   "pisos": 2,
+   "piso_m": 3.05,
+   "p": [
+    -48.51,
+    113.53
+   ],
+   "techo": "zinc",
+   "vanos": 0,
+   "estado": "copiada",
+   "n": 22
+  },
+  {
+   "casa": 6862,
+   "c": [
+    -48.2,
+    115.7
+   ],
+   "lado": "izq",
+   "s": 61.9,
+   "a_la_via": 5.3,
+   "frente_m": 4.3,
+   "alto": 6.0,
+   "pisos": 2,
+   "piso_m": 2.9,
+   "p": [
+    -46.64,
+    113.35
+   ],
+   "techo": "zinc",
+   "vanos": 6,
+   "estado": "copiada",
+   "n": 23
+  },
+  {
+   "casa": 6854,
+   "c": [
+    -53.6,
+    110.1
+   ],
+   "lado": "izq",
+   "s": 65.5,
+   "a_la_via": 6.1,
+   "frente_m": 3.2,
+   "alto": 6.2,
+   "pisos": 2,
+   "piso_m": 2.9,
+   "p": [
+    -47.8,
+    109.77
+   ],
+   "techo": "teja",
+   "vanos": 4,
+   "estado": "copiada",
+   "n": 24
+  },
+  {
+   "casa": 6859,
+   "c": [
+    -57.4,
+    104.7
+   ],
+   "lado": "izq",
+   "s": 74.7,
+   "a_la_via": 7.1,
+   "frente_m": 6.2,
+   "alto": 5.7,
+   "pisos": 2,
+   "piso_m": 2.8,
+   "p": [
+    -50.23,
+    102.41
+   ],
+   "techo": "zinc",
+   "vanos": 7,
+   "estado": "copiada",
+   "n": 25
+  },
+  {
+   "casa": 6825,
+   "c": [
+    -54.6,
+    97.8
+   ],
+   "lado": "izq",
+   "s": 80.1,
+   "a_la_via": 7.3,
+   "frente_m": 4.6,
+   "alto": 5.7,
+   "pisos": 2,
+   "piso_m": 2.7,
+   "p": [
+    -51.91,
+    97.24
+   ],
+   "techo": "zinc",
+   "vanos": 5,
+   "estado": "copiada",
+   "n": 26
+  },
+  {
+   "casa": 21475,
+   "c": [
+    -58.0,
+    91.6
+   ],
+   "lado": "izq",
+   "s": 86.8,
+   "a_la_via": 7.3,
+   "frente_m": 6.0,
+   "alto": 8.6,
+   "pisos": 3,
+   "piso_m": 2.87,
+   "p": [
+    -53.85,
+    90.5
+   ],
+   "techo": "zinc",
+   "vanos": 11,
+   "estado": "copiada",
+   "n": 27
+  },
+  {
+   "casa": 6866,
+   "c": [
+    -60.4,
+    83.7
+   ],
+   "lado": "izq",
+   "s": 93.7,
+   "a_la_via": 7.0,
+   "frente_m": 6.3,
+   "alto": 5.5,
+   "pisos": 2,
+   "piso_m": 2.7,
+   "p": [
+    -55.27,
+    83.75
+   ],
+   "techo": "zinc",
+   "vanos": 4,
+   "estado": "copiada",
+   "n": 28
+  },
+  {
+   "casa": 6855,
+   "c": [
+    -61.9,
+    79.4
+   ],
+   "lado": "izq",
+   "s": 101.8,
+   "a_la_via": 7.3,
+   "frente_m": 2.5,
+   "alto": 5.5,
+   "pisos": 2,
+   "piso_m": 2.7,
+   "p": [
+    -57.52,
+    75.7
+   ],
+   "techo": "zinc",
+   "vanos": 3,
+   "estado": "copiada",
+   "n": 29
+  },
+  {
+   "casa": 6851,
+   "c": [
+    -63.1,
+    72.5
+   ],
+   "lado": "izq",
+   "s": 106.3,
+   "a_la_via": 7.5,
+   "frente_m": 6.5,
+   "alto": 5.4,
+   "pisos": 2,
+   "piso_m": 2.7,
+   "p": [
+    -58.64,
+    71.33
+   ],
+   "techo": "zinc",
+   "vanos": 5,
+   "estado": "copiada",
+   "n": 30
+  },
+  {
+   "casa": 6829,
+   "c": [
+    -66.6,
+    67.1
+   ],
+   "lado": "izq",
+   "s": 111.1,
+   "a_la_via": 7.7,
+   "frente_m": 3.0,
+   "alto": 3.1,
+   "pisos": 1,
+   "piso_m": 2.8,
+   "p": [
+    -59.86,
+    66.74
+   ],
+   "techo": "zinc",
+   "vanos": 3,
+   "estado": "copiada",
+   "n": 31
+  },
+  {
+   "casa": 6867,
+   "c": [
+    -63.3,
+    59.7
+   ],
+   "lado": "izq",
+   "s": 118.1,
+   "a_la_via": 7.8,
+   "frente_m": 6.5,
+   "alto": 5.6,
+   "pisos": 2,
+   "piso_m": 2.8,
+   "p": [
+    -61.23,
+    59.11
+   ],
+   "techo": "zinc",
+   "vanos": 4,
+   "estado": "copiada",
+   "n": 32
+  },
+  {
+   "casa": 6835,
+   "c": [
+    -65.5,
+    53.7
+   ],
+   "lado": "izq",
+   "s": 124.5,
+   "a_la_via": 8.9,
+   "frente_m": 6.4,
+   "alto": 6.2,
+   "pisos": 2,
+   "piso_m": 3.1,
+   "p": [
+    -63.04,
+    52.91
+   ],
+   "techo": "teja",
+   "vanos": 7,
+   "estado": "copiada",
+   "n": 33
+  },
+  {
+   "casa": 6767,
+   "c": [
+    -46.3,
+    34.2
+   ],
+   "lado": "izq",
+   "s": 136.8,
+   "a_la_via": 6.7,
+   "frente_m": 6.2,
+   "alto": 3.2,
+   "pisos": 1,
+   "piso_m": 3.3,
+   "p": [
+    -51.86,
+    35.64
+   ],
+   "techo": "zinc",
+   "vanos": 2,
+   "estado": "copiada",
+   "n": 34
+  },
+  {
+   "casa": 6772,
+   "c": [
+    -48.0,
+    26.3
+   ],
+   "lado": "izq",
+   "s": 136.8,
+   "a_la_via": 10.4,
+   "frente_m": 4.5,
+   "alto": 3.6,
+   "pisos": 2,
+   "piso_m": 2.8,
+   "p": [
+    -52.94,
+    30.44
+   ],
+   "techo": "zinc",
+   "vanos": 3,
+   "estado": "copiada",
+   "n": 35
+  }
+ ]
+}

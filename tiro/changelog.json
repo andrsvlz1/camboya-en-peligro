@@ -1,0 +1,28 @@
+[
+ {
+  "version": "1.0.1",
+  "date": "2026-12-29",
+  "changes": [
+   {
+    "t": "new",
+    "x": "Barrio Juan XXIII con ocho sectores para escoger, y las casas de la Carrera 99cc.",
+    "x_en": "Barrio Juan XXIII con ocho sectores para escoger, y las casas de la Carrera 99cc."
+   },
+   {
+    "t": "new",
+    "x": "Salas en línea con código. Escoge sector, modo, tiempo, dificultad y máquinas.",
+    "x_en": "Salas en línea con código. Escoge sector, modo, tiempo, dificultad y máquinas."
+   },
+   {
+    "t": "new",
+    "x": "Se juega en celular con controles táctiles.",
+    "x_en": "Se juega en celular con controles táctiles."
+   },
+   {
+    "t": "new",
+    "x": "El dron kamikaze se gana con 3 bajas seguidas.",
+    "x_en": "El dron kamikaze se gana con 3 bajas seguidas."
+   }
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+{
+ "s99cc": {
+  "n": "Carrera 99cc",
+  "d": "Tu calle, la 48EE, la 48F y el matorral de la curva.",
+  "c": [
+   -70,
+   95
+  ],
+  "base": 69.0
+ },
+ "estacion": {
+  "n": "Estación Juan XXIII",
+  "d": "El metrocable y las cuadras que lo rodean.",
+  "c": [
+   60,
+   -60
+  ],
+  "base": 92.0
+ },
+ "s99b": {
+  "n": "Carrera 99b",
+  "d": "Cuadras apretadas en plena loma, debajo de la estación.",
+  "c": [
+   130,
+   95
+  ],
+  "base": 86.0
+ },
+ "s99d": {
+  "n": "Carrera 99D",
+  "d": "La ladera al occidente de la estación.",
+  "c": [
+   -90,
+   -120
+  ],
+  "base": 99.0
+ },
+ "s49b": {
+  "n": "Calle 49B",
+  "d": "La parte más alta y empinada.",
+  "c": [
+   60,
+   -250
+  ],
+  "base": 127.0
+ },
+ "s99c": {
+  "n": "Carrera 99c",
+  "d": "La parte baja, con calles largas.",
+  "c": [
+   -60,
+   300
+  ],
+  "base": 31.0
+ },
+ "s48e": {
+  "n": "Calle 48E",
+  "d": "Callejones y escaleras hacia abajo.",
+  "c": [
+   130,
+   290
+  ],
+  "base": 33.0
+ },
+ "s99": {
+  "n": "Carrera 99",
+  "d": "El costado oriental, más abierto.",
+  "c": [
+   320,
+   110
+  ],
+  "base": 81.0
+ }
+}

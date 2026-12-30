@@ -1,0 +1,1066 @@
+# Español de Colombia (texto francés ⇒ español); lo que falte sale en inglés
+Drone en vol ⇒ Dron en vuelo
+Satellite en ligne ⇒ Satélite en línea
+IEM déclenchée ⇒ PEM activado
+Mecha ⇒ Meca
+Un mecha tombe sur la zone choisie et défend sa position. Montez à bord pour le piloter. Il finit par exploser, sortez avant. ⇒ Un meca cae en la zona que elijas y defiende el lugar. Súbete para manejarlo. Al final explota, así que bájate antes.
+Drone kamikaze ⇒ Dron kamikaze
+Drone ⇒ Dron
+Vous pilotez un drone explosif pendant 30 secondes. Il explose au contact ou quand vous tirez. Votre soldat reste sans défense. ⇒ Manejas un dron explosivo durante 30 segundos. Estalla al chocar o cuando disparas. Tu soldado queda indefenso.
+IEM ⇒ PEM
+Brouille l'équipe adverse pendant 25 secondes. Plus de mini-carte ni de séries, son UAV et son satellite s'éteignent. ⇒ Bloquea al equipo enemigo durante 25 segundos. Sin minimapa ni rachas, y se apagan su UAV y su satélite.
+Satellite ⇒ Satélite
+Pendant 30 secondes, la mini-carte montre les ennemis en direct et où ils regardent. Seule une IEM le coupe. ⇒ Durante 30 segundos el minimapa muestra a los enemigos en vivo y hacia dónde miran. Solo un PEM lo corta.
+Pendant 30 secondes, la mini-carte montre les ennemis toutes les 3 secondes. ⇒ Durante 30 segundos el minimapa muestra a los enemigos cada 3 segundos.
+Deux chasseurs bombardent la zone choisie sur la carte. Un toit protège bien. ⇒ Dos aviones bombardean la zona que elijas en el mapa. Un techo protege bien.
+Un hélicoptère tire sur les ennemis à découvert pendant 34 secondes. Il peut être abattu. ⇒ Un helicóptero dispara a los enemigos al descubierto durante 34 segundos. Lo pueden derribar.
+Fusils d'assaut ⇒ Fusiles de asalto
+Pistolets-mitrailleurs ⇒ Subfusiles
+Fusils de précision ⇒ Francotiradores
+Fusils à pompe ⇒ Escopetas
+Pistolets ⇒ Pistolas
+Fusil d'assaut ⇒ Fusil de asalto
+La carabine de référence. Précise et maîtrisable à toutes les distances. ⇒ La carabina de referencia. Precisa y controlable a cualquier distancia.
+Pistolet-mitrailleur ⇒ Subfusil
+Le pistolet-mitrailleur des unités d'intervention. Cadence élevée, recul doux, redoutable de près. ⇒ El subfusil de los grupos de intervención. Dispara rápido, patea poco y de cerca es temible.
+Fusil de précision ⇒ Fusil de francotirador
+Fusil à verrou de l'armée britannique. Une balle au torse suffit, à n'importe quelle distance. ⇒ Fusil de cerrojo del ejército británico. Un tiro al torso basta, a cualquier distancia.
+Fusil à pompe ⇒ Escopeta
+Semi-automatique de la marine. Huit chevrotines par coup, dévastateur en intérieur. ⇒ Semiautomática de la marina. Ocho perdigones por tiro, devastadora en espacios cerrados.
+Pistolet ⇒ Pistola
+L'arme de poing réglementaire. Fiable et rapide à dégainer. ⇒ El arma corta reglamentaria. Confiable y rápida de sacar.
+Le fusil le plus répandu au monde. Lourd de recul, mais chaque balle frappe fort. ⇒ El fusil más común del mundo. Patea fuerte, pero cada bala pega duro.
+Fusil de bataille des forces spéciales. Cartouche lourde, trois balles au torse suffisent. ⇒ Fusil de combate de fuerzas especiales. Cartucho pesado: tres tiros al torso bastan.
+Le "clairon" français. Un bullpup compact qui tire plus de mille coups par minute. ⇒ El «clarín» francés. Compacto y capaz de más de mil tiros por minuto.
+Ultra-compacte. Quarante coups, recul presque nul, très rapide à épauler. ⇒ Ultracompacto. Cuarenta balas, casi sin retroceso y rápido de apuntar.
+Le .45 ACP en rafales. Cadence posée et balles lourdes, trois suffisent de près. ⇒ El .45 ACP en ráfagas. Cadencia medida y balas pesadas: de cerca bastan tres.
+Douze cents coups par minute. Une tronçonneuse de couloir, mais le chargeur se vide vite. ⇒ Mil doscientos tiros por minuto. Arrasa en los pasillos, pero el cargador vuela.
+Fusil de tireur d'élite semi-automatique. Deux balles au torse, une seule à la tête. ⇒ Fusil de precisión semiautomático. Dos tiros al torso o uno a la cabeza.
+Fusil antimatériel de calibre .50. Toute touche au corps est fatale, mais il est lourd et lent à épauler. ⇒ Fusil antimaterial calibre .50. Cualquier impacto es mortal, pero es pesado y lento.
+La pompe des policiers et des chasseurs. Gerbe serrée et portée plus longue, une pompe entre deux coups. ⇒ La escopeta de bombeo de policías y cazadores. Más cerrada y de mayor alcance, con un bombeo entre tiros.
+Fusil à pompe entièrement automatique. Trois cents coups par minute, vingt dans le tambour étendu. ⇒ Escopeta automática. Trescientos tiros por minuto, veinte en el tambor ampliado.
+Le .45 ACP des forces spéciales. Moins de coups que le M9, mais plus de dégâts. ⇒ La .45 ACP de fuerzas especiales. Menos balas que la M9, pero más daño.
+Pistolet entièrement automatique. Il vide son chargeur en moins de deux secondes. ⇒ Pistola automática. Vacía el cargador en menos de dos segundos.
+Le .50 Action Express. Deux balles au torse, une à la tête, mais sept coups seulement. ⇒ La .50 Action Express. Dos tiros al torso o uno a la cabeza, pero solo siete balas.
+Assaut ⇒ Asalto
+Le choix polyvalent, à l'aise à toutes les distances. ⇒ Sirve para todo, cómoda a cualquier distancia.
+Nettoyeur ⇒ Limpiador
+Vitesse et cadence pour le corps à corps. ⇒ Velocidad y cadencia para pelear de cerca.
+Tireur d'élite ⇒ Francotirador
+Une balle au torse suffit. En visée, retenez votre souffle pour stabiliser la lunette. ⇒ Un tiro al torso basta. Al apuntar, aguanta la respiración para estabilizar la mira.
+Brèche ⇒ Rompepuertas
+Dévastateur en intérieur, inoffensif au-delà de vingt mètres. ⇒ Devastadora en interiores, inofensiva a más de veinte metros.
+Optique ⇒ Mira
+Bouche ⇒ Boca
+Canon ⇒ Cañón
+Sous-canon ⇒ Bajo el cañón
+Rail latéral ⇒ Riel lateral
+Chargeur ⇒ Cargador
+Crosse ⇒ Culata
+Munitions ⇒ Munición
+Bouche et canon ⇒ Boca y cañón
+Chargeur et munitions ⇒ Cargador y munición
+Point rouge ⇒ Punto rojo
+Point lumineux sur verre. Visée rapide et dégagée. ⇒ Un punto luminoso sobre el vidrio. Se apunta rápido y claro.
+Holographique ⇒ Holográfica
+Réticule en cercle sur grande fenêtre. On garde les deux yeux ouverts, mais la mise en joue est un peu plus lente. ⇒ Retícula circular en una ventana amplia. Apuntas con los dos ojos abiertos, un poco más lento.
+Lunette de combat 4x. De la portée et de la précision, au prix d'un champ réduit et d'une mise en joue plus lente. ⇒ Mira de combate 4x. Más alcance y precisión, a cambio de menos campo de visión y un apuntado más lento.
+Silencieux ⇒ Silenciador
+Tir étouffé, sans flash ni traçante. Portée et dégâts un peu réduits. ⇒ Disparo apagado, sin fogonazo ni trazadora. Baja un poco el alcance y el daño.
+Compensateur ⇒ Compensador
+Évents orientés vers le haut. Le canon monte beaucoup moins, mais dérive un peu plus sur les côtés. ⇒ Salidas de gas hacia arriba. El cañón sube mucho menos, pero se va un poco más a los lados.
+Frein de bouche ⇒ Freno de boca
+Recul plus droit, mais flash plus large et vue secouée. ⇒ Retroceso más recto, pero con más fogonazo y vista más movida.
+Choke serré ⇒ Choke cerrado
+Resserre la gerbe. Les chevrotines portent plus loin et se dispersent moins. ⇒ Cierra la dispersión. Los perdigones llegan más lejos.
+Canon long ⇒ Cañón largo
+Plus de portée et de précision en visée. L'arme est plus lourde à épauler. ⇒ Más alcance y precisión al apuntar. El arma pesa más.
+Canon court ⇒ Cañón corto
+Arme plus vive et plus maniable. Moins de portée et un recul plus sec. ⇒ Un arma más ágil. Menos alcance y retroceso más seco.
+Poignée verticale ⇒ Empuñadura vertical
+Bonne prise de la main d'appui. Le recul est domestiqué, mais l'arme se met en joue plus lentement. ⇒ Buen agarre con la otra mano. Doma el retroceso, pero tarda más en apuntar.
+Poignée angulaire ⇒ Empuñadura angular
+Mise en joue plus rapide et tir à la hanche plus précis. Le recul vertical reste entier. ⇒ Apunta más rápido y mejora el tiro desde la cadera. No cambia el retroceso vertical.
+Bipied ⇒ Bípode
+Accroupi et immobile, recul et dispersion presque annulés. Debout, l'arme est plus lourde. ⇒ Agachado y quieto, casi sin retroceso ni dispersión. De pie, el arma pesa más.
+Pointeur laser ⇒ Mira láser
+Un point rouge marque l'impact. Tir à la hanche bien plus précis. ⇒ Un punto rojo marca dónde pega. Mucha más precisión desde la cadera.
+Chargeur rapide ⇒ Cargador rápido
+Chargeur à sangle d'extraction. Le rechargement est un quart plus court. ⇒ Cargador con correa. Recargas en una cuarta parte menos de tiempo.
+Chargeur étendu ⇒ Cargador ampliado
+Une moitié de munitions en plus par chargeur. Plus lourd et un peu plus long à changer. ⇒ Un cincuenta por ciento más de balas. Más pesado y un poco más lento de cambiar.
+Crosse renforcée ⇒ Culata reforzada
+Épaulée à fond, l'arme tient mieux la ligne de mire. Elle est plus lourde à manier. ⇒ El arma se mantiene mejor en línea. Pesa más.
+Sans crosse ⇒ Sin culata
+Arme compacte et vive, mais bien plus difficile à maîtriser. ⇒ Compacta y ágil, pero mucho más difícil de controlar.
+Pointe creuse ⇒ Punta hueca
+Balles à expansion. Plus de dégâts, mais la portée efficace fond. ⇒ Balas expansivas. Más daño, menos alcance efectivo.
+Balle unique ⇒ Bala única
+Une seule balle lourde à la place des chevrotines. Précise et efficace à moyenne distance. ⇒ Una sola bala pesada en vez de perdigones. Precisa y eficaz a media distancia.
+Tube étendu ⇒ Tubo ampliado
+Dégâts ⇒ Daño
+Portée ⇒ Alcance
+Cadence de tir ⇒ Cadencia
+Capacité du chargeur ⇒ Capacidad del cargador
+Durée de rechargement ⇒ Tiempo de recarga
+Temps de mise en joue ⇒ Tiempo de apuntado
+Grossissement ⇒ Aumento
+Dispersion à la hanche ⇒ Dispersión desde la cadera
+Dispersion en visée ⇒ Dispersión apuntando
+Recul vertical ⇒ Retroceso vertical
+Recul horizontal ⇒ Retroceso horizontal
+Secousse de l'arme ⇒ Golpe del arma
+Mobilité ⇒ Movilidad
+Flash de bouche ⇒ Fogonazo
+Secousse de la vue ⇒ Movimiento de la vista
+Tir silencieux : les bots ne l'entendent que de tout près ⇒ Tiro silencioso: las máquinas solo lo oyen de muy cerca
+Point laser visible à la hanche ⇒ Punto láser visible al disparar desde la cadera
+Posé (accroupi, immobile), recul et dispersion réduits ⇒ Desplegado (agachado y quieto), menos retroceso y dispersión
+Une seule balle lourde, sans gerbe ⇒ Una sola bala pesada, sin dispersión
+Désert ⇒ Desierto
+Forêt ⇒ Selva
+Urbain ⇒ Urbano
+Neige ⇒ Nieve
+Tigre ⇒ Tigre
+Cobalt ⇒ Cobalto
+Braise ⇒ Brasa
+Diamant ⇒ Diamante
+Trois séries au plus. Retirez-en une avant d'en choisir une autre. ⇒ Máximo tres rachas. Quita una antes de elegir otra.
+Montez le {0} au niveau {1} (niveau {2}) ⇒ Sube la {0} al nivel {1} (vas en el {2})
+Niveau {0} de l'arme (niveau {1}) ⇒ Nivel de arma {0} (vas en el {1})
+niveau {0} de l'arme (niveau {1}) ⇒ nivel de arma {0} (vas en el {1})
+Camouflage {0} ⇒ Camuflaje {0}
++{0} XP · {1} élim. ⇒ +{0} XP · {1} bajas
+niveau {0}{1} ⇒ nivel {0}{1}
+Classe {0} ⇒ Clase {0}
+Une classe de votre composition, avec armes, accessoires et camouflages. ⇒ Una clase hecha por ti: armas, accesorios y camuflajes.
+Cette classe ne se modifie pas. ⇒ Esta clase no se puede editar.
+Cet accessoire ne va pas sur cette arme. ⇒ Este accesorio no le sirve a esta arma.
+Accessoire verrouillé : {0}. ⇒ Accesorio bloqueado: {0}.
+Une arme porte {0} accessoires au plus. Retirez-en un. ⇒ Un arma lleva máximo {0} accesorios. Quita uno.
+Recrue ⇒ Novato
+Régulier ⇒ Normal
+Vétéran ⇒ Veterano
+Grenade ! ⇒ ¡Granada!
+Grenade ⇒ Granada
+Vous ⇒ Tú
+Couteau ⇒ Cuchillo
+Largage du mecha ⇒ Entrega del meca
+Touchez une zone de largage ⇒ Toca una zona de entrega
+Aucune zone de largage sur cette carte ⇒ No hay zona de entrega en este mapa
+Séries brouillées par une IEM ⇒ Rachas bloqueadas por un PEM
+Satellite allié ({0}) ⇒ Satélite aliado ({0})
+Satellite ennemi en ligne ⇒ Satélite enemigo en línea
+IEM alliée ({0}) ⇒ PEM aliado ({0})
+IEM ennemie, vos appareils sont brouillés ⇒ PEM enemigo, tus aparatos están bloqueados
+UAV en ligne ⇒ UAV en línea
+Liaison drone ⇒ Enlace del dron
+Appui aérien ⇒ Apoyo aéreo
+Cible confirmée ⇒ Objetivo confirmado
+Annulé ⇒ Cancelado
+Sélection de la cible ⇒ Elige un objetivo
+Frappe aérienne en approche ⇒ Ataque aéreo en camino
+Frappe aérienne ⇒ Ataque aéreo
+Échanger {0} contre {1} ⇒ Cambiar {0} por {1}
+Maintenir {0} pour échanger {1} contre {2} ⇒ Mantén {0} para cambiar {1} por {2}
+Hélicoptère ⇒ Helicóptero
+Appuyer pour appeler ⇒ Presiona para llamarlo
+Hélicoptère : vous êtes ciblé ! ⇒ Helicóptero: ¡te están apuntando!
+Hélicoptère abattu ⇒ Helicóptero derribado
+Hélicoptère en approche ⇒ Helicóptero en camino
+Hélicoptère allié ({0}) ⇒ Helicóptero aliado ({0})
+Hélicoptère ennemi en approche ! Mettez-vous à couvert ⇒ ¡Helicóptero enemigo! Cúbrete
+Votre hélicoptère est abattu ⇒ Derribaron tu helicóptero
+Hélicoptère ennemi abattu ⇒ Helicóptero enemigo derribado
+Hélicoptère allié parti ⇒ El helicóptero aliado se fue
+Hélicoptère ennemi parti ⇒ El helicóptero enemigo se fue
+Un hélicoptère est déjà en vol ⇒ Ya hay un helicóptero en el aire
+Drone kamikaze allié ({0}) ⇒ Dron kamikaze aliado ({0})
+Drone kamikaze ennemi ! ⇒ ¡Dron kamikaze enemigo!
+Drone abattu ⇒ Dron derribado
+{0} Exploser ⇒ {0} Detonar
+Exploser ⇒ Detonar
+Signal brouillé ⇒ Señal bloqueada
+Première série ⇒ Primera racha
+Deuxième série ⇒ Segunda racha
+Troisième série ⇒ Tercera racha
+{0} disponible : {1} ⇒ {0} listo: {1}
+{0} disponible ⇒ {0} listo
+Tir en pleine tête ⇒ Tiro a la cabeza
+Élimination ⇒ Baja
+Bonus tête ⇒ Bono por tiro a la cabeza
+Bonus combo ⇒ Bono por combo
+Assistance à la visée (au doigt, à la manette, au pavé tactile) ⇒ Ayuda para apuntar (táctil, control, panel táctil)
+Normale ⇒ Normal
+Désactivée ⇒ Apagado
+Tir automatique (quand le réticule est sur un ennemi, la visée remplace le bouton de tir) ⇒ Disparo automático (cuando la mira está sobre un enemigo, el botón de apuntar reemplaza al de disparar)
+Tir au relâchement (fusils de précision, appuyer pour viser et relâcher pour tirer) ⇒ Disparar al soltar (francotiradores: presiona para apuntar y suelta para disparar)
+Vibrations (touche, élimination, coup reçu) ⇒ Vibración (acierto, baja, daño recibido)
+Opacité des boutons ⇒ Opacidad de los botones
+Aide ⇒ Asistencia
+UAV allié ({0}) ⇒ UAV aliado ({0})
+UAV ennemi en ligne ⇒ UAV enemigo en línea
+Frappe aérienne alliée ⇒ Ataque aéreo aliado
+Frappe aérienne ennemie ! ⇒ ¡Ataque aéreo enemigo!
+Double élimination ⇒ Doble baja
+Triple élimination ⇒ Triple baja
+Quadruple élimination ⇒ Cuádruple baja
+Série de {0} éliminations ⇒ Racha de {0} bajas
+<em>tête</em> ⇒ <em>a la cabeza</em>
+Éliminé par ⇒ Te eliminó
+Vous vous êtes éliminé ⇒ Te eliminaste solo
+Tombé dans le vide ⇒ Cayó al vacío
+Perdu dans le désert ⇒ Se perdió fuera de la zona
+Premier à {0} · vous êtes {1} ⇒ Primero en llegar a {0} · vas {1}
+{0} Recharger ⇒ {0} Recargar
+{0} Retenir son souffle ⇒ {0} Aguanta la respiración
+(bot) ⇒ (máquina)
+Classement, premier à {0} ⇒ Posiciones, primero en llegar a {0}
+Nom ⇒ Nombre
+Score ⇒ Puntaje
+Élim. ⇒ Bajas
+Morts ⇒ Muertes
+Aides ⇒ Asistencias
+Ratio ⇒ Promedio
+Classement ⇒ Posiciones
+Vainqueur : {0} ⇒ Ganador: {0}
+{0} dans {1} s ⇒ {0} en {1} s
+Retour au salon ⇒ Volver a la sala
+Retour au menu ⇒ Volver al menú
+Premier à {0} points ⇒ Primero en llegar a {0} puntos
+Premier à {0} ⇒ Primero en llegar a {0}
+Éliminations ⇒ Bajas
+Précision ⇒ Precisión
+Meilleure série ⇒ Mejor racha
+Rejouer ⇒ Jugar otra vez
+Quitter le match ⇒ Salir de la partida
+Terminer la partie ⇒ Terminar la partida
+{0} : équipée à votre prochaine réapparition ⇒ {0}: la llevas en tu próxima aparición
+Préparation des effets ⇒ Preparando efectos
+Éclairage de la scène ⇒ Iluminando la escena
+Préparation des soldats ⇒ Preparando soldados
+Préparation des menus ⇒ Preparando menús
+Prêt ⇒ Listo
+Le chargement a échoué : {0}. Rechargez la page ou passez la qualité en Basse. ⇒ Falló la carga: {0}. Recarga la página o pon la calidad en Baja.
+WebGL est indisponible sur ce navigateur. ⇒ Este navegador no tiene WebGL.
+{0} · {1} m ⇒ {0} · {1} m
+{0} Réapparaître tout de suite ⇒ {0} Reaparecer ya
+{0} ou {1} Réapparaître tout de suite ⇒ {0} o {1} Reaparecer ya
++{0} XP ⇒ +{0} XP
+Chargement des textures ⇒ Cargando texturas
+Génération des matières ⇒ Preparando materiales
+Construction de {0} ⇒ Construyendo {0}
+Éclairage cuit de la carte ⇒ Calculando la luz del mapa
+Calcul des itinéraires des bots ⇒ Calculando las rutas de las máquinas
+Relevé satellite de la carte ⇒ Tomando la vista satelital del mapa
+Éclairage HDRI ⇒ Iluminación HDRI
+Compilation des shaders ⇒ Compilando efectos
+Killcam finale ⇒ Última repetición
+Killcam ⇒ Repetición
+{0} Passer aux résultats ⇒ {0} Ir a los resultados
+{0} Passer et réapparaître ⇒ {0} Saltar y reaparecer
+{0} ou {1} Passer aux résultats ⇒ {0} o {1} Ir a los resultados
+{0} ou {1} Passer et réapparaître ⇒ {0} o {1} Saltar y reaparecer
+{0} a été exclu du salon. ⇒ Sacaron a {0} de la sala.
+L'hôte vous a exclu du salon. ⇒ El anfitrión te sacó de la sala.
+masqué ⇒ silenciado
+Afficher ⇒ Quitar silencio
+Masquer ⇒ Silenciar
+Afficher de nouveau les messages de ce joueur ⇒ Volver a ver los mensajes de este jugador
+Ne plus voir les messages de ce joueur ⇒ Dejar de ver los mensajes de este jugador
+Confirmer l'exclusion ⇒ Confirmar
+Exclure ⇒ Sacar
+Retirer ce joueur du salon (il ne peut pas revenir) ⇒ Sacar a este jugador de la sala (no podrá volver)
+Chute ⇒ Caída
+Connecté au salon. Aucun problème de connexion. ⇒ Conectado a la sala. Sin problemas de conexión.
+Le relais ne connaît pas ce salon et le serveur de mise en relation (0.peerjs.com) est injoignable depuis ce poste. Vérifiez le code du salon. ⇒ El servidor no conoce esta sala. Revisa el código.
+Ni la connexion directe ni le relais ne trouvent ce salon. Le code est faux ou l'hôte a fermé le salon. ⇒ No se encontró esta sala. El código está mal o el anfitrión la cerró.
+La connexion directe est impossible depuis ce poste et le relais de secours (HTTPS, port 443) est injoignable aussi. Réseau très restrictif, relais hors service, ou quota du jour atteint (il revient à minuit UTC). ⇒ No hay conexión con el servidor de juego. Revisa tu internet.
+Le serveur de mise en relation (0.peerjs.com) est injoignable depuis ce poste. Sans doute bloqué par le proxy ou le pare-feu de l'entreprise, ou momentanément hors service. ⇒ No hay conexión con el servidor de juego. Revisa tu internet.
+Le serveur ne connaît pas ce salon. L'hôte n'y est plus enregistré (onglet fermé, réseau coupé ou salon fermé). Demandez à l'hôte de créer un nouveau salon. ⇒ El servidor no conoce esta sala. El anfitrión cerró la pestaña o perdió la conexión. Pídele que cree otra.
+Rapport de l'hôte. Joignez-le à celui du joueur qui n'arrive pas à se connecter. ⇒ Informe del anfitrión. Envíalo junto con el del jugador que no se puede conectar.
+connecté ⇒ conectado
+injoignable ⇒ sin conexión
+en cours ⇒ en curso
+non configuré ⇒ sin configurar
+non sollicité ⇒ sin usar
+non utilisé ⇒ sin usar
+Copier le rapport de connexion ⇒ Copiar el informe de conexión
+Rapport copié ⇒ Informe copiado
+Copie impossible ⇒ No se pudo copiar
+Soldat ⇒ Soldado
+Création du salon... ⇒ Creando la sala...
+Salon ouvert : envoyez le lien à vos amis, puis lancez la partie. ⇒ Sala abierta: envía el enlace a tus amigos y luego inicia la partida.
+Salon ouvert par le relais. Envoyez le lien à vos amis, puis lancez la partie. ⇒ Sala abierta. Envía el enlace a tus amigos y luego inicia la partida.
+Le relais de secours est injoignable. ⇒ El servidor de juego no responde.
+Le code d'un salon compte 5 caractères. ⇒ El código de una sala tiene 5 caracteres.
+Connexion au salon {0}... ⇒ Conectando a la sala {0}...
+L'hôte a fermé le salon ou la connexion est perdue. ⇒ El anfitrión cerró la sala o se perdió la conexión.
+La connexion avec l'hôte a échoué. ⇒ Falló la conexión con el anfitrión.
+Connexion au salon {0} par le relais... ⇒ Conectando a la sala {0}...
+Connecté par le relais. Pour éviter l'attente, cochez "Passer directement par le relais". ⇒ Conectado.
+Salon introuvable. Vérifiez le code, ou l'hôte a fermé le salon. ⇒ Sala no encontrada. Revisa el código; quizá el anfitrión la cerró.
+Ce salon est complet. ⇒ Esta sala está llena.
+Ce navigateur ne permet pas le jeu en ligne. ⇒ Este navegador no permite jugar en línea.
+Serveur de mise en relation injoignable. Réessayez dans un instant. ⇒ El servidor no responde. Intenta de nuevo en un momento.
+Connexion impossible ({0}). ⇒ Falló la conexión ({0}).
+erreur inconnue ⇒ error desconocido
+Créez un salon et envoyez le lien à vos amis, ou entrez le code d'un salon. ⇒ Crea una sala y envía el enlace a tus amigos, o entra con el código de una sala.
+Vous avez quitté le salon. ⇒ Saliste de la sala.
+{0} a changé de connexion{1}. ⇒ {0} cambió de conexión{1}.
+(relais) ⇒ (servidor)
+{0} a rejoint le salon. ⇒ {0} entró a la sala.
+{0} a quitté le salon. ⇒ {0} salió de la sala.
+Chargement en cours : {0} ⇒ Cargando: {0}
+(départ sans eux dans {0} s) ⇒ (empieza sin ellos en {0} s)
+Partie annulée : la carte n'a pas pu être chargée. ⇒ Partida cancelada: no se pudo cargar el mapa.
+Vous êtes dans le salon. En attente du lancement par l'hôte. ⇒ Estás en la sala. Esperando a que el anfitrión inicie.
+L'hôte a annulé la partie. ⇒ El anfitrión canceló la partida.
+Ce salon est complet (8 joueurs). ⇒ Esta sala está llena (8 jugadores).
+Votre version du jeu diffère de celle de l'hôte. Rechargez la page. ⇒ Tu versión del juego es distinta a la del anfitrión. Recarga la página.
+{0} a rejoint la partie ⇒ {0} entró a la partida
+{0} a quitté la partie ⇒ {0} salió de la partida
+Frappe aérienne alliée ({0}) ⇒ Ataque aéreo aliado ({0})
+Hélicoptère : vous êtes pris pour cible ! ⇒ Helicóptero: ¡te están apuntando!
+Impossible de joindre l'hôte. La connexion directe semble bloquée par le réseau. ⇒ No se puede llegar al anfitrión. Parece que la red bloquea la conexión.
+L'hôte ne répond plus. ⇒ El anfitrión ya no responde.
+vous ⇒ tú
+hôte ⇒ anfitrión
+en partie ⇒ en partida
+carte prête ⇒ mapa listo
+chargement ⇒ cargando
+via le relais ⇒ en línea
+Changer d'équipe ⇒ Cambiar de equipo
+Déplacer ce joueur dans l'autre équipe ⇒ Pasar a este jugador al otro equipo
+Personne ⇒ Nadie
+Chargement de la partie... ⇒ Cargando la partida...
+Lancer la partie ⇒ Iniciar la partida
+Rejoindre la partie ⇒ Entrar a la partida
+En attente de l'hôte ⇒ Esperando al anfitrión
+Mode en ligne indisponible. La bibliothèque réseau n'a pas pu être chargée. Rechargez la page. ⇒ El modo en línea no está disponible. Recarga la página.
+Invitation au salon {0}. Connexion dès la fin du chargement. ⇒ Invitación a la sala {0}. Conectando apenas termine de cargar.
+Séries ⇒ Rachas
+Petite ⇒ Pequeño
+Grande ⇒ Grande
+Vous êtes dans le salon {0}. Lancer une partie ici le quitte. ⇒ Estás en la sala {0}. Si inicias una partida aquí, sales de ella.
+Désactivé ⇒ No
+Activé ⇒ Sí
+Réactions lentes et tirs imprécis, pour prendre ses marques. ⇒ Reacciones lentas y mala puntería, para ir aprendiendo.
+Un adversaire honnête, qui vise et réagit comme un joueur moyen. ⇒ Un rival parejo, que apunta y reacciona como un jugador promedio.
+Réactions vives et tirs précis. Ils sautent, glissent et contournent comme de vrais joueurs. ⇒ Reacciones rápidas y buena puntería. Saltan, se deslizan y rodean como jugadores de verdad.
+Niveau {1} : {0} emplacement de classe personnalisée sur {2} ⇒ Nivel {1}: {0} espacio de clase propia de {2}
+Niveau {1} : {0} emplacements de classe personnalisée sur {2} ⇒ Nivel {1}: {0} espacios de clase propia de {2}
+, le suivant au niveau {0}. ⇒ , el próximo en el nivel {0}.
+, tous débloqués. ⇒ , todos desbloqueados.
+Personnalisées ⇒ Propia
+Préconçues ⇒ Predeterminada
+Verrouillée ⇒ Bloqueado
++ Créer une classe ⇒ + Crear una clase
+<span class="cb">En cours</span> ⇒ <span class="cb">Activa</span>
+Emplacement personnalisé {0} ⇒ Espacio propio {0}
+Niveau {0} requis ⇒ Necesitas nivel {0}
+Montez de niveau en jouant pour débloquer cet emplacement. Vous y composerez votre propre classe (armes, accessoires, camouflages) et vous pourrez la renommer. ⇒ Juega y sube de nivel para desbloquear este espacio. Ahí armas tu propia clase (armas, accesorios, camuflajes) y le pones nombre.
+Votre niveau : {0}{1} ⇒ Tu nivel: {0}{1}
+(sur cet appareil, connectez-vous pour suivre le niveau de votre compte) ⇒ (en este dispositivo)
+Emplacement libre ⇒ Espacio libre
+Composez votre classe. Arme principale, pistolet, accessoires posés sur un visuel 3D de l'arme, camouflages. Vous pourrez la renommer. ⇒ Arma tu clase. Arma principal, pistola, accesorios puestos sobre el arma en 3D y camuflajes. Le puedes poner nombre.
+<div class="cp-btns"><button type="button" class="btn cp-edit" data-act="create">Créer cette classe</button></div> ⇒ <div class="cp-btns"><button type="button" class="btn cp-edit" data-act="create">Crear esta clase</button></div>
+<p class="hint">Composez vos classes personnalisées dans l'atelier, depuis le menu principal (Classes) ou au déploiement.</p> ⇒ <p class="hint">Arma tus propias clases en el taller, desde el menú principal (Clases) o al entrar a la partida.</p>
+Supprimer la classe {0} ? ⇒ ¿Borrar la clase {0}?
+Supprimer ⇒ Borrar
+Garder ⇒ Conservar
+Modifier la classe ⇒ Editar clase
+<p class="hint">Classe préconçue : elle ne se modifie pas. Créez la vôtre dans un emplacement personnalisé (Classes).</p> ⇒ <p class="hint">Clase predeterminada: no se puede editar. Arma la tuya en un espacio propio (Clases).</p>
+niveau {0} ⇒ nivel {0}
+Secondaire ⇒ Secundaria
+Équipement ⇒ Equipo
+{0} grenade à fragmentation ⇒ {0} granada de fragmentación
+{0} grenades à fragmentation ⇒ {0} granadas de fragmentación
+{0} coups ⇒ {0} balas
+Équiper maintenant ⇒ Equipar ya
+Classe en cours : {0}. ⇒ Clase actual: {0}.
+Vous venez d'apparaître. La classe {0} peut être équipée tout de suite{1}. ⇒ Acabas de aparecer. Puedes equipar la clase {0} de una vez{1}.
+La classe {0} sera équipée à votre prochaine réapparition. ⇒ La clase {0} se equipa en tu próxima aparición.
+Classe {0} équipée ⇒ Clase {0} equipada
+Changer de langue recharge le jeu. Vous quittez le salon. Continuer ? ⇒ Cambiar el idioma recarga el juego. Vas a salir de la sala. ¿Continuar?
+Jeu ⇒ Juego
+Langue ⇒ Idioma
+Automatique ⇒ Automático
+Sensibilité ⇒ Sensibilidad
+Champ de vision ⇒ Campo de visión
+Inverser l'axe vertical ⇒ Invertir el eje vertical
+Écran tactile ⇒ Pantalla táctil
+Visée ⇒ Apuntado
+Manette ⇒ Control
+Interface ⇒ Interfaz
+Image ⇒ Imagen
+Affichage et dépannage ⇒ Pantalla y solución de problemas
+Touches du clavier ⇒ Teclas
+Souris et touches fixes ⇒ Mouse y teclas fijas
+Marqueurs d'alliés (au-dessus de leur tête) ⇒ Marcas de aliados (sobre la cabeza)
+Plein écran en partie (au lancement d'une partie, Échap reprend sans clic) ⇒ Pantalla completa en partida (al iniciar; Esc retoma sin clic)
+Audio ⇒ Sonido
+Volume général ⇒ Volumen general
+Musique des menus ⇒ Música del menú
+Annonces vocales (séries, objectifs) ⇒ Anuncios de voz (rachas, objetivos)
+Vidéo ⇒ Video
+Qualité ⇒ Calidad
+Haute ⇒ Alta
+Moyenne ⇒ Media
+Basse ⇒ Baja
+Occlusion ambiante ⇒ Oclusión ambiental
+Rayons du soleil ⇒ Rayos de sol
+Herbe en relief sur les pelouses ⇒ Pasto en 3D
+Résolution dynamique ⇒ Resolución dinámica
+Sans limite ⇒ Sin límite
+Moitié de l'écran ⇒ Mitad de la frecuencia
+Économie d'énergie (30 images par seconde, le jeu règle l'image selon l'appareil pour que la batterie dure plus longtemps) ⇒ Ahorro de batería (30 cuadros por segundo; el juego ajusta la imagen a tu dispositivo)
+Images par seconde au plus ⇒ Límite de cuadros
+Afficher les performances ⇒ Mostrar rendimiento
+Plein écran ⇒ Pantalla completa
+Commandes ⇒ Controles
+Souris ⇒ Mouse
+Pavé tactile ⇒ Panel táctil
+Sensibilité du pavé tactile ⇒ Sensibilidad del panel táctil
+Contrôles au pavé tactile (tir automatique, visée au double clic) ⇒ Controles de panel táctil (disparo automático, doble clic para apuntar)
+Tir automatique (quand le réticule est sur un ennemi, le clic ne tire plus) ⇒ Disparo automático (con la mira sobre un enemigo, el clic ya no dispara)
+Visée au double clic ou au toucher à deux doigts (un autre range l'arme) ⇒ Apuntar con doble clic o toque de dos dedos (otro baja el arma)
+Visée en bascule à la souris (un clic droit épaule, un autre range l'arme) ⇒ Apuntado fijo con el mouse (un clic derecho apunta, otro baja el arma)
+Glisser pour viser, double clic ou toucher à deux doigts pour épauler. Le tir part tout seul quand le réticule est sur un ennemi ⇒ Desliza para mirar, doble clic o dos dedos para apuntar. Dispara solo cuando la mira está sobre un enemigo
+Pavé tactile détecté. Tir automatique et double clic pour viser (Options, Jeu) ⇒ Panel táctil detectado. Disparo automático y doble clic para apuntar (Opciones, Juego)
+Souris détectée. Le clic gauche tire de nouveau (Options, Jeu) ⇒ Mouse detectado. El clic izquierdo vuelve a disparar (Opciones, Juego)
+Viser, clic gauche pour tirer, clic droit pour épauler ⇒ Mira, clic izquierdo dispara, clic derecho apunta
+Recharger ⇒ Recargar
+Changer d'arme ⇒ Cambiar de arma
+Grenade (maintenir pour la garder en main) ⇒ Granada (mantén para tenerla en la mano)
+Couteau (maintenir pour le garder en main) ⇒ Cuchillo (mantén para tenerlo en la mano)
+Tableau des scores ⇒ Tabla de puntajes
+Échap ⇒ Esc
+Entrée ⇒ Enter
+Menu pause : classe, options, quitter ⇒ Menú de pausa: clase, opciones, salir
+Lancer une partie solo vous fait quitter le salon ⇒ Si inicias una partida solo, sales de la sala
+Classe : ⇒ Clase:
+Match en ligne ⇒ Partida en línea
+Solo ⇒ Solo
+en ligne ⇒ en línea
+solo ⇒ solo
+Chargement de la carte ⇒ Cargando el mapa
+Le chargement de la carte a échoué ({0}). Rechargez la page ou passez la qualité en Basse. ⇒ No se pudo cargar el mapa ({0}). Recarga la página o pon la calidad en Baja.
+Prêt à déployer ⇒ Listo para entrar
+En attente des autres joueurs ⇒ Esperando a los demás jugadores
+Déployer ⇒ Entrar
+Déploiement automatique dans ⇒ Entras automáticamente en
+{0} · premier à {1} ⇒ {0} · primero en llegar a {1}
+{0} · premier à {1} points ⇒ {0} · primero en llegar a {1} puntos
+(encore {0} s) ⇒ (faltan {0} s)
+La partie continue pendant la pause ⇒ La partida sigue durante la pausa
+Partie en pause ⇒ Partida en pausa
+Meilleur adversaire ⇒ Mejor rival
+Temps restant ⇒ Tiempo restante
+Votre partie ⇒ Tu partida
+Vous êtes {0} ⇒ Eres {0}
+Puis {0} à la prochaine réapparition ⇒ Luego {0} en tu próxima aparición
+Aucun message. Appuyez sur T pour écrire. ⇒ Sin mensajes. Presiona T para escribir.
+Match à mort par équipe ⇒ Duelo por equipos
+Par équipe ⇒ Equipo
+6 contre 6 (vous et 5 alliés) ⇒ 6 contra 6 (tú y 5 aliados)
+Limite d'éliminations ⇒ Límite de bajas
+éliminations ⇒ bajas
+Deux équipes de six. Le premier camp à la limite d'éliminations l'emporte. ⇒ Dos equipos de seis. Gana el primero que llegue al límite de bajas.
+Match à mort ⇒ Todos contra todos
+Chacun pour soi ⇒ Todos contra todos
+Match à mort, chacun pour soi ⇒ Todos contra todos, sin equipos
+Chacun pour soi, vous et 7 bots (8 joueurs) ⇒ Todos contra todos: tú y 7 máquinas (8 jugadores)
+Personne n'est votre allié. Le premier à la limite d'éliminations l'emporte. ⇒ Nadie es tu aliado. Gana el primero que llegue al límite de bajas.
+Domination ⇒ Dominio
+Domination, trois points à tenir ⇒ Dominio: controla tres puntos
+6 contre 6, trois points à tenir ⇒ 6 contra 6, controla tres puntos
+Score à atteindre ⇒ Puntaje para ganar
+Restez dans la zone d'un point pour le capturer. Chaque point tenu rapporte un point toutes les 4 secondes. ⇒ Quédate en la zona de un punto para capturarlo. Cada punto controlado suma uno cada 4 segundos.
+Rival ⇒ Rival
+Vos apparitions retrouvent votre base ⇒ Vuelves a aparecer en tu base
+Front croisé : vos apparitions passent côté adverse ⇒ Frentes cruzados: ahora apareces al otro lado
+Point {0} capturé ⇒ Punto {0} capturado
+Point {0} neutralisé par l'ennemi ⇒ El enemigo neutralizó el punto {0}
+Point {0} neutralisé ⇒ Punto {0} neutralizado
+Défense du point {0} ⇒ Defendiendo el punto {0}
+Attaque du point {0} ⇒ Atacando el punto {0}
+Point {0} contesté ⇒ Punto {0} en disputa
+Capture du point {0} ⇒ Capturando el punto {0}
+Vous gagnez avec {0} éliminations ⇒ Ganas con {0} bajas
+{0} gagne avec {1} éliminations, vous finissez {2} ⇒ {0} gana con {1} bajas, quedas de {2}
+Temps écoulé ⇒ Se acabó el tiempo
+Score atteint ⇒ Puntaje alcanzado
+Limite d'éliminations atteinte ⇒ Límite de bajas alcanzado
+Classe personnalisée {0} sur {1}. Choisissez trois séries, qui ne se débloquent pas au même nombre d'éliminations ⇒ Clase propia {0} de {1}. Elige tres rachas, cada una con un número distinto de bajas
+{0} élimination d'affilée ⇒ {0} baja seguida
+{0} éliminations d'affilée ⇒ {0} bajas seguidas
+{0} élimination ⇒ {0} baja
+{0} éliminations ⇒ {0} bajas
+Séries de la classe ⇒ Rachas de la clase
+Choisissez encore {0} série. ⇒ Elige {0} racha más.
+Choisissez encore {0} séries. ⇒ Elige {0} rachas más.
+Cadence ⇒ Cadencia
+{1} · {0} élimination, {2} à la tête ⇒ {1} · {0} baja, {2} a la cabeza
+{1} · {0} éliminations, {2} à la tête ⇒ {1} · {0} bajas, {2} a la cabeza
+Prochain déblocage au niveau {0} : ⇒ Próximo desbloqueo en el nivel {0}:
+Tout est débloqué pour cette arme ⇒ Ya desbloqueaste todo para esta arma
+Classe personnalisée {0} sur {1}. Choisissez vos armes. Les + posés sur l'arme ouvrent ses accessoires ⇒ Clase propia {0} de {1}. Elige tus armas. Los + sobre el arma abren sus accesorios
+Glissez pour faire tourner l'arme ⇒ Arrastra para girar el arma
+Glissez pour faire tourner l'arme, molette pour l'approcher ⇒ Arrastra para girar el arma, usa la rueda para acercar
+Équipée ⇒ Equipada
+Arme principale ⇒ Arma principal
+{0} niveau {1} ⇒ {0} nivel {1}
+Retirer : {0} ⇒ Quitar: {0}
+Chargeur : ⇒ Cargador:
+coups{0} · cadence {1} coups par minute ⇒ balas{0} · {1} tiros por minuto
+Accessoires ⇒ Accesorios
+<span class="hint">Aucun accessoire : les + posés sur l'arme en ajoutent.</span> ⇒ <span class="hint">Sin accesorios: los + sobre el arma los agregan.</span>
+Standard ⇒ Estándar
+Camouflage : {0}, changer ⇒ Camuflaje: {0}, cambiar
+Camouflage ⇒ Camuflaje
+Fermer ⇒ Cerrar
+Limite atteinte : {0} accessoires au plus. Retirez-en un pour poser celui-ci. ⇒ Límite alcanzado: máximo {0} accesorios. Quita uno para poner este.
+posé ⇒ puesto
+Posé ⇒ Puesto
+<p class="hint">Aucun accessoire pour cet emplacement.</p> ⇒ <p class="hint">No hay accesorios para este espacio.</p>
+Pour le débloquer : {0} ⇒ Para desbloquearlo: {0}
+<i>Verrouillé</i> ⇒ <i>Bloqueado</i>
+Les camouflages se débloquent avec le niveau de l'arme. ⇒ Los camuflajes se desbloquean con el nivel del arma.
+{0} verrouillé : {1}. ⇒ {0} bloqueado: {1}.
+Verrouillé : {0}. ⇒ Bloqueado: {0}.
+Débloqué : {0} ⇒ Desbloqueaste: {0}
+Progression des armes ⇒ Progreso del arma
+<canvas class="vw-cv" aria-hidden="true"></canvas><div class="vw-hot"></div><div class="vw-count"></div><div class="vw-corner"></div><div class="vw-help">Glissez pour faire tourner · molette pour approcher</div> ⇒ <canvas class="vw-cv" aria-hidden="true"></canvas><div class="vw-hot"></div><div class="vw-count"></div><div class="vw-corner"></div><div class="vw-help">Arrastra para girar · rueda para acercar</div>
+Arme en 3D, flèches pour la faire tourner ⇒ Arma en 3D, flechas para girarla
+ajouter un accessoire ⇒ agregar un accesorio
+Vue du jeu ⇒ Vista del juego
+Chargement de three.js ⇒ Cargando three.js
+Menu principal ⇒ Menú principal
+Classes ⇒ Clases
+Options ⇒ Opciones
+Jeu, audio, vidéo, commandes ⇒ Juego, sonido, video, controles
+Nouveautés ⇒ Novedades
+Confidentialité et conditions ⇒ Privacidad y condiciones
+Code source ⇒ Código fuente
+Textures et ciels : Poly Haven et ambientCG. Éclairage : HDRI Poly Haven via @pmndrs/assets. Toutes sous licence CC0. ⇒ Texturas y cielos: Poly Haven y ambientCG. Iluminación: HDRI de Poly Haven vía @pmndrs/assets. Todo con licencia CC0.
+Carte ⇒ Mapa
+Mode ⇒ Modo
+Joueurs ⇒ Jugadores
+Difficulté des bots ⇒ Dificultad de las máquinas
+Durée maximale ⇒ Duración máxima
+Parties en ligne, publiques ou entre amis, jusqu'à 8 joueurs ⇒ Partidas en línea con amigos, hasta 8 jugadores
+Chargement... ⇒ Cargando...
+Votre pseudo ⇒ Tu apodo
+Pseudo ⇒ Apodo
+Créer un salon ⇒ Crear una sala
+Entrez le code de 5 caractères donné par l'hôte, ou ouvrez son lien d'invitation. ⇒ Escribe el código de 5 caracteres que te dio el anfitrión, o abre su enlace de invitación.
+Code du salon ⇒ Código de la sala
+Rejoindre ⇒ Entrar
+Salon ⇒ Sala
+Lien d'invitation ⇒ Enlace de invitación
+Bots ⇒ Máquinas
+Aucun ⇒ Ninguna
+Discussion ⇒ Chat
+Message ⇒ Mensaje
+Rapport de connexion ⇒ Informe de conexión
+Quitter le salon ⇒ Salir de la sala
+Quitter le salon ? ⇒ ¿Salir de la sala?
+Rester dans le salon ⇒ Quedarme en la sala
+Économie d'énergie ⇒ Ahorro de batería
+Le jeu se limite à 30 images par seconde et règle l'image selon l'appareil. L'appareil chauffe moins et la batterie dure plus longtemps, sans grosse perte de qualité. Ce choix se change dans Options, Vidéo. ⇒ El juego se limita a 30 cuadros por segundo y ajusta la imagen a tu dispositivo. Se calienta menos y la batería dura más, sin perder mucha calidad. Lo puedes cambiar en Opciones, Video.
+Activer ⇒ Activar
+Non merci ⇒ No, gracias
+Vous êtes l'hôte. Le salon se fermera pour tous les joueurs. ⇒ Eres el anfitrión. La sala se cierra para todos.
+Vous pourrez revenir avec le code {0}. ⇒ Puedes volver con el código {0}.
+Texte ⇒ Texto
+Votre équipement de départ. Vous pourrez encore en changer au déploiement. ⇒ Tu equipo inicial. Lo puedes cambiar al entrar a la partida.
+Atelier de classe ⇒ Taller de clases
+Composez votre équipement ⇒ Arma tu equipo
+Nom de la classe ⇒ Nombre de la clase
+Armes ⇒ Armas
+Les réglages sont enregistrés automatiquement ⇒ Los ajustes se guardan solos
+Historique des dernières mises à jour ⇒ Historial de actualizaciones
+Choisissez votre classe ⇒ Elige tu clase
+Mise à jour ⇒ Actualización
+Continuer ⇒ Continuar
+Historique des mises à jour ⇒ Historial de actualizaciones
+Taille de l'interface en jeu ⇒ Tamaño de la interfaz en partida
+Message à tous (Entrée pour envoyer, Échap pour annuler) ⇒ Mensaje para todos (Enter envía, Esc cancela)
+Premier à 75 ⇒ Primero en llegar a 75
+Menu pause ⇒ Menú de pausa
+Pause ⇒ Pausa
+Reprendre ⇒ Seguir
+Classe ⇒ Clase
+Changer de classe ⇒ Cambiar de clase
+Valider ⇒ Confirmar
+Attention : vous êtes dans la zone de frappe ⇒ Cuidado: estás en la zona del ataque
+Touchez la carte pour lancer la frappe ⇒ Toca el mapa para lanzar el ataque
+Clic gauche ⇒ Clic izquierdo
+Molette ⇒ Rueda
+Clic droit ⇒ Clic derecho
+Cliquez pour jouer ⇒ Haz clic para jugar
+Un clic ou une touche reprend la capture de la souris. Échap met en pause. ⇒ Un clic o una tecla retoma el mouse. Esc pausa.
+Capture de la souris refusée par le navigateur. La visée suit la souris tant qu'elle reste dans la fenêtre. Passez en plein écran pour un meilleur confort. Échap met en pause. ⇒ El navegador no dejó capturar el mouse. La mira lo sigue mientras esté dentro de la ventana. Pon pantalla completa para jugar mejor. Esc pausa.
+Moyenne allégée ⇒ Media (liviana)
+Minimale ⇒ Mínima
+Les ombres changent au prochain lancement du jeu. Relancer maintenant ? ⇒ Las sombras cambian la próxima vez que abras el juego. ¿Reiniciar ya?
++{0} cartouches ⇒ +{0} cartuchos
++{0} munitions ({1}) ⇒ +{0} balas ({1})
+{0} et {1} ⇒ {0} y {1}
+Salon {0} ⇒ Sala {0}
+{0}, puis {1} ⇒ {0}, luego {1}
+{0} i/s ⇒ {0} cps
+pire {0} ms (CPU {1}) ⇒ peor {0} ms (CPU {1})
+(auto) ⇒ (auto)
+rendu {0} % ⇒ imagen {0} %
+file courte ⇒ cola corta
+{0} image sautée ⇒ {0} cuadro saltado
+{0} images sautées ⇒ {0} cuadros saltados
+{0} appels ⇒ {0} llamadas de dibujo
+{0} k triangles ⇒ {0}k triángulos
+Point {0} perdu ⇒ Punto {0} perdido
+Point {0} tenu ⇒ Punto {0} controlado
+Point {0} : reprise ⇒ Punto {0}: recuperándolo
+Niveau {0} · voir mon profil ⇒ Nivel {0} · ver mi perfil
+et la ⇒ y la
+{0} min ⇒ {0} min
+{0} {1} contre {2} {3} ⇒ {0} {1} contra {2} {3}
+Sélectionnée ⇒ Elegida
+Bientôt ⇒ Pronto
+ralenti ⇒ cámara lenta
+Emplacement {0} ⇒ Espacio {0}
+Suivante ⇒ Siguiente
+Choisie ⇒ Elegido
+Sans accessoire ⇒ Sin accesorio
+Tout retirer ⇒ Quitar todo
+Vainqueur ⇒ Ganador
+L'affichage 3D a été interrompu pendant que le jeu était en arrière-plan. Relancez le jeu pour le reprendre. ⇒ La imagen 3D se interrumpió mientras el juego estaba en segundo plano. Reinicia el juego para seguir.
+L'affichage 3D a été interrompu par l'appareil. Relancez le jeu pour le reprendre. ⇒ El dispositivo interrumpió la imagen 3D. Reinicia el juego para seguir.
+Votre appareil a interrompu l'affichage 3D du jeu (mémoire ou temps de calcul graphique). Le mode graphique économique est activé. Relancez le jeu. ⇒ Tu dispositivo interrumpió la imagen 3D (memoria gráfica o tiempo de cálculo). Quedó activado el modo gráfico liviano. Reinicia el juego.
+L'affichage 3D a encore été interrompu, même en mode graphique économique. Relancez le jeu. Si cela se répète, ouvrez le rapport graphique. ⇒ La imagen 3D se interrumpió otra vez, incluso en modo liviano. Reinicia el juego. Si sigue pasando, abre el informe gráfico.
+affichage 3D interrompu par l'appareil ⇒ El dispositivo interrumpió la imagen 3D
+Copié ⇒ Copiado
+Compilation des shaders : {0} % ⇒ Compilando efectos: {0} %
+le pilote graphique a refusé {0} programmes de rendu ⇒ el controlador gráfico rechazó {0} programas
+Changer de mode graphique recharge le jeu. Vous quittez le salon. Continuer ? ⇒ Cambiar el modo gráfico recarga el juego. Vas a salir de la sala. ¿Continuar?
+Mode graphique économique (si le jeu s'interrompt ou affiche du noir, relance le jeu) ⇒ Modo gráfico liviano (si el juego se interrumpe o sale negro; recarga el juego)
+Rapport graphique ⇒ Informe gráfico
+Rapport de performances ⇒ Informe de rendimiento
+Il suit chaque image de la dernière partie jouée avec les performances affichées. Copiez-le pour faire analyser les chutes d'images. ⇒ Registra cada cuadro de la última partida jugada con el rendimiento a la vista. Cópialo para analizar las trabas.
+Aucune partie enregistrée. Cochez {0} dans Options, Vidéo, puis jouez une partie. ⇒ No hay partida registrada. Activa {0} en Opciones, Video, y juega una.
+L'affichage 3D a été interrompu par l'appareil pendant le chargement ({0}). Relancez le jeu. Le mode graphique économique est activé. ⇒ El dispositivo interrumpió la imagen 3D durante la carga ({0}). Reinicia el juego. Quedó activado el modo liviano.
+Réessayer en mode économique ⇒ Reintentar en modo liviano
+Affichage 3D interrompu ⇒ Imagen 3D interrumpida
+Relancer le jeu ⇒ Reiniciar el juego
+Il décrit l'appareil et le rendu. Copiez-le ou partagez-le pour comprendre un affichage noir ou un chargement qui échoue. ⇒ Describe el dispositivo y la imagen. Cópialo o compártelo si la pantalla sale negra o la carga falla.
+Copier ⇒ Copiar
+Partager ⇒ Compartir
+C'est installé ! ⇒ ¡Instalado!
+Le jeu est déjà installé ⇒ El juego ya está instalado
+Ouvrez Riposte: Frontline depuis son icône sur votre écran d'accueil. ⇒ Abre Camboya en peligro desde su ícono en la pantalla de inicio.
+Ouvrez-le depuis son icône. Plein écran, même progression. ⇒ Ábrelo desde su ícono. Pantalla completa y el mismo progreso.
+Jouer dans le navigateur quand même ⇒ Jugar en el navegador
+Plus tard ⇒ Después
+Installez le jeu pour y jouer ⇒ Instala el juego
+Il se joue en application. Plein écran, sans barre d'adresse, lancée d'un toucher depuis l'écran d'accueil. ⇒ Se juega como una aplicación. Pantalla completa, sin barra de dirección, con un toque desde la pantalla de inicio.
+Impossible d'installer ? ⇒ ¿No se puede instalar?
+Dans le navigateur d'une application (Facebook, Instagram, Discord...), ouvrez le lien dans Chrome ou Safari. Sinon, vous pouvez jouer ici, avec moins de confort. Barre d'adresse, pas de plein écran assuré. ⇒ Si estás en el navegador de otra aplicación (Facebook, Instagram...), abre el enlace en Chrome o Safari. También puedes jugar aquí, con menos comodidad.
+Votre appareil a refusé certains rendus du jeu. Relancez le jeu. Ils seront remplacés par des versions simples (voir le rapport graphique). ⇒ Tu dispositivo rechazó algunos programas gráficos. Reinicia el juego: se reemplazan por versiones sencillas.
+Votre appareil a refusé certains rendus du jeu pendant le chargement. Relancez le jeu. Ils seront remplacés par des versions simples (voir le rapport graphique). ⇒ Tu dispositivo rechazó algunos programas gráficos durante la carga. Reinicia el juego: se reemplazan por versiones sencillas.
+L'affichage 3D a été interrompu. Le jeu s'adapte à votre appareil et se relance... ⇒ La imagen 3D se interrumpió. El juego se está ajustando a tu dispositivo y reiniciando...
+three.js n'a pas pu être téléchargé. Vérifiez la connexion. Nouvel essai dans quelques secondes. ⇒ No se pudo descargar una parte del juego. Revisa tu conexión. Se intenta de nuevo en unos segundos.
+Chrome a bloqué l'affichage 3D du jeu après une interruption et ne le rend qu'à son redémarrage. Fermez le jeu, arrêtez Chrome (Paramètres du téléphone, Applications, Chrome, Forcer l'arrêt), puis rouvrez le jeu. ⇒ Chrome bloqueó la imagen 3D tras una interrupción. Cierra el juego, detén Chrome (Ajustes, Aplicaciones, Chrome, Forzar detención) y vuelve a abrirlo.
+Attente : {0} s ⇒ Esperando: {0} s
+Le démarrage n'a pas abouti : {0} ⇒ El inicio no terminó: {0}
+Courir ⇒ Correr
+Course au doigt ⇒ Correr en táctil
+Bouton Courir ⇒ Botón de correr
+Joystick poussé au-delà du cercle ⇒ Palanca empujada más allá del círculo
+Joystick ⇒ Palanca
+Tirer. Le doigt peut glisser pour regarder ⇒ Disparar. El dedo puede deslizar para mirar
+Disposition des commandes tactiles ⇒ Ubicación de los controles táctiles
+Disposition ⇒ Ubicación
+Options, Jeu : déplacer, agrandir ou retirer chaque bouton ⇒ Opciones, Juego: mueve, agranda o quita cada botón
+Terminé ⇒ Listo
+Réinitialiser ⇒ Restablecer
+Appliquer ⇒ Aplicar
+Remettre ⇒ Volver a poner
+Disposition en texte ⇒ Ubicación como texto
+Touchez un bouton, puis glissez-le ⇒ Toca un botón y arrástralo
+Copié. ⇒ Copiado.
+Sélectionnez le texte et copiez-le. ⇒ Selecciona el texto y cópialo.
+Disposition appliquée. ⇒ Ubicación aplicada.
+Texte non reconnu. ⇒ No se reconoció el texto.
+Non connecté. Votre progression reste sur cet appareil. ⇒ Tu progreso queda en este dispositivo.
+Apparaît sous le doigt ⇒ Aparece bajo el dedo
+Fixe à l'écran ⇒ Fija en la pantalla
+Joystick (sa taille, il apparaît sous le doigt) ⇒ Palanca (su tamaño; aparece bajo el dedo)
+Niveau supérieur ⇒ Subiste de nivel
+Mon profil ⇒ Mi perfil
+Joueur ⇒ Jugador
+Régler ⇒ Ajustar
+Bâton gauche ⇒ Palanca izquierda
+Bâton droit ⇒ Palanca derecha
+Regarder. R3 (appui sur le bâton) pour le couteau, maintenu pour le garder en main ⇒ Mirar. R3 (presiona la palanca) para el cuchillo; mantenlo para tenerlo en la mano
+Tirer / viser (maintenu) ⇒ Disparar / apuntar (mantén)
+Ramasser l'arme au sol ⇒ Recoger el arma del suelo
+Recharger, maintenir pour ramasser l'arme au sol ⇒ Recargar; mantén para recoger el arma del suelo
+S'accroupir (glissade en sprintant) ⇒ Agacharse (deslizarse al correr)
+Croix directionnelle ⇒ Cruceta
+Haut : UAV, droite : frappe aérienne, bas : hélicoptère, gauche : inspecter l'arme ⇒ Arriba: UAV, derecha: ataque aéreo, abajo: helicóptero, izquierda: mirar el arma
+Dans les menus ⇒ En los menús
+Croix ou bâton gauche pour naviguer, A valider, B revenir, LB et RB changer d'onglet ⇒ Cruceta o palanca izquierda para moverte, A confirma, B vuelve, LB y RB cambian de pestaña
+Sensibilité de la manette ⇒ Sensibilidad del control
+Zone morte des bâtons ⇒ Zona muerta de la palanca
+Réponse de la visée (manette) ⇒ Respuesta al apuntar (control)
+Réactive ⇒ Reactiva
+Progressive ⇒ Progresiva
+Linéaire ⇒ Lineal
+Accélération de la visée (manette, bâton à fond) ⇒ Aceleración al apuntar (control, palanca al máximo)
+Aucune ⇒ Ninguna
+Forte ⇒ Fuerte
+Disposition de la manette ⇒ Distribución del control
+Par défaut ⇒ Predeterminada
+Gaucher (bâtons échangés) ⇒ Zurda (palancas cambiadas)
+Bumper jumper (saut sur LB) ⇒ Bumper jumper (saltar con LB)
+Course à la manette ⇒ Correr con el control
+Appui sur le bâton gauche (L3) ⇒ Presionar la palanca izquierda (L3)
+Bâton poussé à fond ⇒ Palanca al máximo
+Vibrations de la manette ⇒ Vibración del control
+Manette (Xbox, PlayStation, 8BitDo...) ⇒ Control (Xbox, PlayStation, 8BitDo...)
+{0} Échanger {1} contre {2} ⇒ {0} Cambiar {1} por {2}
+Avancer ⇒ Avanzar
+Reculer ⇒ Retroceder
+Aller à gauche ⇒ Ir a la izquierda
+Aller à droite ⇒ Ir a la derecha
+S'accroupir (maintenu), glisser en sprintant ⇒ Agacharse (mantén), deslizarse al correr
+S'accroupir (bascule), glisser en sprintant ⇒ Agacharse (fijo), deslizarse al correr
+Arme secondaire ⇒ Arma secundaria
+Inspecter l'arme ⇒ Mirar el arma
+Espace ⇒ Espacio
+Maj gauche ⇒ Mayús izquierda
+Maj droite ⇒ Mayús derecha
+Ctrl gauche ⇒ Ctrl izquierda
+Ctrl droite ⇒ Ctrl derecha
+Alt gauche ⇒ Alt izquierda
+Alt droite ⇒ Alt derecha
+Verr. maj ⇒ Bloq Mayús
+Retour arrière ⇒ Retroceso
+Pavé {0} ⇒ Teclado numérico {0}
+Appuyez sur une touche... ⇒ Presiona una tecla...
+Cette touche est réservée (Échap, P, T, Entrée, flèches et touches de fonction). ⇒ Esta tecla está reservada (Esc, P, T, Enter, flechas y teclas de función).
+Rétablir les touches par défaut ⇒ Restablecer las teclas
+Clic sur une touche puis la nouvelle touche (Retour arrière : remettre celle par défaut). Hors plein écran, Ctrl+Maj avec une lettre peut déclencher un raccourci du navigateur. Préférez d'autres touches ou jouez en plein écran. ⇒ Haz clic en una tecla y presiona la nueva (Retroceso: vuelve a la original). Fuera de pantalla completa, Ctrl+Mayús con una letra puede activar un atajo del navegador.
+Tab ⇒ Tab
+Visée au zoom (vitesse par rapport à la hanche) ⇒ Apuntado con zoom (velocidad respecto a la cadera)
+Visée au zoom (manette, vitesse par rapport à la hanche) ⇒ Apuntado con zoom (control, velocidad respecto a la cadera)
+Onglets ⇒ Pestañas
+Jusqu'à 8 joueurs, complétés par des bots ⇒ Hasta 8 jugadores, completa con máquinas
+Chacun pour soi, joueurs humains seulement ⇒ Todos contra todos, solo personas
+6 contre 6, complétés par des bots ⇒ 6 contra 6, completa con máquinas
+Deux équipes, joueurs humains seulement ⇒ Dos equipos, solo personas
+Aucun message pour l'instant. ⇒ Todavía no hay mensajes.
+Réglés par l'hôte ⇒ Lo decide el anfitrión
+Écrire un message ⇒ Escribe un mensaje
+Ligne de front, polyvalent ⇒ Primera línea, versátil
+Commando ⇒ Comando
+Courte portée, agressif ⇒ De cerca, agresivo
+Ghillie ⇒ Ghillie
+Longue portée, précision ⇒ Larga distancia, precisión
+Ouverture, combat rapproché ⇒ Asalto a corta distancia
+<canvas class="vw-cv" aria-hidden="true"></canvas><div class="vw-help">Glissez pour faire tourner</div> ⇒ <canvas class="vw-cv" aria-hidden="true"></canvas><div class="vw-help">Arrastra para girar</div>
+Tenue en 3D, flèches pour la faire tourner ⇒ Uniforme en 3D, flechas para girarlo
+Tenues ⇒ Uniformes
+Dix tenues, dont six à débloquer ⇒ Diez uniformes, seis por desbloquear
+Votre tenue, quelle que soit votre arme. Elle change tout de suite. ⇒ Tu uniforme, sin importar el arma. Cambia de una vez.
+Nomade ⇒ Nómada
+Survie, brèche, sans frontières ⇒ Supervivencia, asalto, sin fronteras
+Tempête ⇒ Tempestad
+Reconnaissance, longue portée ⇒ Reconocimiento, larga distancia
+Fantôme vert ⇒ Fantasma verde
+Affût, invisible dans les feuillages ⇒ Al acecho, invisible entre las matas
+Raptor ⇒ Raptor
+Vitesse, assaut rapproché ⇒ Velocidad, asalto de cerca
+Néant ⇒ Vacío
+Infiltration, précision, domination ⇒ Sigilo, precisión, dominio
+Gilet jaune ⇒ Chaleco amarillo
+Haute visibilité, aucune discrétion ⇒ Mucha visibilidad, nada de sigilo
+Éliminations au fusil à pompe ⇒ Bajas con escopeta
+Éliminations au couteau ou à la grenade ⇒ Bajas con cuchillo o granada
+Parties de match à mort finies dans les trois premiers ⇒ Partidas de todos contra todos terminadas entre los tres primeros
+Mode Match à mort, en solo ou en ligne ⇒ Modo todos contra todos, solo o en línea
+Éliminations au fusil de précision ⇒ Bajas con francotirador
+Éliminations à 50 m ou plus ⇒ Bajas a 50 m o más
+Drones UAV appelés ⇒ UAV llamados
+Le drone se gagne avec une série de 4 éliminations ⇒ El UAV se gana con una racha de 4 bajas
+Éliminations avec un silencieux ⇒ Bajas con silenciador
+Le silencieux se débloque au niveau 4 d'une arme, dans l'atelier de classe ⇒ El silenciador se desbloquea en el nivel 4 del arma, en el taller de clases
+Éliminations accroupi ⇒ Bajas agachado
+Cartes où vous avez terminé une partie ⇒ Sectores donde terminaste una partida
+Éliminations au pistolet-mitrailleur ⇒ Bajas con subfusil
+Éliminations en glissade ou en plein saut ⇒ Bajas deslizándote o en pleno salto
+Doubles éliminations ⇒ Dobles bajas
+Deux éliminations à moins de 4 secondes d'écart ⇒ Dos bajas con menos de 4 segundos entre una y otra
+Éliminations au fusil d'assaut ⇒ Bajas con fusil de asalto
+Éliminations au pistolet ⇒ Bajas con pistola
+Points capturés en Domination ⇒ Puntos capturados en Dominio
+Défi accompli ⇒ Desafío cumplido
+Tenue débloquée : {0} ⇒ Uniforme desbloqueado: {0}
+À porter depuis l'écran Tenues ⇒ Póntelo desde la pantalla Uniformes
+Accompli ⇒ Cumplido
+Défis ⇒ Desafíos
+Défis {0} / {1} ⇒ Desafíos {0} / {1}
+Tenues de défi ⇒ Uniformes de desafío
+Relevez leurs défis pour les débloquer ⇒ Cumple sus desafíos para desbloquearlos
+Tenue unique ⇒ Uniforme único
+Faite pour vous, personne d'autre ne peut la porter ⇒ Hecho para ti, nadie más lo puede usar
+Hors de la zone de combat ⇒ Fuera de la zona de combate
+Revenez avant la fin du compte à rebours ⇒ Vuelve antes de que termine la cuenta
+Chaleur ⇒ Calor
+Surchauffe ! Sortez du mecha ⇒ ¡Recalentado! Sal del meca
+Surchauffe ! Maintenir {0} pour sortir ⇒ ¡Recalentado! Mantén {0} para salir
+Surchauffe ! {0} Sortir du mecha ⇒ ¡Recalentado! {0} Sal del meca
+Canons ⇒ Cañones
+Monter dans le mecha ⇒ Subirse al meca
+Descendre du mecha ⇒ Bajarse del meca
+Maintenir {0} pour monter dans le mecha ⇒ Mantén {0} para subirte al meca
+Maintenir {0} pour descendre du mecha ⇒ Mantén {0} para bajarte del meca
+{0} Monter dans le mecha ⇒ {0} Subirse al meca
+{0} Descendre du mecha ⇒ {0} Bajarse del meca
+Votre mecha a explosé ⇒ Tu meca explotó
+Mecha allié détruit ⇒ Meca aliado destruido
+Mecha ennemi détruit ⇒ Meca enemigo destruido
+Prête ⇒ Listo
+Ennemi ⇒ Enemigo
+Trajectoire des grenades (en tenant une grenade) ⇒ Trayectoria de la granada (mientras la tienes en la mano)
+Frag ⇒ Fragmentación
+Grenade à fragmentation ⇒ Granada de fragmentación
+Elle explose 3,5 secondes après la cuillère. La garder en main raccourcit la mèche. ⇒ Estalla 3,5 segundos después de soltar la palanca. Si la aguantas en la mano, tarda menos.
+Flash ⇒ Cegadora
+Grenade incapacitante ⇒ Granada cegadora
+Elle aveugle et assourdit, d'autant plus qu'on est près et face à elle. Aucun dégât. ⇒ Ciega y ensordece, más de cerca y de frente. No hace daño.
+Fumigène ⇒ Humo
+Grenade fumigène ⇒ Granada de humo
+Un nuage épais d'environ sept mètres, pendant une quinzaine de secondes. Personne ne voit à travers. ⇒ Una nube espesa de unos siete metros durante unos quince segundos. Nadie ve a través.
+{0} grenade incapacitante ⇒ {0} granada cegadora
+{0} grenades incapacitantes ⇒ {0} granadas cegadoras
+{0} grenade fumigène ⇒ {0} granada de humo
+{0} grenades fumigènes ⇒ {0} granadas de humo
+Classe personnalisée {0} sur {1}. Choisissez une grenade ou le couteau de lancer, vous en avez deux à chaque vie ⇒ Clase propia {0} de {1}. Elige una granada o el cuchillo para lanzar; tienes dos por vida
+{0} accessoire ⇒ {0} accesorio
+{0} accessoires ⇒ {0} accesorios
+Principale ⇒ Principal
+{0} par vie ⇒ {0} por vida
+Un seul par classe ⇒ Uno por clase
+D'origine ⇒ Reserva
+Mèche ⇒ Mecha
+{0} s ⇒ {0} s
+Par vie ⇒ Por vida
+Effet ⇒ Efecto
+Aveugle jusqu'à {0} s ⇒ Ciega hasta {0} s
+{0} m ⇒ {0} m
+Nuage de {0} s ⇒ Nube de {0} s
+Largeur ⇒ Ancho
+Jusqu'à {0} de dégâts ⇒ Hasta {0} de daño
+Rayon ⇒ Radio
+Emplacements de la classe ⇒ Espacios de clase
+Couteau de lancer ⇒ Cuchillo para lanzar
+Il part presque droit et tue d'un coup s'il touche. Il se ramasse en passant dessus. ⇒ Vuela casi recto y elimina de un golpe. Pasa por encima para recogerlo.
+{0} couteau de lancer ⇒ {0} cuchillo para lanzar
+{0} couteaux de lancer ⇒ {0} cuchillos para lanzar
+Couteau de lancer récupéré ⇒ Recogiste el cuchillo
+Élimine d'un coup ⇒ Elimina de un golpe
+Vitesse ⇒ Velocidad
+{0} m/s ⇒ {0} m/s
+Au sol ⇒ En el suelo
+Se ramasse ⇒ Vuelve a recogerlo
+Nouveau ⇒ Nuevo
+Amélioré ⇒ Mejorado
+Corrigé ⇒ Corregido
+Version actuelle : {0}. Les {1} dernières mises à jour. ⇒ Versión actual: {0}. Las últimas {1} actualizaciones.
+Version actuelle : {0}. Dernières nouveautés. ⇒ Versión actual: {0}. Últimas novedades.
+Dernière ⇒ Última
+Version {0} ⇒ Versión {0}
+Mise à jour {0} · {1} ⇒ Actualización {0} · {1}
+Nouvelle version du jeu disponible. ⇒ Hay una versión nueva del juego.
+Nouvelle version du jeu disponible. Elle se chargera en quittant le salon. ⇒ Hay una versión nueva del juego. Se carga cuando salgas de la sala.
+Nouvelle version du jeu disponible. Elle se chargera à la fin de la partie. ⇒ Hay una versión nueva del juego. Se carga cuando termine la partida.
+Profil ⇒ Perfil
+Se connecter ⇒ Entrar
+Comptes indisponibles ici ⇒ Tu progreso queda en este dispositivo
+Niveau, statistiques et multijoueur ⇒ Nivel, estadísticas y en línea
+Profil de {0}, niveau {1} ⇒ Perfil de {0}, nivel {1}
+Serveur injoignable : réessayez dans un instant. ⇒ El servidor no responde: intenta de nuevo en un momento.
+Compte et progression ⇒ Cuenta y progreso
+<p class="hint">Chargement du profil...</p> ⇒ <p class="hint">Cargando el perfil...</p>
+Comptes indisponibles ⇒ Sin cuentas en esta versión
+Une erreur est survenue. ⇒ Hubo un error.
+Retour ⇒ Volver
+Enregistrer ⇒ Guardar
+Parties ⇒ Partidas
+Victoires ⇒ Victorias
+Taux de victoire ⇒ Porcentaje de victorias
+Ratio É/M ⇒ Bajas por muerte
+À la tête ⇒ Tiros a la cabeza
+Temps de jeu ⇒ Tiempo jugado
+Victoire ⇒ Victoria
+Défaite ⇒ Derrota
+Égalité ⇒ Empate
+Abandon ⇒ Abandono
+Niveau {0} ⇒ Nivel {0}
+{0} · {1} XP en tout ⇒ {0} · {1} XP en total
+{0} / {1} XP avant le niveau {2} ⇒ {0} / {1} XP para el nivel {2}
+Niveau maximal ⇒ Nivel máximo
+Dernières parties ⇒ Partidas recientes
+<p class="hint">Aucune partie enregistrée. Jouez une partie pour gagner de l'XP.</p> ⇒ <p class="hint">Aún no hay partidas. Juega una para ganar XP.</p>
+Résultat ⇒ Resultado
+É / M ⇒ B / M
+Date ⇒ Fecha
+Erreur. ⇒ Error.
+Niveau {0} ! ⇒ ¡Nivel {0}!
+{0} classe personnalisée débloquée ⇒ {0} clase propia desbloqueada
+{0} classes personnalisées débloquées ⇒ {0} clases propias desbloqueadas
+Partie non enregistrée. <b>Connectez-vous</b> (Profil) pour gagner de l'XP du compte. ⇒ Progreso guardado en este dispositivo.
+Progression gardée sur cet appareil ⇒ Progreso guardado en este dispositivo
+Partie solo : XP réduite de moitié ⇒ Partida solo: mitad de XP
+Riposte: Frontline, FPS gratuit dans le navigateur ⇒ Camboya en peligro
+Notifications : {0} non lue ⇒ Notificaciones: {0} sin leer
+Notifications : {0} non lues ⇒ Notificaciones: {0} sin leer
+Notifications ⇒ Notificaciones
+Aucun joueur trouvé. ⇒ No se encontró ningún jugador.
+Réessayer ⇒ Intentar de nuevo
+Vous avez atteint le niveau {0} ! ⇒ ¡Llegaste al nivel {0}!
+Classement des joueurs ⇒ Clasificación
+Le serveur de jeu est saturé. Réessayez dans un instant. ⇒ El servidor de juego está lleno. Intenta en un momento.
+Connexion au serveur de jeu en cours. ⇒ Conectando con el servidor de juego.
+Le serveur de jeu est injoignable. ⇒ El servidor de juego no responde.
+L'hôte ne répond pas. Réessayez, ou demandez-lui de créer un nouveau salon. ⇒ El anfitrión no responde. Intenta de nuevo o pídele que cree otra sala.
+votre adresse IP n'est pas visible des autres joueurs ⇒ los demás jugadores no ven tu dirección IP
+En partie ⇒ En partida
+Hôte : {0} ⇒ Anfitrión: {0}
+Privé ⇒ Privada
+Public ⇒ Pública
+Jouer maintenant ⇒ Jugar ya
+La partie commence dans ⇒ La partida empieza en
+En avant ! ⇒ ¡Vamos!
+Entre amis ⇒ Con amigos
+Vous réglez la partie et invitez vos amis ⇒ Tú configuras la partida e invitas a tus amigos
+Rejoindre un salon ⇒ Entrar a una sala
+Avec le code ou le lien de l'hôte ⇒ Con el código o el enlace del anfitrión
+Paramètres de partie ⇒ Ajustes de la partida
+Inviter des amis ⇒ Invitar amigos
+Vos amis tapent ce code dans Rejoindre un salon, ou ouvrent le lien. ⇒ Tus amigos escriben este código en Entrar a una sala, o abren el enlace.
+Code copié ⇒ Código copiado
+Copier le code ⇒ Copiar el código
+Lien copié ⇒ Enlace copiado
+Copiez-le à la main ⇒ Cópialo a mano
+Copier le lien ⇒ Copiar el enlace
+Rejoignez mon salon {0} ⇒ Entra a mi sala {0}
+Bot ⇒ Máquina
+Communauté ⇒ Comunidad
+Connexion au salon... ⇒ Conectando a la sala...
+Vous êtes déjà dans ce salon depuis un autre onglet. ⇒ Ya estás en esta sala en otra pestaña.
+La partie a été interrompue, son hôte est parti. ⇒ La partida se interrumpió: el anfitrión se fue.
+En attente de joueurs ⇒ Esperando jugadores
+Départ imminent ⇒ Ya casi empieza
+Lancement ⇒ Iniciando
+Connexion perdue. Nouvel essai... ⇒ Se perdió la conexión. Reintentando...
+Partie en cours ⇒ Partida en curso
+Début dans {0} s ⇒ Empieza en {0} s
+Lancement de la partie... ⇒ Iniciando la partida...
+Connexion à la partie... ⇒ Entrando a la partida...
+Au salon ⇒ En la sala
+Avec son code ou son lien d'invitation ⇒ Con su código o enlace de invitación
+Connexion perdue. La partie continue chez un autre joueur. ⇒ Se perdió la conexión. La partida sigue con otro anfitrión.
+L'hôte est parti. Vous hébergez maintenant la partie. ⇒ El anfitrión se fue. Ahora tú diriges la partida.
+La partie continue avec un nouvel hôte. ⇒ La partida sigue con otro anfitrión.
+Ne quittez pas ⇒ Espera un momento
+Migration de l'hôte ⇒ Cambio de anfitrión
+Un autre joueur reprend la partie. ⇒ Otro jugador está tomando la partida.
+Vous devenez l'hôte de la partie. ⇒ Pasas a ser el anfitrión.
+Reconnexion ⇒ Reconectando
+Connexion perdue. Retour dans la partie... ⇒ Se perdió la conexión. Volviendo a la partida...
+La connexion au serveur de jeu est perdue. ⇒ Se perdió la conexión con el servidor de juego.
+{0} est de retour. ⇒ {0} volvió.
+{0} a perdu la connexion. ⇒ {0} perdió la conexión.
+Jouer ⇒ Jugar
+Seul, entre amis ou en ligne ⇒ Solo o en línea con amigos
+Armes, accessoires et camouflages ⇒ Armas, accesorios y camuflajes
+Vous contre des bots, sans connexion. Pour s'entraîner. ⇒ Tú contra las máquinas, sin conexión. Para practicar.
+Seul contre des bots, entre amis ou en ligne ⇒ Contra las máquinas o en línea con amigos
+Multijoueur ⇒ En línea
+Un salon privé contre des bots. Invitez vos amis connectés depuis le salon. ⇒ Crea una sala, configura la partida e invita con un enlace o un código.
+Salon privé ⇒ Sala privada
+Installez le jeu sur votre écran d'accueil. Plein écran, sans barre d'adresse. ⇒ Instala el juego en tu pantalla de inicio. Pantalla completa, sin barra de dirección.
+Installer ⇒ Instalar
+Amis ⇒ Amigos
+Annuler ⇒ Cancelar
+Photo de profil ⇒ Foto de perfil
+Aperçu ⇒ Vista previa
+Zoom ⇒ Acercar
+Choisir une image ⇒ Elegir una imagen
+Retirer la photo ⇒ Quitar la foto
+Plein écran en paysage. Tout l'écran pour jouer ⇒ Pantalla completa horizontal. Toda la pantalla para jugar
+Une icône sur l'écran d'accueil. Un toucher et c'est parti ⇒ Un ícono en tu pantalla de inicio. Un toque y a jugar
+Le même jeu. Même progression, parties en ligne comprises ⇒ El mismo juego y el mismo progreso, también en línea
+Installer l'application ⇒ Instalar la aplicación
+Tournez votre appareil ⇒ Gira tu dispositivo
+Le jeu se joue en mode paysage. ⇒ El juego se juega en horizontal.
+Mecha en approche ⇒ Meca en camino
+Mecha allié en approche ({0}) ⇒ Meca aliado en camino ({0})
+Mecha ennemi en approche ! ⇒ ¡Meca enemigo en camino!
+Mecha : vous êtes ciblé ! ⇒ Meca: ¡te están apuntando!
+Compte ⇒ Cuenta
+Connexion ⇒ Entrar
+Confidentialité ⇒ Privacidad
+Modifier ⇒ Editar
+Retirer ⇒ Quitar
+Touchez : réapparaître tout de suite ⇒ Toca para reaparecer ya
+Contrôles tactiles ⇒ Controles táctiles
+Activés ⇒ Activados
+Désactivés ⇒ Desactivados
+Joystick (à gauche) ⇒ Palanca (izquierda)
+Se déplacer. Poussé au-delà du cercle, il fait sprinter (réglable avec le bouton Courir) ⇒ Moverse. Si la empujas más allá del círculo, corres (se ajusta con el botón Correr)
+Glisser (à droite) ⇒ Deslizar (derecha)
+Regarder autour de soi ⇒ Mirar alrededor
+Boutons de tir ⇒ Botones de disparo
+Viser ⇒ Apuntar
+Un appui épaule, un autre range. Un appui long vise tant que le doigt reste posé ⇒ Un toque apunta, otro baja el arma. Si lo mantienes, apunta mientras tengas el dedo puesto
+Sauter, s'accroupir ⇒ Saltar, agacharse
+S'accroupir en sprintant fait une glissade ⇒ Agacharte mientras corres te desliza
+Recharger, changer d'arme ⇒ Recargar, cambiar de arma
+Boutons à droite de l'écran ⇒ Botones a la derecha de la pantalla
+Appuyer dégoupille, relâcher lance ⇒ Presiona para quitar el seguro, suelta para lanzar
+Un appui donne un coup. Maintenu, il sort le couteau pour courir plus vite. Changer d'arme le range ⇒ Un toque golpea. Si lo mantienes, sacas el cuchillo y corres más rápido. Cambiar de arma lo guarda
+Le bouton de ramassage apparaît près d'une arme au sol ⇒ El botón de recoger aparece cerca de un arma en el suelo
+Séries d'éliminations ⇒ Rachas
+Boutons jaunes à gauche, quand elles sont prêtes ⇒ Botones amarillos a la izquierda, cuando están listas
+Pause, scores, discussion ⇒ Pausa, puntajes, chat
+Boutons en haut à droite ⇒ Botones arriba a la derecha
+Joystick à gauche ⇒ Palanca a la izquierda
+Glissez à droite ⇒ Desliza a la derecha
+pour regarder autour de vous. ⇒ para mirar alrededor.
+pour avancer. Poussé au-delà du cercle, il fait sprinter. ⇒ para moverte. Si la empujas más allá del círculo, corres.
+Boutons : tirer, viser, sauter, s'accroupir (glissade en sprint), recharger, grenade, couteau. ⇒ Botones: disparar, apuntar, saltar, agacharse (te deslizas al correr), recargar, granada, cuchillo.
+Le tir part tout seul quand le réticule est sur un ennemi. Boutons : viser, sauter, s'accroupir (glissade en sprint), recharger, grenade, couteau. ⇒ Disparas solo cuando la mira está sobre un enemigo. Botones: apuntar, saltar, agacharse (te deslizas al correr), recargar, granada, cuchillo.
+Le tir part tout seul quand le réticule est sur un ennemi. Touchez deux fois l'écran pour viser. Boutons : sauter, s'accroupir (glissade en sprint), recharger, grenade, couteau. ⇒ Disparas solo cuando la mira está sobre un enemigo. Toca dos veces la pantalla para apuntar. Botones: saltar, agacharse (te deslizas al correr), recargar, granada, cuchillo.
+Touchez deux fois l'écran pour viser. Boutons : tirer, sauter, s'accroupir (glissade en sprint), recharger, grenade, couteau. ⇒ Toca dos veces la pantalla para apuntar. Botones: disparar, saltar, agacharse (te deslizas al correr), recargar, granada, cuchillo.
+Visée au double toucher (sans bouton Viser) ⇒ Apuntar con doble toque (sin botón Apuntar)
+Touchez pour commencer ⇒ Toca para empezar
+Confirmer ⇒ Confirmar
+Tirer ⇒ Disparar
+Sauter ⇒ Saltar
+S'accroupir ⇒ Agacharse
+Ramasser ⇒ Recoger
+Retenir son souffle ⇒ Aguantar la respiración
+Frappe ⇒ Ataque
+Hélico ⇒ Helicóptero
+Voir ⇒ Mostrar
+Inviter ⇒ Invitar
+Vos amis ⇒ Tus amigos
+Dans un salon ⇒ En una sala
+Sprinter, retenir son souffle en lunette ⇒ Correr, aguantar la respiración con mira
+Se déplacer (analogique). L3 (appui sur le bâton) pour sprinter, en lunette pour retenir son souffle ⇒ Moverse. L3 (presiona la palanca) para correr y, con mira, aguantar la respiración
+Le serveur de jeu est injoignable depuis ce poste. Connexion coupée, réseau très restrictif ou serveur en maintenance. Réessayez dans un instant. ⇒ No hay conexión con el servidor de juego. Revisa tu internet e intenta de nuevo.
+Touchez : passer et réapparaître ⇒ Toca: saltar y reaparecer

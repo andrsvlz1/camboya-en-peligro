@@ -1,0 +1,33 @@
+# Secretos: NUNCA subir (firma de la APK)
+*.jks
+*.clave
+.env
+.env.*
+
+# Registros con visitas de personas
+accesos.jsonl
+*.log
+
+# Referencias de otros autores (se clonan aparte)
+/ref/
+
+# Se regenera con los programas del proyecto
+/tiro/pub/
+/tiro/pub_viejo/
+/tiro/crudo/
+/tiro/capturas/
+/medellin/pub/
+/medellin/capturas/
+/medellin/datos/crudo/
+/medellin/datos/crudo_juan23/
+/medellin/datos/revision/
+/medellin/datos/fotos/
+/medellin/comparacion_*.jpg
+
+__pycache__/
+node_modules/
+.DS_Store
+*.apk
+
+# Animaciones de Mixamo (Adobe): se pueden usar dentro del juego, no repartir sueltas
+/tiro/assets/anim/clips.*

@@ -1,0 +1,473 @@
+0|Dron en vuelo
+1|Satélite en línea
+2|PEM activado
+3|Meca
+4|Un meca cae en la zona que elijas y defiende el lugar. Súbete para manejarlo. Al final explota, así que bájate antes.
+5|Dron kamikaze
+6|Dron
+7|Manejas un dron explosivo durante 30 segundos. Estalla al chocar o cuando disparas. Tu soldado queda indefenso.
+8|PEM
+9|Bloquea al equipo enemigo durante 25 segundos. Sin minimapa ni rachas, y se apagan su UAV y su satélite.
+10|Satélite
+11|Durante 30 segundos el minimapa muestra a los enemigos en vivo y hacia dónde miran. Solo un PEM lo corta.
+12|Durante 30 segundos el minimapa muestra a los enemigos cada 3 segundos.
+13|Dos aviones bombardean la zona que elijas en el mapa. Un techo protege bien.
+14|Un helicóptero dispara a los enemigos al descubierto durante 34 segundos. Lo pueden derribar.
+15|Fusiles de asalto
+16|Subfusiles
+17|Francotiradores
+18|Escopetas
+19|Pistolas
+20|Fusil de asalto
+21|La carabina de referencia. Precisa y controlable a cualquier distancia.
+22|Subfusil
+23|El subfusil de los grupos de intervención. Dispara rápido, patea poco y de cerca es temible.
+24|Fusil de francotirador
+25|Fusil de cerrojo del ejército británico. Un tiro al torso basta, a cualquier distancia.
+26|Escopeta
+27|Semiautomática de la marina. Ocho perdigones por tiro, devastadora en espacios cerrados.
+28|Pistola
+29|El arma corta reglamentaria. Confiable y rápida de sacar.
+30|El fusil más común del mundo. Patea fuerte, pero cada bala pega duro.
+31|Fusil de combate de fuerzas especiales. Cartucho pesado: tres tiros al torso bastan.
+32|El «clarín» francés. Compacto y capaz de más de mil tiros por minuto.
+33|Ultracompacto. Cuarenta balas, casi sin retroceso y rápido de apuntar.
+34|El .45 ACP en ráfagas. Cadencia medida y balas pesadas: de cerca bastan tres.
+35|Mil doscientos tiros por minuto. Arrasa en los pasillos, pero el cargador vuela.
+36|Fusil de precisión semiautomático. Dos tiros al torso o uno a la cabeza.
+37|Fusil antimaterial calibre .50. Cualquier impacto es mortal, pero es pesado y lento.
+38|La escopeta de bombeo de policías y cazadores. Más cerrada y de mayor alcance, con un bombeo entre tiros.
+39|Escopeta automática. Trescientos tiros por minuto, veinte en el tambor ampliado.
+40|La .45 ACP de fuerzas especiales. Menos balas que la M9, pero más daño.
+41|Pistola automática. Vacía el cargador en menos de dos segundos.
+42|La .50 Action Express. Dos tiros al torso o uno a la cabeza, pero solo siete balas.
+43|Asalto
+44|Sirve para todo, cómoda a cualquier distancia.
+45|Limpiador
+46|Velocidad y cadencia para pelear de cerca.
+47|Francotirador
+48|Un tiro al torso basta. Al apuntar, aguanta la respiración para estabilizar la mira.
+49|Rompepuertas
+50|Devastadora en interiores, inofensiva a más de veinte metros.
+51|Mira
+52|Boca
+53|Cañón
+54|Bajo el cañón
+55|Riel lateral
+56|Cargador
+57|Culata
+58|Munición
+59|Boca y cañón
+60|Cargador y munición
+61|Punto rojo
+62|Un punto luminoso sobre el vidrio. Se apunta rápido y claro.
+63|Holográfica
+64|Retícula circular en una ventana amplia. Apuntas con los dos ojos abiertos, un poco más lento.
+65|Mira de combate 4x. Más alcance y precisión, a cambio de menos campo de visión y un apuntado más lento.
+66|Silenciador
+67|Disparo apagado, sin fogonazo ni trazadora. Baja un poco el alcance y el daño.
+68|Compensador
+69|Salidas de gas hacia arriba. El cañón sube mucho menos, pero se va un poco más a los lados.
+70|Freno de boca
+71|Retroceso más recto, pero con más fogonazo y vista más movida.
+72|Choke cerrado
+73|Cierra la dispersión. Los perdigones llegan más lejos.
+74|Cañón largo
+75|Más alcance y precisión al apuntar. El arma pesa más.
+76|Cañón corto
+77|Un arma más ágil. Menos alcance y retroceso más seco.
+78|Empuñadura vertical
+79|Buen agarre con la otra mano. Doma el retroceso, pero tarda más en apuntar.
+80|Empuñadura angular
+81|Apunta más rápido y mejora el tiro desde la cadera. No cambia el retroceso vertical.
+82|Bípode
+83|Agachado y quieto, casi sin retroceso ni dispersión. De pie, el arma pesa más.
+84|Mira láser
+85|Un punto rojo marca dónde pega. Mucha más precisión desde la cadera.
+86|Cargador rápido
+87|Cargador con correa. Recargas en una cuarta parte menos de tiempo.
+88|Cargador ampliado
+89|Un cincuenta por ciento más de balas. Más pesado y un poco más lento de cambiar.
+90|Culata reforzada
+91|El arma se mantiene mejor en línea. Pesa más.
+92|Sin culata
+93|Compacta y ágil, pero mucho más difícil de controlar.
+94|Punta hueca
+95|Balas expansivas. Más daño, menos alcance efectivo.
+96|Bala única
+97|Una sola bala pesada en vez de perdigones. Precisa y eficaz a media distancia.
+98|Tubo ampliado
+99|Daño
+100|Alcance
+101|Cadencia
+102|Capacidad del cargador
+103|Tiempo de recarga
+104|Tiempo de apuntado
+105|Aumento
+106|Dispersión desde la cadera
+107|Dispersión apuntando
+108|Retroceso vertical
+109|Retroceso horizontal
+110|Golpe del arma
+111|Movilidad
+112|Fogonazo
+113|Movimiento de la vista
+114|Tiro silencioso: las máquinas solo lo oyen de muy cerca
+115|Punto láser visible al disparar desde la cadera
+116|Desplegado (agachado y quieto), menos retroceso y dispersión
+117|Una sola bala pesada, sin dispersión
+118|Desierto
+119|Selva
+120|Urbano
+121|Nieve
+122|Tigre
+123|Cobalto
+124|Brasa
+125|Diamante
+126|Máximo tres rachas. Quita una antes de elegir otra.
+127|Sube la {0} al nivel {1} (vas en el {2})
+128|Nivel de arma {0} (vas en el {1})
+129|nivel de arma {0} (vas en el {1})
+130|Camuflaje {0}
+131|+{0} XP · {1} bajas
+132|nivel {0}{1}
+133|Clase {0}
+134|Una clase hecha por ti: armas, accesorios y camuflajes.
+135|Esta clase no se puede editar.
+136|Este accesorio no le sirve a esta arma.
+137|Accesorio bloqueado: {0}.
+138|Un arma lleva máximo {0} accesorios. Quita uno.
+139|Novato
+140|Normal
+141|Veterano
+142|¡Granada!
+143|Granada
+144|Tú
+145|Cuchillo
+146|Entrega del meca
+147|Toca una zona de entrega
+148|No hay zona de entrega en este mapa
+149|Rachas bloqueadas por un PEM
+150|Satélite aliado ({0})
+151|Satélite enemigo en línea
+152|PEM aliado ({0})
+153|PEM enemigo, tus aparatos están bloqueados
+154|UAV en línea
+155|Enlace del dron
+156|Apoyo aéreo
+157|Objetivo confirmado
+158|Cancelado
+159|Elige un objetivo
+160|Ataque aéreo en camino
+161|Ataque aéreo
+162|Cambiar {0} por {1}
+163|Mantén {0} para cambiar {1} por {2}
+164|Helicóptero
+165|Presiona para llamarlo
+166|Helicóptero: ¡te están apuntando!
+167|Helicóptero derribado
+168|Helicóptero en camino
+169|Helicóptero aliado ({0})
+170|¡Helicóptero enemigo! Cúbrete
+171|Derribaron tu helicóptero
+172|Helicóptero enemigo derribado
+173|El helicóptero aliado se fue
+174|El helicóptero enemigo se fue
+175|Ya hay un helicóptero en el aire
+176|Dron kamikaze aliado ({0})
+177|¡Dron kamikaze enemigo!
+178|Dron derribado
+179|{0} Detonar
+180|Detonar
+181|Señal bloqueada
+182|Primera racha
+183|Segunda racha
+184|Tercera racha
+185|{0} listo: {1}
+186|{0} listo
+187|Tiro a la cabeza
+188|Baja
+189|Bono por tiro a la cabeza
+190|Bono por combo
+191|Ayuda para apuntar (táctil, control, panel táctil)
+192|Normal
+193|Apagado
+194|Disparo automático (cuando la mira está sobre un enemigo, el botón de apuntar reemplaza al de disparar)
+195|Disparar al soltar (francotiradores: presiona para apuntar y suelta para disparar)
+196|Vibración (acierto, baja, daño recibido)
+197|Opacidad de los botones
+198|Asistencia
+199|UAV aliado ({0})
+200|UAV enemigo en línea
+201|Ataque aéreo aliado
+202|¡Ataque aéreo enemigo!
+203|Doble baja
+204|Triple baja
+205|Cuádruple baja
+206|Racha de {0} bajas
+207|<em>a la cabeza</em>
+208|Te eliminó
+209|Te eliminaste solo
+210|Cayó al vacío
+211|Se perdió fuera de la zona
+212|Primero en llegar a {0} · vas {1}
+213|{0} Recargar
+214|{0} Aguanta la respiración
+215|(máquina)
+216|Posiciones, primero en llegar a {0}
+217|Nombre
+218|Puntaje
+219|Bajas
+220|Muertes
+221|Asistencias
+222|Promedio
+223|Posiciones
+224|Ganador: {0}
+225|{0} en {1} s
+226|Volver a la sala
+227|Volver al menú
+228|Primero en llegar a {0} puntos
+229|Primero en llegar a {0}
+230|Bajas
+231|Precisión
+232|Mejor racha
+233|Jugar otra vez
+234|Salir de la partida
+235|Terminar la partida
+236|{0}: la llevas en tu próxima aparición
+237|Preparando efectos
+238|Iluminando la escena
+239|Preparando soldados
+240|Preparando menús
+241|Listo
+242|Falló la carga: {0}. Recarga la página o pon la calidad en Baja.
+243|Este navegador no tiene WebGL.
+244|{0} · {1} m
+245|{0} Reaparecer ya
+246|{0} o {1} Reaparecer ya
+247|+{0} XP
+248|Cargando texturas
+249|Preparando materiales
+250|Construyendo {0}
+251|Calculando la luz del mapa
+252|Calculando las rutas de las máquinas
+253|Tomando la vista satelital del mapa
+254|Iluminación HDRI
+255|Compilando efectos
+256|Última repetición
+257|Repetición
+258|{0} Ir a los resultados
+259|{0} Saltar y reaparecer
+260|{0} o {1} Ir a los resultados
+261|{0} o {1} Saltar y reaparecer
+262|Sacaron a {0} de la sala.
+263|El anfitrión te sacó de la sala.
+264|silenciado
+265|Quitar silencio
+266|Silenciar
+267|Volver a ver los mensajes de este jugador
+268|Dejar de ver los mensajes de este jugador
+269|Confirmar
+270|Sacar
+271|Sacar a este jugador de la sala (no podrá volver)
+272|Caída
+273|Conectado a la sala. Sin problemas de conexión.
+274|El servidor no conoce esta sala. Revisa el código.
+275|No se encontró esta sala. El código está mal o el anfitrión la cerró.
+276|No hay conexión con el servidor de juego. Revisa tu internet.
+277|No hay conexión con el servidor de juego. Revisa tu internet.
+278|El servidor no conoce esta sala. El anfitrión cerró la pestaña o perdió la conexión. Pídele que cree otra.
+279|Informe del anfitrión. Envíalo junto con el del jugador que no se puede conectar.
+280|conectado
+281|sin conexión
+282|en curso
+283|sin configurar
+284|sin usar
+286|sin usar
+293|Copiar el informe de conexión
+294|Informe copiado
+295|No se pudo copiar
+296|Soldado
+297|Creando la sala...
+298|Sala abierta: envía el enlace a tus amigos y luego inicia la partida.
+299|Sala abierta. Envía el enlace a tus amigos y luego inicia la partida.
+300|El servidor de juego no responde.
+301|El código de una sala tiene 5 caracteres.
+302|Conectando a la sala {0}...
+303|El anfitrión cerró la sala o se perdió la conexión.
+304|Falló la conexión con el anfitrión.
+305|Conectando a la sala {0}...
+306|Conectado.
+307|Sala no encontrada. Revisa el código; quizá el anfitrión la cerró.
+308|Esta sala está llena.
+309|Este navegador no permite jugar en línea.
+310|El servidor no responde. Intenta de nuevo en un momento.
+311|Falló la conexión ({0}).
+312|error desconocido
+313|Crea una sala y envía el enlace a tus amigos, o entra con el código de una sala.
+314|Saliste de la sala.
+315|{0} cambió de conexión{1}.
+316|(servidor)
+317|{0} entró a la sala.
+318|{0} salió de la sala.
+319|Cargando: {0}
+320|(empieza sin ellos en {0} s)
+321|Partida cancelada: no se pudo cargar el mapa.
+322|Estás en la sala. Esperando a que el anfitrión inicie.
+323|El anfitrión canceló la partida.
+324|Esta sala está llena (8 jugadores).
+325|Tu versión del juego es distinta a la del anfitrión. Recarga la página.
+326|{0} entró a la partida
+327|{0} salió de la partida
+328|Ataque aéreo aliado ({0})
+329|Helicóptero: ¡te están apuntando!
+330|No se puede llegar al anfitrión. Parece que la red bloquea la conexión.
+331|El anfitrión ya no responde.
+332|tú
+333|anfitrión
+334|en partida
+335|mapa listo
+336|cargando
+337|en línea
+338|Cambiar de equipo
+339|Pasar a este jugador al otro equipo
+340|Nadie
+341|Cargando la partida...
+342|Iniciar la partida
+343|Entrar a la partida
+344|Esperando al anfitrión
+345|El modo en línea no está disponible. Recarga la página.
+346|Invitación a la sala {0}. Conectando apenas termine de cargar.
+347|Rachas
+348|Pequeño
+349|Grande
+350|Estás en la sala {0}. Si inicias una partida aquí, sales de ella.
+351|No
+352|Sí
+353|Reacciones lentas y mala puntería, para ir aprendiendo.
+354|Un rival parejo, que apunta y reacciona como un jugador promedio.
+355|Reacciones rápidas y buena puntería. Saltan, se deslizan y rodean como jugadores de verdad.
+356|Nivel {1}: {0} espacio de clase propia de {2}
+357|Nivel {1}: {0} espacios de clase propia de {2}
+358|, el próximo en el nivel {0}.
+359|, todos desbloqueados.
+360|Propia
+361|Predeterminada
+362|Bloqueado
+363|+ Crear una clase
+364|<span class="cb">Activa</span>
+365|Espacio propio {0}
+366|Necesitas nivel {0}
+367|Juega y sube de nivel para desbloquear este espacio. Ahí armas tu propia clase (armas, accesorios, camuflajes) y le pones nombre.
+368|Tu nivel: {0}{1}
+369|(en este dispositivo)
+370|Espacio libre
+371|Arma tu clase. Arma principal, pistola, accesorios puestos sobre el arma en 3D y camuflajes. Le puedes poner nombre.
+372|<div class="cp-btns"><button type="button" class="btn cp-edit" data-act="create">Crear esta clase</button></div>
+373|<p class="hint">Arma tus propias clases en el taller, desde el menú principal (Clases) o al entrar a la partida.</p>
+374|¿Borrar la clase {0}?
+375|Borrar
+376|Conservar
+377|Editar clase
+378|<p class="hint">Clase predeterminada: no se puede editar. Arma la tuya en un espacio propio (Clases).</p>
+379|nivel {0}
+380|Secundaria
+381|Equipo
+382|{0} granada de fragmentación
+383|{0} granadas de fragmentación
+384|{0} balas
+385|Equipar ya
+386|Clase actual: {0}.
+387|Acabas de aparecer. Puedes equipar la clase {0} de una vez{1}.
+388|La clase {0} se equipa en tu próxima aparición.
+389|Clase {0} equipada
+390|Cambiar el idioma recarga el juego. Vas a salir de la sala. ¿Continuar?
+391|Juego
+392|Idioma
+393|Automático
+394|Sensibilidad
+395|Campo de visión
+396|Invertir el eje vertical
+397|Pantalla táctil
+398|Apuntado
+399|Control
+400|Interfaz
+401|Imagen
+402|Pantalla y solución de problemas
+403|Teclas
+404|Mouse y teclas fijas
+405|Marcas de aliados (sobre la cabeza)
+406|Pantalla completa en partida (al iniciar; Esc retoma sin clic)
+407|Sonido
+408|Volumen general
+409|Música del menú
+410|Anuncios de voz (rachas, objetivos)
+411|Video
+412|Calidad
+413|Alta
+414|Media
+415|Baja
+416|Oclusión ambiental
+417|Rayos de sol
+418|Pasto en 3D
+419|Resolución dinámica
+420|Sin límite
+421|Mitad de la frecuencia
+422|Ahorro de batería (30 cuadros por segundo; el juego ajusta la imagen a tu dispositivo)
+423|Límite de cuadros
+424|Mostrar rendimiento
+425|Pantalla completa
+426|Controles
+427|Mouse
+428|Panel táctil
+429|Sensibilidad del panel táctil
+430|Controles de panel táctil (disparo automático, doble clic para apuntar)
+431|Disparo automático (con la mira sobre un enemigo, el clic ya no dispara)
+432|Apuntar con doble clic o toque de dos dedos (otro baja el arma)
+433|Apuntado fijo con el mouse (un clic derecho apunta, otro baja el arma)
+434|Desliza para mirar, doble clic o dos dedos para apuntar. Dispara solo cuando la mira está sobre un enemigo
+435|Panel táctil detectado. Disparo automático y doble clic para apuntar (Opciones, Juego)
+436|Mouse detectado. El clic izquierdo vuelve a disparar (Opciones, Juego)
+437|Mira, clic izquierdo dispara, clic derecho apunta
+438|Recargar
+439|Cambiar de arma
+440|Granada (mantén para tenerla en la mano)
+441|Cuchillo (mantén para tenerlo en la mano)
+442|Tabla de puntajes
+443|Esc
+444|Enter
+445|Menú de pausa: clase, opciones, salir
+446|Si inicias una partida solo, sales de la sala
+447|Clase:
+448|Partida en línea
+449|Solo
+450|en línea
+451|solo
+452|Cargando el mapa
+453|No se pudo cargar el mapa ({0}). Recarga la página o pon la calidad en Baja.
+454|Listo para entrar
+455|Esperando a los demás jugadores
+456|Entrar
+457|Entras automáticamente en
+458|{0} · primero en llegar a {1}
+459|{0} · primero en llegar a {1} puntos
+460|(faltan {0} s)
+461|La partida sigue durante la pausa
+462|Partida en pausa
+463|Mejor rival
+464|Tiempo restante
+465|Tu partida
+466|Eres {0}
+467|Luego {0} en tu próxima aparición
+468|Sin mensajes. Presiona T para escribir.
+469|Duelo por equipos
+470|Equipo
+471|6 contra 6 (tú y 5 aliados)
+472|Límite de bajas
+473|bajas
+474|Dos equipos de seis. Gana el primero que llegue al límite de bajas.
+475|Todos contra todos
+476|Todos contra todos
+477|Todos contra todos, sin equipos
+478|Todos contra todos: tú y 7 máquinas (8 jugadores)
+479|Nadie es tu aliado. Gana el primero que llegue al límite de bajas.

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="nombre">Camboya en peligro</string>
+  <string name="servidor">https://tahoe-ozone-belt-jay.trycloudflare.com/</string>
+  <style name="Juego" parent="android:Theme.Material.NoActionBar.Fullscreen">
+    <item name="android:windowBackground">@android:color/black</item>
+    <item name="android:colorAccent">#E07830</item>
+    <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+  </style>
+</resources>

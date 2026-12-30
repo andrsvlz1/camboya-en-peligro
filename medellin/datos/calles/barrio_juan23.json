@@ -1,0 +1,2892 @@
+[
+{
+"i": 45,
+"n": "Calle 49A",
+"largo": 201,
+"ancho": 5.81,
+"pend": 27,
+"estorbos": {},
+"saltos": 0,
+"casas": 42,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+435.5,
+303.7
+]
+},
+{
+"i": 47,
+"n": "",
+"largo": 151,
+"ancho": 5.24,
+"pend": 23,
+"estorbos": {},
+"saltos": 0,
+"casas": 20,
+"hundidas": 5,
+"sin_puerta": 0,
+"nota": 97,
+"c": [
+338.8,
+318.8
+]
+},
+{
+"i": 52,
+"n": "",
+"largo": 170,
+"ancho": 6.29,
+"pend": 19,
+"estorbos": {},
+"saltos": 0,
+"casas": 42,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+108.6,
+404.0
+]
+},
+{
+"i": 53,
+"n": "",
+"largo": 298,
+"ancho": 4.95,
+"pend": 28,
+"estorbos": {},
+"saltos": 0,
+"casas": 64,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+239.0,
+144.6
+]
+},
+{
+"i": 54,
+"n": "Calle 48E",
+"largo": 128,
+"ancho": 5.67,
+"pend": 19,
+"estorbos": {},
+"saltos": 0,
+"casas": 28,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+63.1,
+308.4
+]
+},
+{
+"i": 55,
+"n": "",
+"largo": 49,
+"ancho": 5.4,
+"pend": 24,
+"estorbos": {},
+"saltos": 0,
+"casas": 15,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-44.5,
+103.8
+]
+},
+{
+"i": 58,
+"n": "",
+"largo": 28,
+"ancho": 5.4,
+"pend": 22,
+"estorbos": {},
+"saltos": 0,
+"casas": 13,
+"hundidas": 2,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+-52.8,
+66.6
+]
+},
+{
+"i": 59,
+"n": "",
+"largo": 451,
+"ancho": 4.65,
+"pend": 31,
+"estorbos": {},
+"saltos": 0,
+"casas": 78,
+"hundidas": 4,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+-251.9,
+-289.4
+]
+},
+{
+"i": 166,
+"n": "",
+"largo": 15,
+"ancho": 6.97,
+"pend": 28,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-497.3,
+386.1
+]
+},
+{
+"i": 183,
+"n": "",
+"largo": 86,
+"ancho": 2.84,
+"pend": 19,
+"estorbos": {},
+"saltos": 0,
+"casas": 19,
+"hundidas": 4,
+"sin_puerta": 2,
+"nota": 96,
+"c": [
+-180.7,
+458.9
+]
+},
+{
+"i": 184,
+"n": "Carrera 102",
+"largo": 67,
+"ancho": 2.6,
+"pend": 14,
+"estorbos": {},
+"saltos": 0,
+"casas": 19,
+"hundidas": 4,
+"sin_puerta": 0,
+"nota": 97,
+"c": [
+-265.5,
+406.1
+]
+},
+{
+"i": 211,
+"n": "",
+"largo": 19,
+"ancho": 2.6,
+"pend": 16,
+"estorbos": {},
+"saltos": 0,
+"casas": 1,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-251.1,
+-458.9
+]
+},
+{
+"i": 212,
+"n": "",
+"largo": 12,
+"ancho": 3.0,
+"pend": 13,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-259.3,
+-440.8
+]
+},
+{
+"i": 213,
+"n": "",
+"largo": 12,
+"ancho": 3.29,
+"pend": 13,
+"estorbos": {},
+"saltos": 0,
+"casas": 2,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-283.6,
+-432.0
+]
+},
+{
+"i": 214,
+"n": "",
+"largo": 13,
+"ancho": 2.6,
+"pend": 15,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-247.7,
+-474.4
+]
+},
+{
+"i": 216,
+"n": "",
+"largo": 16,
+"ancho": 2.8,
+"pend": 9,
+"estorbos": {},
+"saltos": 0,
+"casas": 1,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-271.1,
+-434.4
+]
+},
+{
+"i": 217,
+"n": "",
+"largo": 38,
+"ancho": 3.15,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 10,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+88.6,
+77.2
+]
+},
+{
+"i": 218,
+"n": "",
+"largo": 18,
+"ancho": 3.25,
+"pend": 6,
+"estorbos": {},
+"saltos": 0,
+"casas": 9,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+91.2,
+49.6
+]
+},
+{
+"i": 271,
+"n": "Carrera 102BB",
+"largo": 41,
+"ancho": 6.85,
+"pend": 23,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 2,
+"sin_puerta": 3,
+"nota": 90,
+"c": [
+-492.3,
+411.5
+]
+},
+{
+"i": 279,
+"n": "Calle 48C",
+"largo": 24,
+"ancho": 10.2,
+"pend": 19,
+"estorbos": {},
+"saltos": 0,
+"casas": 2,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+12.4,
+487.1
+]
+},
+{
+"i": 280,
+"n": "Calle 48C",
+"largo": 14,
+"ancho": 6.66,
+"pend": 13,
+"estorbos": {},
+"saltos": 0,
+"casas": 1,
+"hundidas": 0,
+"sin_puerta": 1,
+"nota": 92,
+"c": [
+37.0,
+495.4
+]
+},
+{
+"i": 281,
+"n": "Calle 48C",
+"largo": 8,
+"ancho": 7.41,
+"pend": 13,
+"estorbos": {},
+"saltos": 0,
+"casas": 1,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+27.9,
+490.3
+]
+},
+{
+"i": 298,
+"n": "Carrera 99b",
+"largo": 230,
+"ancho": 3.77,
+"pend": 19,
+"estorbos": {},
+"saltos": 0,
+"casas": 56,
+"hundidas": 7,
+"sin_puerta": 1,
+"nota": 98,
+"c": [
+244.9,
+109.1
+]
+},
+{
+"i": 299,
+"n": "",
+"largo": 116,
+"ancho": 4.36,
+"pend": 22,
+"estorbos": {},
+"saltos": 0,
+"casas": 31,
+"hundidas": 2,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+151.0,
+130.9
+]
+},
+{
+"i": 300,
+"n": "",
+"largo": 150,
+"ancho": 6.55,
+"pend": 13,
+"estorbos": {},
+"saltos": 0,
+"casas": 29,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-118.4,
+-146.5
+]
+},
+{
+"i": 307,
+"n": "",
+"largo": 15,
+"ancho": 6.65,
+"pend": 8,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+232.8,
+452.5
+]
+},
+{
+"i": 308,
+"n": "",
+"largo": 41,
+"ancho": 5.78,
+"pend": 10,
+"estorbos": {},
+"saltos": 0,
+"casas": 7,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+287.9,
+477.0
+]
+},
+{
+"i": 310,
+"n": "",
+"largo": 34,
+"ancho": 4.81,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 1,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+254.3,
+463.2
+]
+},
+{
+"i": 311,
+"n": "",
+"largo": 22,
+"ancho": 5.78,
+"pend": 6,
+"estorbos": {},
+"saltos": 0,
+"casas": 6,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+314.4,
+493.9
+]
+},
+{
+"i": 312,
+"n": "",
+"largo": 28,
+"ancho": 7.12,
+"pend": 7,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+228.6,
+461.5
+]
+},
+{
+"i": 347,
+"n": "Calle 49B",
+"largo": 332,
+"ancho": 5.93,
+"pend": 25,
+"estorbos": {},
+"saltos": 0,
+"casas": 36,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+33.4,
+-340.5
+]
+},
+{
+"i": 348,
+"n": "Calle 49",
+"largo": 9,
+"ancho": 2.6,
+"pend": 3,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-22.6,
+-32.3
+]
+},
+{
+"i": 349,
+"n": "Calle 49",
+"largo": 62,
+"ancho": 5.59,
+"pend": 18,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 91,
+"c": [
+5.1,
+-46.4
+]
+},
+{
+"i": 351,
+"n": "Calle 49",
+"largo": 382,
+"ancho": 5.51,
+"pend": 22,
+"estorbos": {},
+"saltos": 0,
+"casas": 79,
+"hundidas": 8,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+-35.4,
+-179.5
+]
+},
+{
+"i": 352,
+"n": "",
+"largo": 104,
+"ancho": 6.21,
+"pend": 14,
+"estorbos": {},
+"saltos": 0,
+"casas": 24,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-22.3,
+162.3
+]
+},
+{
+"i": 353,
+"n": "99b",
+"largo": 67,
+"ancho": 7.8,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 13,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-26.5,
+237.6
+]
+},
+{
+"i": 354,
+"n": "Calle 49a",
+"largo": 331,
+"ancho": 5.03,
+"pend": 19,
+"estorbos": {},
+"saltos": 0,
+"casas": 69,
+"hundidas": 5,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+163.3,
+231.5
+]
+},
+{
+"i": 355,
+"n": "Calle 48F",
+"largo": 99,
+"ancho": 3.51,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 12,
+"hundidas": 2,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+-44.6,
+-82.2
+]
+},
+{
+"i": 356,
+"n": "",
+"largo": 187,
+"ancho": 4.42,
+"pend": 16,
+"estorbos": {},
+"saltos": 0,
+"casas": 37,
+"hundidas": 4,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+206.9,
+-155.6
+]
+},
+{
+"i": 357,
+"n": "",
+"largo": 150,
+"ancho": 2.6,
+"pend": 9,
+"estorbos": {},
+"saltos": 0,
+"casas": 26,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+257.0,
+-149.3
+]
+},
+{
+"i": 368,
+"n": "",
+"largo": 29,
+"ancho": 4.73,
+"pend": 28,
+"estorbos": {},
+"saltos": 0,
+"casas": 2,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-351.0,
+433.9
+]
+},
+{
+"i": 369,
+"n": "",
+"largo": 458,
+"ancho": 6.03,
+"pend": 30,
+"estorbos": {},
+"saltos": 0,
+"casas": 10,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 96,
+"c": [
+-350.8,
+219.0
+]
+},
+{
+"i": 370,
+"n": "",
+"largo": 15,
+"ancho": 3.96,
+"pend": 24,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-359.8,
+414.5
+]
+},
+{
+"i": 371,
+"n": "",
+"largo": 10,
+"ancho": 5.4,
+"pend": 10,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-44.8,
+134.8
+]
+},
+{
+"i": 372,
+"n": "",
+"largo": 84,
+"ancho": 7.98,
+"pend": 32,
+"estorbos": {},
+"saltos": 0,
+"casas": 20,
+"hundidas": 5,
+"sin_puerta": 0,
+"nota": 97,
+"c": [
+-182.8,
+415.5
+]
+},
+{
+"i": 373,
+"n": "",
+"largo": 21,
+"ancho": 6.38,
+"pend": 8,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-172.4,
+448.9
+]
+},
+{
+"i": 381,
+"n": "",
+"largo": 20,
+"ancho": 4.34,
+"pend": 8,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+231.4,
+477.1
+]
+},
+{
+"i": 382,
+"n": "",
+"largo": 20,
+"ancho": 3.04,
+"pend": 23,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+253.8,
+481.6
+]
+},
+{
+"i": 383,
+"n": "",
+"largo": 20,
+"ancho": 3.79,
+"pend": 7,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 96,
+"c": [
+282.4,
+493.8
+]
+},
+{
+"i": 387,
+"n": "",
+"largo": 13,
+"ancho": 3.1,
+"pend": 13,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 96,
+"c": [
+269.3,
+485.2
+]
+},
+{
+"i": 390,
+"n": "",
+"largo": 50,
+"ancho": 3.59,
+"pend": 10,
+"estorbos": {},
+"saltos": 0,
+"casas": 9,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+313.2,
+351.2
+]
+},
+{
+"i": 396,
+"n": "",
+"largo": 170,
+"ancho": 4.65,
+"pend": 25,
+"estorbos": {},
+"saltos": 0,
+"casas": 25,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-38.3,
+411.1
+]
+},
+{
+"i": 422,
+"n": "Calles de blas de leso",
+"largo": 109,
+"ancho": 5.44,
+"pend": 17,
+"estorbos": {},
+"saltos": 0,
+"casas": 8,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-35.0,
+451.6
+]
+},
+{
+"i": 424,
+"n": "Calle 50A",
+"largo": 29,
+"ancho": 7.04,
+"pend": 16,
+"estorbos": {},
+"saltos": 0,
+"casas": 2,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+492.4,
+-485.8
+]
+},
+{
+"i": 430,
+"n": "Calle 48EE",
+"largo": 345,
+"ancho": 5.64,
+"pend": 20,
+"estorbos": {},
+"saltos": 0,
+"casas": 86,
+"hundidas": 3,
+"sin_puerta": 1,
+"nota": 100,
+"c": [
+-57.9,
+226.7
+]
+},
+{
+"i": 431,
+"n": "Calle 48EE",
+"largo": 196,
+"ancho": 5.02,
+"pend": 16,
+"estorbos": {},
+"saltos": 0,
+"casas": 36,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-49.8,
+-30.1
+]
+},
+{
+"i": 432,
+"n": "Calle 48EE",
+"largo": 10,
+"ancho": 5.28,
+"pend": 17,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-87.9,
+59.3
+]
+},
+{
+"i": 443,
+"n": "",
+"largo": 32,
+"ancho": 6.95,
+"pend": 33,
+"estorbos": {},
+"saltos": 0,
+"casas": 6,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+385.9,
+104.3
+]
+},
+{
+"i": 444,
+"n": "Calle 48E",
+"largo": 210,
+"ancho": 4.86,
+"pend": 8,
+"estorbos": {},
+"saltos": 0,
+"casas": 37,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+209.4,
+374.0
+]
+},
+{
+"i": 445,
+"n": "Carrera 99EE",
+"largo": 148,
+"ancho": 5.18,
+"pend": 19,
+"estorbos": {},
+"saltos": 0,
+"casas": 39,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+69.2,
+-220.3
+]
+},
+{
+"i": 446,
+"n": "Calle 48F",
+"largo": 152,
+"ancho": 5.42,
+"pend": 14,
+"estorbos": {},
+"saltos": 0,
+"casas": 34,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+36.0,
+199.0
+]
+},
+{
+"i": 447,
+"n": "Calle 48F",
+"largo": 15,
+"ancho": 8.69,
+"pend": 7,
+"estorbos": {},
+"saltos": 0,
+"casas": 6,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+6.1,
+105.2
+]
+},
+{
+"i": 448,
+"n": "Calle 48F",
+"largo": 130,
+"ancho": 7.28,
+"pend": 29,
+"estorbos": {},
+"saltos": 0,
+"casas": 24,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+-19.9,
+27.3
+]
+},
+{
+"i": 449,
+"n": "Calle 48F",
+"largo": 18,
+"ancho": 2.6,
+"pend": 16,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 96,
+"c": [
+6.8,
+119.8
+]
+},
+{
+"i": 450,
+"n": "Calle 48F",
+"largo": 15,
+"ancho": 8.15,
+"pend": 14,
+"estorbos": {},
+"saltos": 0,
+"casas": 7,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+3.5,
+91.1
+]
+},
+{
+"i": 455,
+"n": "Carrera 96C",
+"largo": 73,
+"ancho": 7.0,
+"pend": 17,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+312.4,
+431.5
+]
+},
+{
+"i": 460,
+"n": "Calle 49",
+"largo": 41,
+"ancho": 6.08,
+"pend": 21,
+"estorbos": {},
+"saltos": 0,
+"casas": 17,
+"hundidas": 0,
+"sin_puerta": 2,
+"nota": 99,
+"c": [
+449.4,
+488.0
+]
+},
+{
+"i": 500,
+"n": "",
+"largo": 24,
+"ancho": 9.31,
+"pend": 3,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 1,
+"sin_puerta": 1,
+"nota": 93,
+"c": [
+79.2,
+489.8
+]
+},
+{
+"i": 501,
+"n": "",
+"largo": 15,
+"ancho": 7.46,
+"pend": 16,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+90.2,
+473.5
+]
+},
+{
+"i": 514,
+"n": "",
+"largo": 42,
+"ancho": 5.4,
+"pend": 9,
+"estorbos": {},
+"saltos": 0,
+"casas": 1,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+1.1,
+485.4
+]
+},
+{
+"i": 515,
+"n": "Calle 48C",
+"largo": 12,
+"ancho": 11.45,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-12.7,
+495.3
+]
+},
+{
+"i": 565,
+"n": "",
+"largo": 196,
+"ancho": 6.95,
+"pend": 25,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+420.9,
+-74.6
+]
+},
+{
+"i": 638,
+"n": "",
+"largo": 44,
+"ancho": 5.32,
+"pend": 8,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+469.2,
+-441.1
+]
+},
+{
+"i": 639,
+"n": "",
+"largo": 11,
+"ancho": 6.29,
+"pend": 12,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+494.5,
+-442.3
+]
+},
+{
+"i": 654,
+"n": "",
+"largo": 11,
+"ancho": 2.6,
+"pend": 30,
+"estorbos": {},
+"saltos": 0,
+"casas": 8,
+"hundidas": 2,
+"sin_puerta": 1,
+"nota": 96,
+"c": [
+-287.7,
+364.0
+]
+},
+{
+"i": 655,
+"n": "",
+"largo": 14,
+"ancho": 2.6,
+"pend": 18,
+"estorbos": {},
+"saltos": 0,
+"casas": 8,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 96,
+"c": [
+-293.9,
+354.9
+]
+},
+{
+"i": 656,
+"n": "",
+"largo": 10,
+"ancho": 5.43,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 7,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 95,
+"c": [
+-287.8,
+358.3
+]
+},
+{
+"i": 657,
+"n": "",
+"largo": 10,
+"ancho": 2.6,
+"pend": 18,
+"estorbos": {},
+"saltos": 0,
+"casas": 6,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-299.5,
+345.4
+]
+},
+{
+"i": 659,
+"n": "",
+"largo": 23,
+"ancho": 8.72,
+"pend": 8,
+"estorbos": {},
+"saltos": 0,
+"casas": 9,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+-160.5,
+465.2
+]
+},
+{
+"i": 667,
+"n": "",
+"largo": 19,
+"ancho": 6.61,
+"pend": 23,
+"estorbos": {},
+"saltos": 0,
+"casas": 8,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 96,
+"c": [
+-200.4,
+398.0
+]
+},
+{
+"i": 669,
+"n": "Calle 49b",
+"largo": 23,
+"ancho": 5.75,
+"pend": 23,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 2,
+"sin_puerta": 0,
+"nota": 94,
+"c": [
+336.2,
+41.6
+]
+},
+{
+"i": 670,
+"n": "Calle 49b",
+"largo": 14,
+"ancho": 4.1,
+"pend": 5,
+"estorbos": {},
+"saltos": 0,
+"casas": 2,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 94,
+"c": [
+322.8,
+29.0
+]
+},
+{
+"i": 671,
+"n": "",
+"largo": 26,
+"ancho": 3.08,
+"pend": 40,
+"estorbos": {},
+"saltos": 1,
+"casas": 5,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 94,
+"c": [
+99.0,
+157.4
+]
+},
+{
+"i": 687,
+"n": "",
+"largo": 135,
+"ancho": 5.74,
+"pend": 16,
+"estorbos": {},
+"saltos": 0,
+"casas": 6,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+383.7,
+-193.7
+]
+},
+{
+"i": 688,
+"n": "",
+"largo": 95,
+"ancho": 6.9,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+435.7,
+-227.0
+]
+},
+{
+"i": 689,
+"n": "",
+"largo": 26,
+"ancho": 7.67,
+"pend": 4,
+"estorbos": {},
+"saltos": 0,
+"casas": 1,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+459.6,
+-174.1
+]
+},
+{
+"i": 695,
+"n": "Carrera 96C",
+"largo": 55,
+"ancho": 3.62,
+"pend": 12,
+"estorbos": {},
+"saltos": 0,
+"casas": 17,
+"hundidas": 2,
+"sin_puerta": 1,
+"nota": 99,
+"c": [
+472.9,
+226.6
+]
+},
+{
+"i": 699,
+"n": "Carrera 97a",
+"largo": 33,
+"ancho": 5.56,
+"pend": 19,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+286.4,
+348.9
+]
+},
+{
+"i": 700,
+"n": "Carrera 97a",
+"largo": 12,
+"ancho": 5.41,
+"pend": 22,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+296.4,
+328.9
+]
+},
+{
+"i": 701,
+"n": "Carrera 97a",
+"largo": 48,
+"ancho": 5.69,
+"pend": 19,
+"estorbos": {},
+"saltos": 0,
+"casas": 10,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+267.2,
+382.8
+]
+},
+{
+"i": 702,
+"n": "Calle 49 GB",
+"largo": 50,
+"ancho": 6.87,
+"pend": 16,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+477.2,
+-166.5
+]
+},
+{
+"i": 733,
+"n": "",
+"largo": 64,
+"ancho": 3.64,
+"pend": 9,
+"estorbos": {},
+"saltos": 0,
+"casas": 15,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-93.5,
+174.9
+]
+},
+{
+"i": 738,
+"n": "",
+"largo": 44,
+"ancho": 3.55,
+"pend": 37,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-479.2,
+43.9
+]
+},
+{
+"i": 741,
+"n": "",
+"largo": 9,
+"ancho": 9.91,
+"pend": 23,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+219.1,
+399.8
+]
+},
+{
+"i": 784,
+"n": "Carrera 96C",
+"largo": 143,
+"ancho": 6.02,
+"pend": 16,
+"estorbos": {},
+"saltos": 0,
+"casas": 37,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+372.8,
+344.7
+]
+},
+{
+"i": 789,
+"n": "Carrera 96A",
+"largo": 124,
+"ancho": 6.65,
+"pend": 5,
+"estorbos": {},
+"saltos": 0,
+"casas": 35,
+"hundidas": 2,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+437.0,
+400.1
+]
+},
+{
+"i": 790,
+"n": "Calle 49AB",
+"largo": 127,
+"ancho": 4.79,
+"pend": 35,
+"estorbos": {},
+"saltos": 0,
+"casas": 31,
+"hundidas": 3,
+"sin_puerta": 3,
+"nota": 98,
+"c": [
+483.6,
+290.6
+]
+},
+{
+"i": 806,
+"n": "",
+"largo": 41,
+"ancho": 5.01,
+"pend": 27,
+"estorbos": {},
+"saltos": 0,
+"casas": 14,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+68.3,
+102.4
+]
+},
+{
+"i": 807,
+"n": "",
+"largo": 10,
+"ancho": 15.66,
+"pend": 24,
+"estorbos": {},
+"saltos": 0,
+"casas": 6,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+175.1,
+476.3
+]
+},
+{
+"i": 808,
+"n": "",
+"largo": 19,
+"ancho": 8.35,
+"pend": 9,
+"estorbos": {},
+"saltos": 0,
+"casas": 2,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+174.3,
+467.1
+]
+},
+{
+"i": 811,
+"n": "Carrera 95A",
+"largo": 12,
+"ancho": 4.89,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 8,
+"hundidas": 0,
+"sin_puerta": 2,
+"nota": 98,
+"c": [
+496.1,
+460.7
+]
+},
+{
+"i": 814,
+"n": "",
+"largo": 476,
+"ancho": 5.08,
+"pend": 22,
+"estorbos": {},
+"saltos": 0,
+"casas": 122,
+"hundidas": 4,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+85.8,
+227.4
+]
+},
+{
+"i": 816,
+"n": "Carrera 99",
+"largo": 242,
+"ancho": 4.72,
+"pend": 30,
+"estorbos": {},
+"saltos": 0,
+"casas": 33,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+296.3,
+169.7
+]
+},
+{
+"i": 844,
+"n": "Carrera 96B",
+"largo": 184,
+"ancho": 5.36,
+"pend": 17,
+"estorbos": {},
+"saltos": 0,
+"casas": 53,
+"hundidas": 4,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+419.9,
+352.1
+]
+},
+{
+"i": 847,
+"n": "Carrera 96A",
+"largo": 25,
+"ancho": 6.53,
+"pend": 12,
+"estorbos": {},
+"saltos": 0,
+"casas": 6,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+484.4,
+342.8
+]
+},
+{
+"i": 849,
+"n": "Calle 49",
+"largo": 39,
+"ancho": 7.2,
+"pend": 32,
+"estorbos": {},
+"saltos": 0,
+"casas": 7,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+381.6,
+437.8
+]
+},
+{
+"i": 866,
+"n": "Calle 49A",
+"largo": 51,
+"ancho": 6.05,
+"pend": 13,
+"estorbos": {},
+"saltos": 0,
+"casas": 17,
+"hundidas": 0,
+"sin_puerta": 1,
+"nota": 100,
+"c": [
+481.5,
+458.0
+]
+},
+{
+"i": 873,
+"n": "Carrera 96",
+"largo": 106,
+"ancho": 6.26,
+"pend": 9,
+"estorbos": {},
+"saltos": 0,
+"casas": 32,
+"hundidas": 2,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+466.4,
+434.7
+]
+},
+{
+"i": 896,
+"n": "",
+"largo": 16,
+"ancho": 7.99,
+"pend": 36,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-491.9,
+56.8
+]
+},
+{
+"i": 897,
+"n": "",
+"largo": 10,
+"ancho": 9.32,
+"pend": 13,
+"estorbos": {},
+"saltos": 0,
+"casas": 0,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-481.1,
+55.7
+]
+},
+{
+"i": 920,
+"n": "Carrera 102",
+"largo": 114,
+"ancho": 4.12,
+"pend": 28,
+"estorbos": {},
+"saltos": 0,
+"casas": 26,
+"hundidas": 2,
+"sin_puerta": 2,
+"nota": 98,
+"c": [
+-347.7,
+448.3
+]
+},
+{
+"i": 921,
+"n": "",
+"largo": 8,
+"ancho": 4.23,
+"pend": 10,
+"estorbos": {},
+"saltos": 0,
+"casas": 1,
+"hundidas": 0,
+"sin_puerta": 1,
+"nota": 92,
+"c": [
+-495.8,
+399.9
+]
+},
+{
+"i": 944,
+"n": "",
+"largo": 11,
+"ancho": 9.8,
+"pend": 10,
+"estorbos": {},
+"saltos": 0,
+"casas": 2,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 94,
+"c": [
+-301.4,
+276.0
+]
+},
+{
+"i": 945,
+"n": "",
+"largo": 363,
+"ancho": 3.36,
+"pend": 15,
+"estorbos": {},
+"saltos": 0,
+"casas": 38,
+"hundidas": 10,
+"sin_puerta": 0,
+"nota": 97,
+"c": [
+-323.7,
+104.6
+]
+},
+{
+"i": 948,
+"n": "",
+"largo": 57,
+"ancho": 4.08,
+"pend": 9,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-222.2,
+-479.4
+]
+},
+{
+"i": 950,
+"n": "",
+"largo": 191,
+"ancho": 3.54,
+"pend": 10,
+"estorbos": {},
+"saltos": 0,
+"casas": 28,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+51.0,
+-41.4
+]
+},
+{
+"i": 1007,
+"n": "",
+"largo": 325,
+"ancho": 2.84,
+"pend": 16,
+"estorbos": {},
+"saltos": 0,
+"casas": 88,
+"hundidas": 3,
+"sin_puerta": 1,
+"nota": 100,
+"c": [
+157.2,
+-122.0
+]
+},
+{
+"i": 1008,
+"n": "",
+"largo": 16,
+"ancho": 6.54,
+"pend": 3,
+"estorbos": {},
+"saltos": 0,
+"casas": 10,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+223.3,
+15.3
+]
+},
+{
+"i": 1009,
+"n": "",
+"largo": 10,
+"ancho": 7.69,
+"pend": 17,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 97,
+"c": [
+114.3,
+440.1
+]
+},
+{
+"i": 1010,
+"n": "",
+"largo": 36,
+"ancho": 6.02,
+"pend": 30,
+"estorbos": {},
+"saltos": 0,
+"casas": 10,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+105.7,
+453.1
+]
+},
+{
+"i": 1037,
+"n": "Calle 49",
+"largo": 8,
+"ancho": 13.2,
+"pend": 3,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 2,
+"sin_puerta": 0,
+"nota": 94,
+"c": [
+-30.7,
+-30.9
+]
+},
+{
+"i": 1039,
+"n": "Calle 49",
+"largo": 69,
+"ancho": 6.12,
+"pend": 17,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 2,
+"sin_puerta": 0,
+"nota": 94,
+"c": [
+-6.1,
+-49.7
+]
+},
+{
+"i": 1040,
+"n": "Carrera 99D",
+"largo": 30,
+"ancho": 5.2,
+"pend": 9,
+"estorbos": {},
+"saltos": 0,
+"casas": 8,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+-43.2,
+14.4
+]
+},
+{
+"i": 1042,
+"n": "Carrera 99c",
+"largo": 50,
+"ancho": 5.01,
+"pend": 39,
+"estorbos": {},
+"saltos": 0,
+"casas": 14,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+14.3,
+204.2
+]
+},
+{
+"i": 1046,
+"n": "Calle 48CC",
+"largo": 102,
+"ancho": 4.83,
+"pend": 20,
+"estorbos": {},
+"saltos": 0,
+"casas": 6,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+52.0,
+441.2
+]
+},
+{
+"i": 1047,
+"n": "Calle 48CC",
+"largo": 10,
+"ancho": 5.4,
+"pend": 4,
+"estorbos": {},
+"saltos": 0,
+"casas": 2,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 94,
+"c": [
+84.8,
+478.7
+]
+},
+{
+"i": 1049,
+"n": "",
+"largo": 39,
+"ancho": 7.94,
+"pend": 15,
+"estorbos": {},
+"saltos": 0,
+"casas": 2,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+1.0,
+460.3
+]
+},
+{
+"i": 1054,
+"n": "",
+"largo": 36,
+"ancho": 5.4,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 9,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+-64.7,
+144.8
+]
+},
+{
+"i": 1055,
+"n": "",
+"largo": 106,
+"ancho": 3.42,
+"pend": 17,
+"estorbos": {},
+"saltos": 0,
+"casas": 22,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-257.5,
+305.5
+]
+},
+{
+"i": 1056,
+"n": "",
+"largo": 49,
+"ancho": 2.6,
+"pend": 22,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+-219.1,
+367.8
+]
+},
+{
+"i": 1104,
+"n": "Calle 48D",
+"largo": 107,
+"ancho": 5.89,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 26,
+"hundidas": 4,
+"sin_puerta": 1,
+"nota": 98,
+"c": [
+157.6,
+471.2
+]
+},
+{
+"i": 1115,
+"n": "",
+"largo": 8,
+"ancho": 4.73,
+"pend": 1,
+"estorbos": {},
+"saltos": 0,
+"casas": 9,
+"hundidas": 0,
+"sin_puerta": 2,
+"nota": 98,
+"c": [
+130.2,
+497.6
+]
+},
+{
+"i": 1116,
+"n": "",
+"largo": 43,
+"ancho": 6.6,
+"pend": 50,
+"estorbos": {},
+"saltos": 0,
+"casas": 16,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+258.9,
+235.3
+]
+},
+{
+"i": 1137,
+"n": "Carrera 96A",
+"largo": 24,
+"ancho": 7.28,
+"pend": 22,
+"estorbos": {},
+"saltos": 0,
+"casas": 8,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+391.2,
+460.8
+]
+},
+{
+"i": 1139,
+"n": "Carrera 96A",
+"largo": 35,
+"ancho": 6.2,
+"pend": 15,
+"estorbos": {},
+"saltos": 0,
+"casas": 11,
+"hundidas": 1,
+"sin_puerta": 1,
+"nota": 98,
+"c": [
+375.3,
+485.4
+]
+},
+{
+"i": 1153,
+"n": "Calle 49",
+"largo": 42,
+"ancho": 7.04,
+"pend": 30,
+"estorbos": {},
+"saltos": 0,
+"casas": 10,
+"hundidas": 0,
+"sin_puerta": 1,
+"nota": 99,
+"c": [
+349.0,
+414.2
+]
+},
+{
+"i": 1155,
+"n": "Calle 49",
+"largo": 41,
+"ancho": 5.98,
+"pend": 27,
+"estorbos": {},
+"saltos": 0,
+"casas": 13,
+"hundidas": 2,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+416.7,
+463.8
+]
+},
+{
+"i": 1156,
+"n": "Calle 49",
+"largo": 8,
+"ancho": 10.61,
+"pend": 23,
+"estorbos": {},
+"saltos": 0,
+"casas": 6,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 94,
+"c": [
+402.0,
+451.0
+]
+},
+{
+"i": 1169,
+"n": "",
+"largo": 26,
+"ancho": 4.8,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 7,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+-70.0,
+-270.1
+]
+},
+{
+"i": 1170,
+"n": "",
+"largo": 9,
+"ancho": 3.54,
+"pend": 15,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-78.4,
+-278.0
+]
+},
+{
+"i": 1201,
+"n": "",
+"largo": 65,
+"ancho": 3.61,
+"pend": 19,
+"estorbos": {},
+"saltos": 0,
+"casas": 18,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-149.4,
+-53.9
+]
+},
+{
+"i": 1202,
+"n": "",
+"largo": 31,
+"ancho": 5.12,
+"pend": 32,
+"estorbos": {},
+"saltos": 2,
+"casas": 15,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 90,
+"c": [
+-128.4,
+-14.5
+]
+},
+{
+"i": 1204,
+"n": "calle 49b",
+"largo": 9,
+"ancho": 7.2,
+"pend": 5,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+7.0,
+-395.7
+]
+},
+{
+"i": 1205,
+"n": "",
+"largo": 65,
+"ancho": 3.65,
+"pend": 24,
+"estorbos": {},
+"saltos": 0,
+"casas": 18,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+-454.6,
+485.7
+]
+},
+{
+"i": 1206,
+"n": "",
+"largo": 11,
+"ancho": 6.48,
+"pend": 18,
+"estorbos": {},
+"saltos": 0,
+"casas": 7,
+"hundidas": 1,
+"sin_puerta": 1,
+"nota": 97,
+"c": [
+-476.6,
+461.6
+]
+},
+{
+"i": 1208,
+"n": "",
+"largo": 67,
+"ancho": 4.42,
+"pend": 17,
+"estorbos": {},
+"saltos": 0,
+"casas": 17,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-321.5,
+474.0
+]
+},
+{
+"i": 1269,
+"n": "",
+"largo": 17,
+"ancho": 2.9,
+"pend": 7,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 96,
+"c": [
+-310.0,
+337.4
+]
+},
+{
+"i": 1271,
+"n": "",
+"largo": 53,
+"ancho": 2.72,
+"pend": 9,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+-309.5,
+-430.9
+]
+},
+{
+"i": 1280,
+"n": "",
+"largo": 72,
+"ancho": 3.99,
+"pend": 20,
+"estorbos": {},
+"saltos": 0,
+"casas": 21,
+"hundidas": 2,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+0.4,
+-197.4
+]
+},
+{
+"i": 1281,
+"n": "",
+"largo": 9,
+"ancho": 7.77,
+"pend": 14,
+"estorbos": {},
+"saltos": 0,
+"casas": 8,
+"hundidas": 4,
+"sin_puerta": 0,
+"nota": 94,
+"c": [
+22.3,
+-165.1
+]
+},
+{
+"i": 1284,
+"n": "",
+"largo": 16,
+"ancho": 3.64,
+"pend": 36,
+"estorbos": {},
+"saltos": 0,
+"casas": 9,
+"hundidas": 0,
+"sin_puerta": 1,
+"nota": 99,
+"c": [
+-411.1,
+492.8
+]
+},
+{
+"i": 1287,
+"n": "",
+"largo": 31,
+"ancho": 3.01,
+"pend": 36,
+"estorbos": {},
+"saltos": 0,
+"casas": 9,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 96,
+"c": [
+330.9,
+165.6
+]
+},
+{
+"i": 1288,
+"n": "",
+"largo": 37,
+"ancho": 6.6,
+"pend": 31,
+"estorbos": {},
+"saltos": 0,
+"casas": 7,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+358.1,
+181.4
+]
+},
+{
+"i": 1289,
+"n": "",
+"largo": 44,
+"ancho": 5.4,
+"pend": 58,
+"estorbos": {},
+"saltos": 4,
+"casas": 14,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 84,
+"c": [
+333.0,
+83.9
+]
+},
+{
+"i": 1292,
+"n": "",
+"largo": 15,
+"ancho": 5.18,
+"pend": 29,
+"estorbos": {},
+"saltos": 0,
+"casas": 6,
+"hundidas": 2,
+"sin_puerta": 0,
+"nota": 96,
+"c": [
+79.6,
+161.7
+]
+},
+{
+"i": 1312,
+"n": "",
+"largo": 27,
+"ancho": 3.94,
+"pend": 11,
+"estorbos": {},
+"saltos": 0,
+"casas": 1,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+355.1,
+-148.4
+]
+},
+{
+"i": 1317,
+"n": "",
+"largo": 29,
+"ancho": 6.23,
+"pend": 28,
+"estorbos": {},
+"saltos": 0,
+"casas": 12,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+-89.3,
+-270.1
+]
+},
+{
+"i": 1318,
+"n": "",
+"largo": 9,
+"ancho": 6.41,
+"pend": 19,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-77.0,
+-274.0
+]
+},
+{
+"i": 1319,
+"n": "",
+"largo": 26,
+"ancho": 5.6,
+"pend": 10,
+"estorbos": {},
+"saltos": 0,
+"casas": 12,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 99,
+"c": [
+-97.0,
+-274.6
+]
+},
+{
+"i": 1323,
+"n": "Carrera 99ab",
+"largo": 16,
+"ancho": 4.59,
+"pend": 49,
+"estorbos": {},
+"saltos": 2,
+"casas": 7,
+"hundidas": 3,
+"sin_puerta": 0,
+"nota": 87,
+"c": [
+281.8,
+81.8
+]
+},
+{
+"i": 1324,
+"n": "Cra 96 # 49BB-129",
+"largo": 13,
+"ancho": 6.6,
+"pend": 10,
+"estorbos": {},
+"saltos": 0,
+"casas": 6,
+"hundidas": 0,
+"sin_puerta": 2,
+"nota": 97,
+"c": [
+493.5,
+187.5
+]
+},
+{
+"i": 1327,
+"n": "Carrera 99ab",
+"largo": 22,
+"ancho": 6.47,
+"pend": 22,
+"estorbos": {},
+"saltos": 0,
+"casas": 8,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+334.4,
+57.4
+]
+},
+{
+"i": 1329,
+"n": "",
+"largo": 15,
+"ancho": 4.88,
+"pend": 17,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+293.8,
+201.0
+]
+},
+{
+"i": 1330,
+"n": "",
+"largo": 9,
+"ancho": 4.29,
+"pend": 17,
+"estorbos": {},
+"saltos": 0,
+"casas": 3,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+303.7,
+199.9
+]
+},
+{
+"i": 1332,
+"n": "",
+"largo": 12,
+"ancho": 5.13,
+"pend": 23,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+283.9,
+191.2
+]
+},
+{
+"i": 1333,
+"n": "",
+"largo": 14,
+"ancho": 4.52,
+"pend": 20,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+340.1,
+176.7
+]
+},
+{
+"i": 1334,
+"n": "",
+"largo": 11,
+"ancho": 5.3,
+"pend": 13,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+338.2,
+170.8
+]
+},
+{
+"i": 1336,
+"n": "",
+"largo": 9,
+"ancho": 4.4,
+"pend": 12,
+"estorbos": {},
+"saltos": 0,
+"casas": 5,
+"hundidas": 1,
+"sin_puerta": 0,
+"nota": 98,
+"c": [
+328.1,
+215.0
+]
+},
+{
+"i": 1339,
+"n": "",
+"largo": 12,
+"ancho": 4.4,
+"pend": 10,
+"estorbos": {},
+"saltos": 0,
+"casas": 4,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+325.2,
+212.6
+]
+},
+{
+"i": 1351,
+"n": "",
+"largo": 63,
+"ancho": 2.61,
+"pend": 15,
+"estorbos": {},
+"saltos": 0,
+"casas": 16,
+"hundidas": 0,
+"sin_puerta": 0,
+"nota": 100,
+"c": [
+-64.1,
+-294.0
+]
+}
+]

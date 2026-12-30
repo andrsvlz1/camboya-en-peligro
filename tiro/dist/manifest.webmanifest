@@ -1,0 +1,46 @@
+{
+ "id": "/",
+ "name": "Camboya en peligro",
+ "short_name": "Camboya",
+ "description": "Juego de disparos en el barrio Juan XXIII, Comuna 13 de Medellín.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "categories": [
+  "games"
+ ],
+ "background_color": "#0E110D",
+ "theme_color": "#0E110D",
+ "prefer_related_applications": false,
+ "icons": [
+  {
+   "src": "icons/icon-192.f2e3e331.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.60e5e215.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-192.b2a9ad17.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/maskable-512.1aae00c8.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+/* Generado por juan23/empaca.py: sectores y huella de sus archivos */
+const J2_SECTORES = {"s99cc": {"n": "Carrera 99cc"}, "estacion": {"n": "Estación Juan XXIII"}, "s99b": {"n": "Carrera 99b"}, "s99d": {"n": "Carrera 99D"}, "s49b": {"n": "Calle 49B"}, "s99c": {"n": "Carrera 99c"}, "s48e": {"n": "Calle 48E"}, "s99": {"n": "Carrera 99"}};
+const J2_V = {"s99cc.a": "fe48b833", "s99cc.b": "bd1fa6e4", "estacion.a": "ecc250ab", "estacion.b": "15f3445c", "s99b.a": "e61c8693", "s99b.b": "bc1a55ea", "s99d.a": "a232b4b6", "s99d.b": "0c7ebc43", "s49b.a": "510d701e", "s49b.b": "7244fbac", "s99c.a": "e1b1d5f9", "s99c.b": "19f73eda", "s48e.a": "06adbe6a", "s48e.b": "75bf1ed2", "s99.a": "61f1f753", "s99.b": "053e85b6"};

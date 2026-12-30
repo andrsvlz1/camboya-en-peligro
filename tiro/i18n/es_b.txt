@@ -1,0 +1,403 @@
+480|Dominio
+481|Dominio: controla tres puntos
+482|6 contra 6, controla tres puntos
+483|Puntaje para ganar
+484|Quédate en la zona de un punto para capturarlo. Cada punto controlado suma uno cada 4 segundos.
+485|Rival
+486|Vuelves a aparecer en tu base
+487|Frentes cruzados: ahora apareces al otro lado
+488|Punto {0} capturado
+489|El enemigo neutralizó el punto {0}
+490|Punto {0} neutralizado
+491|Defendiendo el punto {0}
+492|Atacando el punto {0}
+493|Punto {0} en disputa
+494|Capturando el punto {0}
+495|Ganas con {0} bajas
+496|{0} gana con {1} bajas, quedas de {2}
+497|Se acabó el tiempo
+498|Puntaje alcanzado
+499|Límite de bajas alcanzado
+500|Clase propia {0} de {1}. Elige tres rachas, cada una con un número distinto de bajas
+501|{0} baja seguida
+502|{0} bajas seguidas
+503|{0} baja
+504|{0} bajas
+505|Rachas de la clase
+506|Elige {0} racha más.
+507|Elige {0} rachas más.
+508|Cadencia
+509|{1} · {0} baja, {2} a la cabeza
+510|{1} · {0} bajas, {2} a la cabeza
+511|Próximo desbloqueo en el nivel {0}:
+512|Ya desbloqueaste todo para esta arma
+513|Clase propia {0} de {1}. Elige tus armas. Los + sobre el arma abren sus accesorios
+514|Arrastra para girar el arma
+515|Arrastra para girar el arma, usa la rueda para acercar
+516|Equipada
+517|Arma principal
+518|{0} nivel {1}
+519|Quitar: {0}
+520|Cargador:
+521|balas{0} · {1} tiros por minuto
+522|Accesorios
+523|<span class="hint">Sin accesorios: los + sobre el arma los agregan.</span>
+524|Estándar
+525|Camuflaje: {0}, cambiar
+526|Camuflaje
+527|Cerrar
+528|Límite alcanzado: máximo {0} accesorios. Quita uno para poner este.
+529|puesto
+530|Puesto
+531|<p class="hint">No hay accesorios para este espacio.</p>
+532|Para desbloquearlo: {0}
+533|<i>Bloqueado</i>
+534|Los camuflajes se desbloquean con el nivel del arma.
+535|{0} bloqueado: {1}.
+536|Bloqueado: {0}.
+537|Desbloqueaste: {0}
+538|Progreso del arma
+539|<canvas class="vw-cv" aria-hidden="true"></canvas><div class="vw-hot"></div><div class="vw-count"></div><div class="vw-corner"></div><div class="vw-help">Arrastra para girar · rueda para acercar</div>
+540|Arma en 3D, flechas para girarla
+541|agregar un accesorio
+543|Vista del juego
+544|Cargando three.js
+545|Menú principal
+546|Clases
+547|Opciones
+548|Juego, sonido, video, controles
+549|Novedades
+550|Privacidad y condiciones
+551|Código fuente
+553|Texturas y cielos: Poly Haven y ambientCG. Iluminación: HDRI de Poly Haven vía @pmndrs/assets. Todo con licencia CC0.
+554|Mapa
+555|Modo
+556|Jugadores
+557|Dificultad de las máquinas
+558|Duración máxima
+559|Partidas en línea con amigos, hasta 8 jugadores
+560|Cargando...
+563|Tu apodo
+564|Apodo
+565|Crear una sala
+566|Escribe el código de 5 caracteres que te dio el anfitrión, o abre su enlace de invitación.
+567|Código de la sala
+568|Entrar
+571|Sala
+572|Enlace de invitación
+573|Máquinas
+574|Ninguna
+575|Chat
+576|Mensaje
+577|Informe de conexión
+578|Salir de la sala
+579|¿Salir de la sala?
+580|Quedarme en la sala
+581|Ahorro de batería
+582|El juego se limita a 30 cuadros por segundo y ajusta la imagen a tu dispositivo. Se calienta menos y la batería dura más, sin perder mucha calidad. Lo puedes cambiar en Opciones, Video.
+583|Activar
+584|No, gracias
+585|Eres el anfitrión. La sala se cierra para todos.
+586|Puedes volver con el código {0}.
+587|Texto
+588|Tu equipo inicial. Lo puedes cambiar al entrar a la partida.
+589|Taller de clases
+590|Arma tu equipo
+591|Nombre de la clase
+592|Armas
+593|Los ajustes se guardan solos
+594|Historial de actualizaciones
+595|Elige tu clase
+596|Actualización
+597|Continuar
+598|Historial de actualizaciones
+599|Tamaño de la interfaz en partida
+600|Mensaje para todos (Enter envía, Esc cancela)
+601|Primero en llegar a 75
+602|Menú de pausa
+603|Pausa
+604|Seguir
+605|Clase
+606|Cambiar de clase
+607|Confirmar
+608|Cuidado: estás en la zona del ataque
+609|Toca el mapa para lanzar el ataque
+610|Clic izquierdo
+611|Rueda
+612|Clic derecho
+613|Haz clic para jugar
+614|Un clic o una tecla retoma el mouse. Esc pausa.
+615|El navegador no dejó capturar el mouse. La mira lo sigue mientras esté dentro de la ventana. Pon pantalla completa para jugar mejor. Esc pausa.
+616|Media (liviana)
+617|Mínima
+618|Las sombras cambian la próxima vez que abras el juego. ¿Reiniciar ya?
+619|+{0} cartuchos
+620|+{0} balas ({1})
+621|{0} y {1}
+622|Sala {0}
+623|{0}, luego {1}
+624|{0} cps
+625|peor {0} ms (CPU {1})
+626|(auto)
+627|imagen {0} %
+628|cola corta
+629|{0} cuadro saltado
+630|{0} cuadros saltados
+631|{0} llamadas de dibujo
+632|{0}k triángulos
+633|Punto {0} perdido
+634|Punto {0} controlado
+635|Punto {0}: recuperándolo
+636|Nivel {0} · ver mi perfil
+637|y la
+638|{0} min
+639|{0} {1} contra {2} {3}
+640|Elegida
+641|Pronto
+642|cámara lenta
+643|Espacio {0}
+644|Siguiente
+645|Elegido
+646|Sin accesorio
+647|Quitar todo
+648|Ganador
+649|La imagen 3D se interrumpió mientras el juego estaba en segundo plano. Reinicia el juego para seguir.
+650|El dispositivo interrumpió la imagen 3D. Reinicia el juego para seguir.
+651|Tu dispositivo interrumpió la imagen 3D (memoria gráfica o tiempo de cálculo). Quedó activado el modo gráfico liviano. Reinicia el juego.
+652|La imagen 3D se interrumpió otra vez, incluso en modo liviano. Reinicia el juego. Si sigue pasando, abre el informe gráfico.
+653|El dispositivo interrumpió la imagen 3D
+654|Copiado
+655|Compilando efectos: {0} %
+656|el controlador gráfico rechazó {0} programas
+657|Cambiar el modo gráfico recarga el juego. Vas a salir de la sala. ¿Continuar?
+658|Modo gráfico liviano (si el juego se interrumpe o sale negro; recarga el juego)
+659|Informe gráfico
+660|Informe de rendimiento
+661|Registra cada cuadro de la última partida jugada con el rendimiento a la vista. Cópialo para analizar las trabas.
+662|No hay partida registrada. Activa {0} en Opciones, Video, y juega una.
+663|El dispositivo interrumpió la imagen 3D durante la carga ({0}). Reinicia el juego. Quedó activado el modo liviano.
+664|Reintentar en modo liviano
+665|Imagen 3D interrumpida
+666|Reiniciar el juego
+667|Describe el dispositivo y la imagen. Cópialo o compártelo si la pantalla sale negra o la carga falla.
+668|Copiar
+669|Compartir
+670|¡Instalado!
+671|El juego ya está instalado
+672|Abre Camboya en peligro desde su ícono en la pantalla de inicio.
+673|Ábrelo desde su ícono. Pantalla completa y el mismo progreso.
+674|Jugar en el navegador
+675|Después
+676|Instala el juego
+677|Se juega como una aplicación. Pantalla completa, sin barra de dirección, con un toque desde la pantalla de inicio.
+678|¿No se puede instalar?
+679|Si estás en el navegador de otra aplicación (Facebook, Instagram...), abre el enlace en Chrome o Safari. También puedes jugar aquí, con menos comodidad.
+680|Tu dispositivo rechazó algunos programas gráficos. Reinicia el juego: se reemplazan por versiones sencillas.
+681|Tu dispositivo rechazó algunos programas gráficos durante la carga. Reinicia el juego: se reemplazan por versiones sencillas.
+682|La imagen 3D se interrumpió. El juego se está ajustando a tu dispositivo y reiniciando...
+683|No se pudo descargar una parte del juego. Revisa tu conexión. Se intenta de nuevo en unos segundos.
+684|Chrome bloqueó la imagen 3D tras una interrupción. Cierra el juego, detén Chrome (Ajustes, Aplicaciones, Chrome, Forzar detención) y vuelve a abrirlo.
+685|Esperando: {0} s
+686|El inicio no terminó: {0}
+687|Correr
+688|Correr en táctil
+689|Botón de correr
+690|Palanca empujada más allá del círculo
+691|Palanca
+692|Disparar. El dedo puede deslizar para mirar
+693|Ubicación de los controles táctiles
+694|Ubicación
+695|Opciones, Juego: mueve, agranda o quita cada botón
+696|Listo
+697|Restablecer
+698|Aplicar
+699|Volver a poner
+700|Ubicación como texto
+701|Toca un botón y arrástralo
+702|Copiado.
+703|Selecciona el texto y cópialo.
+704|Ubicación aplicada.
+705|No se reconoció el texto.
+706|Tu progreso queda en este dispositivo.
+707|Aparece bajo el dedo
+708|Fija en la pantalla
+709|Palanca (su tamaño; aparece bajo el dedo)
+710|Subiste de nivel
+743|Mi perfil
+754|Jugador
+771|Ajustar
+772|Palanca izquierda
+773|Palanca derecha
+774|Mirar. R3 (presiona la palanca) para el cuchillo; mantenlo para tenerlo en la mano
+775|Disparar / apuntar (mantén)
+776|Recoger el arma del suelo
+777|Recargar; mantén para recoger el arma del suelo
+778|Agacharse (deslizarse al correr)
+779|Cruceta
+780|Arriba: UAV, derecha: ataque aéreo, abajo: helicóptero, izquierda: mirar el arma
+781|En los menús
+782|Cruceta o palanca izquierda para moverte, A confirma, B vuelve, LB y RB cambian de pestaña
+783|Sensibilidad del control
+784|Zona muerta de la palanca
+785|Respuesta al apuntar (control)
+786|Reactiva
+787|Progresiva
+788|Lineal
+789|Aceleración al apuntar (control, palanca al máximo)
+790|Ninguna
+791|Fuerte
+792|Distribución del control
+793|Predeterminada
+794|Zurda (palancas cambiadas)
+795|Bumper jumper (saltar con LB)
+796|Correr con el control
+797|Presionar la palanca izquierda (L3)
+798|Palanca al máximo
+799|Vibración del control
+800|Control (Xbox, PlayStation, 8BitDo...)
+801|{0} Cambiar {1} por {2}
+802|Avanzar
+803|Retroceder
+804|Ir a la izquierda
+805|Ir a la derecha
+806|Agacharse (mantén), deslizarse al correr
+807|Agacharse (fijo), deslizarse al correr
+808|Arma secundaria
+809|Mirar el arma
+810|Espacio
+811|Mayús izquierda
+812|Mayús derecha
+813|Ctrl izquierda
+814|Ctrl derecha
+815|Alt izquierda
+816|Alt derecha
+817|Bloq Mayús
+818|Retroceso
+819|Teclado numérico {0}
+820|Presiona una tecla...
+821|Esta tecla está reservada (Esc, P, T, Enter, flechas y teclas de función).
+822|Restablecer las teclas
+823|Haz clic en una tecla y presiona la nueva (Retroceso: vuelve a la original). Fuera de pantalla completa, Ctrl+Mayús con una letra puede activar un atajo del navegador.
+824|Tab
+825|Apuntado con zoom (velocidad respecto a la cadera)
+826|Apuntado con zoom (control, velocidad respecto a la cadera)
+827|Pestañas
+828|Hasta 8 jugadores, completa con máquinas
+829|Todos contra todos, solo personas
+830|6 contra 6, completa con máquinas
+831|Dos equipos, solo personas
+832|Todavía no hay mensajes.
+833|Lo decide el anfitrión
+834|Escribe un mensaje
+835|Primera línea, versátil
+836|Comando
+837|De cerca, agresivo
+838|Ghillie
+839|Larga distancia, precisión
+840|Asalto a corta distancia
+841|<canvas class="vw-cv" aria-hidden="true"></canvas><div class="vw-help">Arrastra para girar</div>
+842|Uniforme en 3D, flechas para girarlo
+843|Uniformes
+844|Diez uniformes, seis por desbloquear
+845|Tu uniforme, sin importar el arma. Cambia de una vez.
+846|Nómada
+847|Supervivencia, asalto, sin fronteras
+848|Tempestad
+849|Reconocimiento, larga distancia
+850|Fantasma verde
+851|Al acecho, invisible entre las matas
+852|Raptor
+853|Velocidad, asalto de cerca
+854|Vacío
+855|Sigilo, precisión, dominio
+856|Chaleco amarillo
+857|Mucha visibilidad, nada de sigilo
+858|Bajas con escopeta
+859|Bajas con cuchillo o granada
+860|Partidas de todos contra todos terminadas entre los tres primeros
+861|Modo todos contra todos, solo o en línea
+862|Bajas con francotirador
+863|Bajas a 50 m o más
+864|UAV llamados
+865|El UAV se gana con una racha de 4 bajas
+866|Bajas con silenciador
+867|El silenciador se desbloquea en el nivel 4 del arma, en el taller de clases
+868|Bajas agachado
+869|Sectores donde terminaste una partida
+870|Bajas con subfusil
+871|Bajas deslizándote o en pleno salto
+872|Dobles bajas
+873|Dos bajas con menos de 4 segundos entre una y otra
+874|Bajas con fusil de asalto
+875|Bajas con pistola
+876|Puntos capturados en Dominio
+881|Desafío cumplido
+882|Uniforme desbloqueado: {0}
+883|Póntelo desde la pantalla Uniformes
+884|Cumplido
+885|Desafíos
+886|Desafíos {0} / {1}
+887|Uniformes de desafío
+888|Cumple sus desafíos para desbloquearlos
+889|Uniforme único
+890|Hecho para ti, nadie más lo puede usar
+891|Fuera de la zona de combate
+892|Vuelve antes de que termine la cuenta
+893|Calor
+894|¡Recalentado! Sal del meca
+895|¡Recalentado! Mantén {0} para salir
+896|¡Recalentado! {0} Sal del meca
+897|Cañones
+898|Subirse al meca
+899|Bajarse del meca
+900|Mantén {0} para subirte al meca
+901|Mantén {0} para bajarte del meca
+902|{0} Subirse al meca
+903|{0} Bajarse del meca
+904|Tu meca explotó
+905|Meca aliado destruido
+906|Meca enemigo destruido
+907|Listo
+908|Enemigo
+910|Trayectoria de la granada (mientras la tienes en la mano)
+911|Fragmentación
+912|Granada de fragmentación
+913|Estalla 3,5 segundos después de soltar la palanca. Si la aguantas en la mano, tarda menos.
+914|Cegadora
+915|Granada cegadora
+916|Ciega y ensordece, más de cerca y de frente. No hace daño.
+917|Humo
+918|Granada de humo
+919|Una nube espesa de unos siete metros durante unos quince segundos. Nadie ve a través.
+920|{0} granada cegadora
+921|{0} granadas cegadoras
+922|{0} granada de humo
+923|{0} granadas de humo
+924|Clase propia {0} de {1}. Elige una granada o el cuchillo para lanzar; tienes dos por vida
+925|{0} accesorio
+926|{0} accesorios
+927|Principal
+928|{0} por vida
+929|Uno por clase
+930|Reserva
+931|Mecha
+932|{0} s
+933|Por vida
+934|Efecto
+935|Ciega hasta {0} s
+936|{0} m
+937|Nube de {0} s
+938|Ancho
+939|Hasta {0} de daño
+940|Radio
+941|Espacios de clase
+942|Cuchillo para lanzar
+943|Vuela casi recto y elimina de un golpe. Pasa por encima para recogerlo.
+944|{0} cuchillo para lanzar
+945|{0} cuchillos para lanzar
+946|Recogiste el cuchillo
+947|Elimina de un golpe
+948|Velocidad
+949|{0} m/s
+950|En el suelo
+951|Vuelve a recogerlo
