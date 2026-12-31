@@ -52,6 +52,7 @@ function netrPush(ws, text) { if (ws && ws.readyState === 1 && ws.bufferedAmount
 function netrJoin(code, id) {
   let ws = null, grace = 0, guard = 0;
   const c = new RelayConn(NET_PREFIX + code, (t) => netrPush(ws, t), () => { try { ws.close(1000); } catch (e) { /* déjà fermée */ } });
+  c.ctl = (t) => netrPush(ws, NETR_CTL + t); // trama para el servidor (partida común: apto)
   c.up = false; // la connexion WebSocket a-t-elle abouti ?
   // clé d'invité, la même pour toute la page : le serveur de jeu ne laisse reprendre l'identifiant (diffusé aux autres joueurs) qu'à qui l'a
   const gk = NETR.gkey || (NETR.gkey = netrRandom(24));
@@ -68,7 +69,8 @@ function netrJoin(code, id) {
         clearTimeout(grace);
         if (a === '1') { if (!c.open && !c.done) { c.open = true; c.emit('open'); } else if (c.down) c.emit('rehost'); c.down = false; } // rehost : un hôte (le même, ou celui qui reprend la partie) est de retour
         else if (c.open) { c.down = true; c.emit('hostdown'); grace = setTimeout(() => { c.code = 4004; try { ws.close(); } catch (err) { /* ignoré */ } c.finish(); }, c.grace || NETR.hostGrace); } // l'hôte a peut-être seulement changé de connexion
-      } else if (cmd === 'refuse') { c.code = Number(a) || 4001; c.reason = b || ''; stop(); try { ws.close(); } catch (err) { /* ignoré */ } c.finish(); }
+      } else if (cmd === 'relevo') c.emit('relevo', a);
+      else if (cmd === 'refuse') { c.code = Number(a) || 4001; c.reason = b || ''; stop(); try { ws.close(); } catch (err) { /* ignoré */ } c.finish(); }
       return;
     }
     let m; try { m = JSON.parse(d); } catch (err) { return; } // trame illisible : ignorée
@@ -147,6 +149,7 @@ class RelayHost {
     if (s === this.meta) return;
     this.meta = s; netrPush(this.ws, NETR_CTL + 'pub' + NETR_SEP + s);
   }
+  ctl(t) { netrPush(this.ws, NETR_CTL + t); }
   kick(id) { this.conns.delete(id); netrPush(this.ws, NETR_CTL + 'kick' + NETR_SEP + id); }
   /* Exclusion par l'hôte : le serveur de jeu refuse ensuite l'adresse de ce joueur dans ce salon (un rechargement de page ne suffit pas) */
   ban(id) { netrPush(this.ws, NETR_CTL + 'ban' + NETR_SEP + id); }

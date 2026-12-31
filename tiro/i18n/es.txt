@@ -316,7 +316,7 @@ Chargement en cours : {0} ⇒ Cargando: {0}
 Partie annulée : la carte n'a pas pu être chargée. ⇒ Partida cancelada: no se pudo cargar el mapa.
 Vous êtes dans le salon. En attente du lancement par l'hôte. ⇒ Estás en la sala. Esperando a que el anfitrión inicie.
 L'hôte a annulé la partie. ⇒ El anfitrión canceló la partida.
-Ce salon est complet (8 joueurs). ⇒ Esta sala está llena (8 jugadores).
+Ce salon est complet (12 joueurs). ⇒ Esta sala está llena (12 jugadores).
 Votre version du jeu diffère de celle de l'hôte. Rechargez la page. ⇒ Tu versión del juego es distinta a la del anfitrión. Recarga la página.
 {0} a rejoint la partie ⇒ {0} entró a la partida
 {0} a quitté la partie ⇒ {0} salió de la partida
@@ -549,7 +549,7 @@ Mode ⇒ Modo
 Joueurs ⇒ Jugadores
 Difficulté des bots ⇒ Dificultad de las máquinas
 Durée maximale ⇒ Duración máxima
-Parties en ligne, publiques ou entre amis, jusqu'à 8 joueurs ⇒ Partidas en línea con amigos, hasta 8 jugadores
+Parties en ligne, publiques ou entre amis, jusqu'à 12 joueurs ⇒ Partidas en línea con amigos, hasta 12 jugadores
 Chargement... ⇒ Cargando...
 Votre pseudo ⇒ Tu apodo
 Pseudo ⇒ Apodo
@@ -756,7 +756,7 @@ Tab ⇒ Tab
 Visée au zoom (vitesse par rapport à la hanche) ⇒ Apuntado con zoom (velocidad respecto a la cadera)
 Visée au zoom (manette, vitesse par rapport à la hanche) ⇒ Apuntado con zoom (control, velocidad respecto a la cadera)
 Onglets ⇒ Pestañas
-Jusqu'à 8 joueurs, complétés par des bots ⇒ Hasta 8 jugadores, completa con máquinas
+Jusqu'à 12 joueurs, complétés par des bots ⇒ Hasta 12 jugadores, completa con máquinas
 Chacun pour soi, joueurs humains seulement ⇒ Todos contra todos, solo personas
 6 contre 6, complétés par des bots ⇒ 6 contra 6, completa con máquinas
 Deux équipes, joueurs humains seulement ⇒ Dos equipos, solo personas

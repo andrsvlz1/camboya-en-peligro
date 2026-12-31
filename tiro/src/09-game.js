@@ -7,12 +7,16 @@ const LOCK = { rawNo: false, fallback: false, pending: false, manual: false, fai
 function pointerActive() { return document.pointerLockElement === canvas || LOCK.fallback || TOUCH.on || PAD.drive; } // au doigt ou à la manette, pas de capture de la souris : toujours actif
 
 /* ---------- Dégâts et éliminations ---------- */
+/* Los bots caen más fácil ante una persona: su daño se multiplica (M4 al cuerpo: 2 o 3 balas en vez de 4 o 5). Lo aplica solo quien dispara,
+   también en línea (la vida predicha cuenta con el daño ya multiplicado). Entre personas, y de los bots hacia todos, el daño no cambia. */
+const BOT_DEBIL = 1.6;
 function applyDamage(victim, dmg, attacker, weapon, head, dir, srcPos, life) { // life : apparition du tireur au lancer d'une grenade ou d'une frappe (streakKill)
   if (!victim.alive || !(MATCH.state === 'playing' || MATCH.state === 'paused')) return;
   if (victim.inMecha) return; // à bord de son mecha : les coups vont au blindage (rayMechas, mechaBlast)
   if ((ESSAI || ESSAI_MECHA) && victim.isPlayer && !(attacker === victim && weapon === NET_WSPECIAL.mecha)) return; // essai d'une série (?essai=, 09zm-essai.js) : le joueur ne prend rien (sauf son mecha qui explose avec lui à bord, ce qu'on essaie aussi)
   if (MATCH.online && attacker && attacker !== victim && allied(attacker, victim)) return; // pas de tir allié (en match à mort, personne n'est allié)
   if (victim.protT > 0) return; // protection de réapparition (match à mort, domination)
+  if (attacker && attacker.isPlayer && !victim.isPlayer && (!victim.isRemote || victim.remoteBot)) dmg *= BOT_DEBIL;
   // victime distante : la touche lui est adressée, elle applique elle-même les dégâts
   if (victim.isRemote) {
     if (attacker && netIsLocal(attacker)) {
@@ -475,7 +479,7 @@ function endXpHtml(o) {
 function updateEnd(dt) {
   END.t -= dt;
   const n = Math.max(0, Math.ceil(END.t));
-  if (n !== END.shown) { END.shown = n; $('endTimer').textContent = `${_t('{0} dans {1} s', MATCH.online ? _t('Retour au salon') : _t('Retour au menu'), n)}`; }
+  if (n !== END.shown) { END.shown = n; $('endTimer').textContent = `${_t('{0} dans {1} s', NET.comun ? 'Siguiente partida' : MATCH.online ? _t('Retour au salon') : _t('Retour au menu'), n)}`; }
   if (END.t <= 0) toMenu(MATCH.online ? undefined : 'solo');
 }
 
@@ -546,7 +550,7 @@ function endMatch() {
   $('endStats').innerHTML = st(`${ordinal(R.rank)}<small>/${R.total}</small>`, _t('Classement'), 'hi') + st(me.score, _t('Score')) + st(me.kills, _t('Éliminations')) + st(me.deaths, _t('Morts'))
     + st(ratio, _t('Ratio')) + st(`${acc}<small>%</small>`, _t('Précision')) + st(PL.bestStreak, _t('Meilleure série'));
   $('end').classList.add('show'); $('pause').classList.remove('show'); $('hud').classList.add('hidden'); showScoreboard(false); hideDeathScreen();
-  $('againBtn').textContent = MATCH.online ? _t('Retour au salon') : _t('Rejouer');
+  $('againBtn').textContent = NET.comun ? 'Seguir' : MATCH.online ? _t('Retour au salon') : _t('Rejouer');
   $('menuBtn').classList.toggle('hidden', !!MATCH.online);
   if (document.pointerLockElement) document.exitPointerLock();
   for (const k in KEYS) KEYS[k] = false; PL.held = false; PL.adsWant = false;
@@ -556,6 +560,7 @@ function endMatch() {
 }
 /* Retour aux menus : l'écran demandé, sinon le salon si on y est encore, sinon le menu principal */
 function toMenu(screen) {
+  if (NET.comun && NET.on) { if (['playing', 'paused', 'killcam'].includes(MATCH.state) && !MATCH.fin) comSale(); else netLeaveMatch(true); } // partida común: salir a mitad la deja del todo; al terminar se espera la siguiente
   pfrStop(); acctMatchAbandon(); netLeaveMatch(); modeEnd(); arsShowClear();
   if (KC.active) { KC.active = false; $('killcam').classList.remove('show'); KC.body.root.visible = false; }
   kcReset(); MATCH.fin = null; finClear(); cdClear();
@@ -574,7 +579,7 @@ function pauseGame() {
   if (MATCH.state !== 'playing') return;
   MATCH.state = 'paused'; LOCK.escArmed = false; LOCK.quiet = false; $('pause').classList.add('show'); showLockPrompt(false);
   // la partie continue derrière le menu (en ligne comme en solo) : les bots jouent, le temps s'écoule
-  $('quitBtn').firstElementChild.textContent = !MATCH.online ? _t('Quitter le match') : NET.role === 'host' ? _t('Terminer la partie') : _t('Retour au salon');
+  $('quitBtn').firstElementChild.textContent = !MATCH.online ? _t('Quitter le match') : NET.comun ? 'Salir de la partida' : NET.role === 'host' ? _t('Terminer la partie') : _t('Retour au salon');
   chatClose(); laneSuspend(); // une annonce du couloir reprendra à la reprise (09s-rankup.js)
   for (const k in KEYS) KEYS[k] = false; PL.held = false; PL.adsWant = false;
   pmOpen();
@@ -965,9 +970,10 @@ async function boot() {
     MATCH.state = 'menu';
     $('loading').classList.add('hidden'); uiOpen('main'); newsPopup(); acctArrive(); ecoAsk(); // fenêtre « Quoi de neuf » ; liens reçus par e-mail (09j-compte.js) ; économie d'énergie au doigt (09zl-economie.js)
     if (/[?&]diag\b/.test(location.search)) gpuReport(); // ?diag : rapport graphique (01a-gpu.js)
+    let gpuRes = false; try { gpuRes = !!sessionStorage.getItem('dc_gpu_resume'); } catch (e) { /* sin almacenamiento */ }
     setTimeout(gpuResume, 400); // partie solo interrompue par un rechargement automatique (01a-gpu.js)
     requestAnimationFrame(frame);
-    netAutoJoin();
+    netAutoJoin(gpuRes);
   } catch (err) {
     console.error(err);
     $('loadMsg').textContent = _t('Le chargement a échoué : {0}. Rechargez la page ou passez la qualité en Basse.', err.message);

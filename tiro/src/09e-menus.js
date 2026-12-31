@@ -442,7 +442,7 @@ function syncSettings() { syncOptions(); }
    o = { map, mode, diff, bots (en ligne : 0 ou 1), limit, time, online, edit, pubOk, pub, set(clé, valeur) } ; edit faux : lecture seule (invité d'un salon). */
 function matchRows(o) {
   const MD = MODES[o.mode] || MODES.tdm, ffa = o.mode === 'ffa', diffs = DIFF.map((d, i) => [i, d.name]), set = (k) => (v) => o.set(k, v), dis = !o.edit;
-  const teams = !o.online ? MD.teams : ffa ? (o.bots ? _t('Jusqu\u0027à 8 joueurs, complétés par des bots') : _t('Chacun pour soi, joueurs humains seulement'))
+  const teams = !o.online ? MD.teams : ffa ? (o.bots ? _t('Jusqu\u0027à 12 joueurs, complétés par des bots') : _t('Chacun pour soi, joueurs humains seulement'))
     : o.bots ? _t('6 contre 6, complétés par des bots') : _t('Deux équipes, joueurs humains seulement');
   const rows = [];
   if (dis) rows.push({ k: 'note', text: o.note || _t('Réglés par l\u0027hôte') });
@@ -529,7 +529,7 @@ function menuLaunch(F) {
     $('matchload').classList.add('hidden'); $('ui').classList.remove('hidden');
     $('depSub').textContent = `${mapById(F.map || Settings.map).name} · ${F.online ? _t('Match en ligne') : _t('Solo')}`;
     $('depBack').classList.toggle('hidden', !!F.online);
-    UI.timer = F.online ? DEPLOY_AUTO : 0;
+    UI.timer = F.online ? (NET.comun ? 12 : DEPLOY_AUTO) : 0;
     uiGo('deploy');
   });
 }
@@ -705,7 +705,7 @@ function menuBgShow(on) { if (on !== menuBgOn) { menuBgOn = on; $('menuBg').styl
 /* ---------- Initialisation ---------- */
 function menuInit() {
   // navigation par data-go / data-back
-  for (const b of $$('[data-go]')) b.addEventListener('click', () => uiGo(b.dataset.go));
+  for (const b of $$('[data-go]')) b.addEventListener('click', () => { if (b.dataset.go === 'play' && comUrl()) comAbre(); else uiGo(b.dataset.go); });
   playInit(); // écran Jouer (09ta-groupe.js)
   for (const b of $$('.back[data-back]')) b.addEventListener('click', () => uiBack());
   $('depBack').addEventListener('click', () => { if (UI.flow && !UI.flow.online) menuCancelFlow(); });

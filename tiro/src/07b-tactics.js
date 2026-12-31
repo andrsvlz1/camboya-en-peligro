@@ -219,7 +219,7 @@ function updateBot(b, dt, now) {
   }
   const D = botDiff(), def = b.weapon;
   b.senseT -= dt; if (b.senseT <= 0) { b.senseT = rand(0.12, 0.22); botSense(b, now); }
-  if (now - b.lastHitT > 5 && b.health < 100) b.health = Math.min(100, b.health + 30 * dt);
+  if (now - b.lastHitT > 9 && b.health < 100) b.health = Math.min(100, b.health + 12 * dt); // (5 s y 30/s en el original: un herido volvía a estar entero enseguida)
   b.suppr = Math.max(0, b.suppr - dt * 0.45); b.fear = Math.max(0, b.fear - dt * 0.3);
   if (MATCH.mode === 'dom') squadMaybe(b.team, now);
   if (b.sq && b.sqSeen !== b.sq.rev) { b.sqSeen = b.sq.rev; if (b.tactic === 'roam') { b.goal = null; b.path = null; b.holdT = 0; } } // le plan d'équipe a changé : on repart

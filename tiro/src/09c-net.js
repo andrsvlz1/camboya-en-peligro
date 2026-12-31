@@ -14,7 +14,7 @@
    séries). Modèle « le tireur décide » : celui qui tire calcule ses touches
    et les adresse à la victime, qui applique les dégâts et annonce sa mort.
    ========================================================================== */
-const NET_PROTO = 10, NET_LOAD_WAIT = 45, NET_MAX = 8, NET_TEAM = 6, NET_PREFIX = 'cod-lc1-', NET_ABC = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+const NET_PROTO = 10, NET_LOAD_WAIT = 45, NET_MAX = 12, NET_TEAM = 6, NET_PREFIX = 'cod-lc1-', NET_ABC = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const NET_WSPECIAL = { nade: _t('Grenade'), tknife: _t('Couteau de lancer'), air: _t('Frappe aérienne'), knife: _t('Couteau'), heli: _t('Hélicoptère'), drone: _t('Drone kamikaze'), mecha: _t('Mecha'), fall: _t('Chute'), zone: _t('Désert') }; // fall : chute dans le vide (voidDeath) ; zone : resté hors de la zone ronde (zoneDeath, 02-relief.js)
 const NET = {
   role: 'off', peer: null, hostConn: null, me: '', code: '', joined: false, t0: 0, hostSeen: 0, hbT: 0, lastSend: 0,
@@ -190,7 +190,7 @@ function netHost(o) {
   netdReset('host', code); netdLog('salon ' + code + ' : ouverture');
   netStatus(_t('Création du salon...'));
   if (direct) netHostP2p(code);
-  if (netrUrl()) netHostRelay(code);
+  if (netrUrl()) netHostRelay(code, o.key);
   netRender();
 }
 /* Le salon existe dès qu'une voie s'ouvre : serveur de mise en relation de PeerJS, ou relais de secours */
@@ -228,6 +228,7 @@ function netHostRelay(code, key) {
     if (st === 'up') { NET.tx.relay = 'ok'; NETD.rel = 'ok'; netOldConnClose(); netMigDone(); if (NET.joined) netLobbyChanged(); else netHostUp(NET_PREFIX + code); } // (déjà dans le salon : partie reprise, ou retour après une coupure)
     else if (st === 'taken') { // code déjà pris : on en tire un autre (celui d'un salon du serveur vient du serveur) ; en partie, un autre joueur l'a reprise
       const o = NET.hostOpts, live = NET.on && !!o.srv;
+      if (NET.comun) { netLost(''); return; } // partida común: otro la sigue, vuelvo a entrar como invitado (09cc-comun.js)
       netReset(live ? _t('Connexion perdue. La partie continue chez un autre joueur.') : undefined);
       if (live) toMenu(); else if (!o.srv) netHost(o);
     } else if (st === 'fail') netTxFail('relay', netViaServer() ? _t('Le serveur de jeu est injoignable.') : _t('Le relais de secours est injoignable.'));
@@ -285,6 +286,7 @@ function netJoinRelay(code) {
   NET.relayConn = c;
   if (NET.srv) c.grace = NETR.srvGrace; // partie d'un salon du serveur : l'hôte parti, un autre joueur la reprend (netTakeOver)
   c.on('hostdown', () => { if (NET.hostConn === c) netMigSoon(); }); // l'hôte n'est plus là : écran « Migration de l'hôte » s'il ne revient pas vite
+  c.on('relevo', (key) => { if (NET.hostConn === c && NET.role === 'client' && NET.comun && comApto()) netTakeOver(NET.code, key); }); // el servidor me pasa la partida común
   c.on('rehost', () => { if (NET.hostConn === c && NET.role === 'client') { netMigDone(); netSend(netHi(true)); } }); // un hôte revient (le même, ou un autre)
   c.on('open', () => {
     if (NET.relayConn !== c || NET.role !== 'client') return;
@@ -344,6 +346,7 @@ function netResumeTry() {
   const c = netrJoin(NET.code, NET.me); NET.relayConn = c;
   if (NET.srv) c.grace = NETR.srvGrace;
   c.on('hostdown', () => { if (NET.hostConn === c) netMigSoon(); });
+  c.on('relevo', (key) => { if (NET.hostConn === c && NET.role === 'client' && NET.comun && comApto()) netTakeOver(NET.code, key); }); // el servidor me pasa la partida común
   c.on('rehost', () => { if (NET.hostConn === c && NET.role === 'client') { netMigDone(); netSend(netHi(true)); } });
   c.on('open', () => {
     if (NET.relayConn !== c || NET.resume !== R || NET.role !== 'client') return;
@@ -388,9 +391,9 @@ function netPeerError(peer, err) {
 function netReset(msg) {
   if (NET.on) netLeaveMatch(true);
   if (NET.srv && NET.role === 'host' && SRV.hostCode && SRV.hostCode === NET.code) srvRoomFailed(); // la partie que j'héberge se ferme avant sa fin
-  const peer = NET.peer, relay = NET.relay, rc = NET.relayConn;
+  const peer = NET.peer, relay = NET.relay, rc = NET.relayConn, comun = NET.comun;
   clearTimeout(NET.relayTimer); clearTimeout(NET.lobbyTimer); netOldConnClose(); netResumeEnd(); netMigDone(true);
-  Object.assign(NET, { role: 'off', peer: null, hostConn: null, relay: null, relayConn: null, relayTimer: 0, tx: { p2p: 'off', relay: 'off' }, me: '', code: '', joined: false, phase: 'lobby', ldKey: '', lobbyTimer: 0, quick: false, quickJoin: false, kickAsk: '', srv: false, hostId: '' });
+  Object.assign(NET, { role: 'off', peer: null, hostConn: null, relay: null, relayConn: null, relayTimer: 0, tx: { p2p: 'off', relay: 'off' }, me: '', code: '', joined: false, phase: 'lobby', ldKey: '', lobbyTimer: 0, quick: false, quickJoin: false, kickAsk: '', srv: false, comun: false, hostId: '' });
   NET.players.clear(); NET.banned.clear();
   if (!SRV.on) { NET.muted.clear(); chatClear(); $('netLeave').classList.add('hidden'); } // (salon fermé par l'hôte pendant la question)
   if (peer) { try { peer.destroy(); } catch (e) { /* déjà détruit */ } }
@@ -398,8 +401,9 @@ function netReset(msg) {
   if (rc) rc.close();
   netRender();
   netStatus(msg || netHello());
+  if (comun) comPerdida();
 }
-function netQuit() { if (SRV.on) srvLeave(_t('Vous avez quitté le salon.')); else netReset(_t('Vous avez quitté le salon.')); }
+function netQuit() { if (NET.comun) { comSale(); return; } if (SRV.on) srvLeave(_t('Vous avez quitté le salon.')); else netReset(_t('Vous avez quitté le salon.')); }
 /* Retour, dans un salon (uiBack) : « Quitter le salon ? » au milieu de l'écran (#netLeave) ; rester (en jaune, où arrive le focus : un appui
    réflexe ne fait pas quitter) ou quitter ; Échap, B ou un clic sur le fond font rester. L'hôte qui part ferme le salon pour tous. */
 function netLeaveAsk() {
@@ -415,7 +419,7 @@ function netLeaveClose(quit) {
 }
 /* Perte de l'hôte côté client : retour au menu si une partie était en cours */
 function netLost(msg) {
-  if (NET.role !== 'client') return;
+  if (NET.role !== 'client' && !NET.comun) return;
   const wasPlaying = NET.on, launching = !!(UI.flow && UI.flow.online);
   netReset(msg);
   if (wasPlaying && MATCH.state !== 'menu' && !(SRV.on && MATCH.fin)) toMenu(); // salon public : une partie qui finit va à son terme (annonce, killcam finale, résultats)
@@ -498,7 +502,7 @@ function netHostMsg(c, m) {
     if (k && NET.banned.has(k)) { try { c.send({ t: 'deny', why: 'kick' }); } catch (e) { /* ignoré */ } setTimeout(() => c.close(), 800); return; } // exclu par l'hôte
     if (NET.players.size >= NET_MAX) { try { c.send({ t: 'deny', why: 'full' }); } catch (e) { /* ignoré */ } setTimeout(() => c.close(), 800); return; }
     const cnt = netTeamCounts(), want = NET.srv && (m.tm === 0 || m.tm === 1) && (m.mig || (SRV.st && SRV.st.ps)) ? m.tm : -1; // l'équipe choisie dans un salon créé, ou celle de la partie reprise
-    pl = { id, k, n: netClean(m.n), lv: clamp(m.lv | 0, 0, 100), t: prev ? prev.t : want >= 0 ? want : cnt[1] < cnt[0] ? 1 : 0, conn: c, ig: !!m.mig && NET.on, seen: now, r: !!c.relay, ld: m.mig ? 100 : 0 }; // mig : déjà dans la partie que je viens de reprendre
+    pl = { id, k, n: comUnico(netClean(m.n), id), lv: clamp(m.lv | 0, 0, 100), t: prev ? prev.t : want >= 0 ? want : NET.comun ? comEquipo() : cnt[1] < cnt[0] ? 1 : 0, conn: c, ig: !!m.mig && NET.on, seen: now, r: !!c.relay, ld: m.mig ? 100 : 0 }; // mig : déjà dans la partie que je viens de reprendre
     NET.players.set(id, pl);
     netStatus(prev ? `${_t('{0} a changé de connexion{1}.', pl.n, pl.r ? ' ' + _t('(relais)') : '')}` : `${_t('{0} a rejoint le salon.', pl.n)}`);
     netLobbyChanged();
@@ -512,10 +516,10 @@ function netHostMsg(c, m) {
   // (180 états : un invité qui rattrape d'un coup quelques secondes de réseau calé n'y perd pas ses derniers états, ceux des touches récentes)
   if (m.t === 'p' ? ++r.p > 180 : (m.t === 'nick' || m.t === 'team' || m.t === 'lv') && ++r.o > 3) return;
   switch (m.t) {
-    case 'nick': pl.n = netClean(m.n); netLobbyChanged(); break;
+    case 'nick': pl.n = comUnico(netClean(m.n), id); netLobbyChanged(); break;
     case 'lv': pl.lv = clamp(m.lv | 0, 0, 100); netLobbyChanged(); break; // niveau monté depuis l'arrivée (netLevelSync)
     case 'chat': chatHostRelay(id, m.x); break;
-    case 'team': if (!pl.ig) { pl.t = 1 - pl.t; netLobbyChanged(); } break;
+    case 'team': if (!pl.ig && !NET.comun) { pl.t = 1 - pl.t; netLobbyChanged(); } break;
     case 'join': // arrivée en cours de partie (ou pendant le chargement : on ne l'attend pas)
       if (NET.phase !== 'lobby' && !pl.ig) {
         pl.ig = true; pl.late = NET.phase === 'loading'; netLobbyChanged();
@@ -546,7 +550,7 @@ function netHostForget(pl) {
 /* L'hôte exclut un joueur du salon : prévenu, déconnecté, et refusé s'il revient avec la même page (sa clé, voir netKey) */
 function netKick(id) {
   const pl = NET.players.get(id); NET.kickAsk = '';
-  if (NET.role !== 'host' || !pl || id === NET.me) return;
+  if (NET.role !== 'host' || !pl || id === NET.me || NET.comun) return; // en la partida común nadie saca a nadie
   if (pl.k) NET.banned.add(pl.k);
   const c = pl.conn; // (absent, coupé en pleine partie : pas de connexion)
   netSendTo(pl, { t: 'deny', why: 'kick' });
@@ -672,12 +676,12 @@ function netBotOff(b) {
    ouvre le salon comme hôte ; les invités, qui attendaient (NETR.srvGrace), se présentent de nouveau avec leur équipe (« hi », mig) et la
    partie continue : le temps, le score, et en domination les points, que chacun recevait de l'ancien hôte. */
 function netTakeOver(code, key) {
-  const c = NET.relayConn || NET.hostConn, old = [...NET.players.values()].find((p) => p.h), oldId = (old && old.id) || NET.hostId;
+  const c = NET.relayConn || NET.hostConn, old = [...NET.players.values()].find((p) => p.h), oldId = (old && old.id) || NET.hostId, yo = NET.players.get(NET.me);
   // ma connexion d'invité reste ouverte jusqu'à ce que le salon soit à moi (sinon, seul invité, il se viderait) ; ses écouteurs ne la reconnaissent plus
   NET.relayConn = null; NET.hostConn = null; NET.oldConn = c; clearTimeout(NET.relayTimer);
   Object.assign(NET, { role: 'host', hostOpts: { srv: true, code }, tx: { p2p: 'off', relay: 'wait' }, phase: 'playing', hostId: NET.me });
   NET.players.clear();
-  NET.players.set(NET.me, { id: NET.me, n: NET.nick, lv: playerLevel(), t: PL.ent.team, conn: null, ig: true, seen: performance.now(), ld: 100 });
+  NET.players.set(NET.me, { id: NET.me, n: (yo && yo.n) || NET.nick, lv: playerLevel(), t: PL.ent.team, conn: null, ig: true, seen: performance.now(), ld: 100 });
   netAdoptBots();
   const oe = NET.remotes.get(oldId); if (oe) { netHeliDrop(oe); netRemoveById(oldId); }
   netdLog('partie ' + code + ' : reprise comme hôte');
@@ -758,6 +762,7 @@ function netClientMsg(m) {
       if (hid) NET.hostId = hid;
       NET.players.clear();
       for (const p of m.players) if (p && typeof p.id === 'string') NET.players.set(p.id, { id: p.id, n: netClean(p.n), lv: clamp(p.lv | 0, 0, 100), t: p.t === 1 ? 1 : 0, h: !!p.h, ig: !!p.ig, r: !!p.r, ld: clamp(p.ld | 0, 0, 100), late: !!p.la });
+      if (NET.comun && NET.players.has(NET.me)) NET.nick = NET.players.get(NET.me).n; // usuario repetido: el que me puso el anfitrión (Juan 2)
       netRender(); netLoadReport();
       if (NET.quickJoin && (NET.phase === 'playing' || (NET.srv && NET.phase === 'loading'))) { NET.quickJoin = false; netJoinRunning(); } // « Jouer maintenant », salon public : on entre dans la partie en cours
       else if (NET.quickJoin && NET.phase === 'lobby' && !NET.srv) NET.quickJoin = false; // salon en attente : l'hôte lance quand il veut (celui d'un salon public, dès que tous sont là)
@@ -778,7 +783,7 @@ function netClientMsg(m) {
       if (NET.on && (MATCH.state === 'playing' || MATCH.state === 'paused')) matchFinish();
       else if (UI.flow && UI.flow.online && !NET.on) { NET.phase = 'lobby'; uiOpen('multi', ['main']); netStatus(_t('L\u0027hôte a annulé la partie.')); }
       break;
-    case 'deny': netReset(m.why === 'full' ? _t('Ce salon est complet (8 joueurs).') : m.why === 'kick' ? _t('L\u0027hôte vous a exclu du salon.') : _t('Votre version du jeu diffère de celle de l\u0027hôte. Rechargez la page.')); break;
+    case 'deny': netReset(m.why === 'full' ? _t('Ce salon est complet (12 joueurs).') : m.why === 'kick' ? _t('L\u0027hôte vous a exclu du salon.') : _t('Votre version du jeu diffère de celle de l\u0027hôte. Rechargez la page.')); break;
   }
 }
 function netPhase(ph) { return ph === 'playing' || ph === 'loading' ? ph : 'lobby'; }
@@ -795,6 +800,7 @@ function netCfg(c) {
 /* Ordre de départ (hôte ou invité) : chargement de la carte, choix de la classe, puis netStartOnlineNow (voir 09e-menus.js) */
 function netStartOnline(m) {
   NET.cfg = netCfg(m.cfg); NET.team = m.team === 1 ? 1 : 0; NET.quickJoin = false;
+  if (NET.comun) { if (MATCH.state !== 'menu') { netLeaveMatch(true); toMenu('main'); } comCierra(); } // partida común: la siguiente empieza aunque siga en los resultados
   menuLaunch({ online: true, map: NET.cfg.map, deploy: () => netStartOnlineNow(m) });
 }
 function netStartOnlineNow(m) {
@@ -1304,7 +1310,7 @@ function netTeamSwap(id) {
 }
 const NET_PAGES = {
   home: () => {
-    const rows = [], via = netViaServer(), can = netCan(), title = _t('Multijoueur'), sub = _t('Parties en ligne, publiques ou entre amis, jusqu\u0027à 8 joueurs');
+    const rows = [], via = netViaServer(), can = netCan(), title = _t('Multijoueur'), sub = _t('Parties en ligne, publiques ou entre amis, jusqu\u0027à 12 joueurs');
     if (NET.status && NET.status !== netHello()) rows.push({ k: 'node', node: $('netStatus') }); // un message (connexion, salon introuvable...), pas l'invite d'accueil
     if (!acctOnlineOk()) { // le multijoueur demande un compte
       rows.push({ k: 'note', text: _t('Le multijoueur demande un compte. Votre nom et votre progression vous suivent d\u0027une partie à l\u0027autre. Le mode Solo reste ouvert à tous.') });
@@ -1409,7 +1415,7 @@ function netRender(o = {}) {
   else { start.textContent = NET.phase !== 'lobby' ? _t('Rejoindre la partie') : _t('En attente de l\u0027hôte'); start.disabled = NET.phase === 'lobby' || NET.on || !NET.joined || !!UI.flow; }
 }
 function netInit() {
-  try { NET.nick = netClean(localStorage.getItem('cod_nick') || '').replace(/^Soldat$/, ''); } catch (e) { NET.nick = ''; }
+  try { NET.nick = netClean(localStorage.getItem('cod_nick') || '').replace(/^Sold(at|ado)(-\d+)?$/, ''); } catch (e) { NET.nick = ''; }
   $('netName').value = NET.nick;
   try { NETP.vis = localStorage.getItem('cod_salon_pub') === '1' ? 1 : 0; } catch (e) { NETP.vis = 0; }
   lmMount($('scr-multi'), { pages: NET_PAGES, home: 'home', col: $('netList'), stage: $('netStage'), panel: $('netPanel'), preview: $('netPrev'), preview2: $('netPrev2'), title: $('scr-multi').querySelector('h2'), sub: $('scr-multi').querySelector('.shead p'), screen: 'multi', bin: $('netBin') });
@@ -1441,7 +1447,9 @@ function netInit() {
   else netStatus(netHello());
 }
 /* Lien d'invitation : on rejoint le salon une fois le jeu chargé (le chargement bloque la page par moments) */
-function netAutoJoin() {
+function netAutoJoin(gpuRes) {
+  comInit();
   const code = new URLSearchParams(location.search).get('salon') || pwaSalon(); // ou l'invitation reçue dans le navigateur, ouverte ici dans l'application (09r-pwa.js)
   if (code && netCan() && NET.role === 'off') acctWhenReady(() => { if (NET.role === 'off') { netJoinCode(code); if (acctOnlineOk()) uiGo('multi'); } });
+  else if (!/[?&](essai|sinusuario)\b/.test(location.search) && !gpuRes) comAbre(); // todos a la misma partida (09cc-comun.js)
 }

@@ -1166,7 +1166,7 @@ body.padbar .mfoot { bottom: calc(clamp(10px, 2.4vh, 24px) + 34px); } /* (pied d
 .chg .tg.new { color: var(--acc-ink); background: var(--acc); }
 /* Fenêtres (Quoi de neuf, photo de profil, affichage 3D interrompu, rapport graphique) : un seul langage. Voile --scrim, boîte --panel-2 à filet clair et
    filet haut jaune de 3 px, titre au pochoir, boutons en pied collés en bas quand le contenu défile, l'action principale à droite */
-#whatsnew, #avEditor, #gpuLost, #gpuRep, #netLeave, #ecoAsk { position: fixed; inset: 0; display: grid; place-items: center; overflow-y: auto; padding: max(16px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left)); background: var(--scrim); }
+#whatsnew, #avEditor, #gpuLost, #gpuRep, #netLeave, #comun, #ecoAsk { position: fixed; inset: 0; display: grid; place-items: center; overflow-y: auto; padding: max(16px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left)); background: var(--scrim); }
 #whatsnew { z-index: 42; }
 #avEditor { z-index: 43; }
 .wn-box, .av-box, .gl-box, .gr-box, .nl-box { position: relative; width: min(640px, 100%); max-height: calc(var(--app-h, 100vh) - 32px); margin: auto; overflow-y: auto; padding: 24px 30px 0; background: var(--panel-2); border: 1px solid var(--line-2); border-top: 3px solid var(--acc); border-bottom: 0; box-shadow: var(--shadow); scrollbar-width: thin; animation: dlgIn var(--t3) var(--ease); } /* pas de filet bas : le pied collant des boutons ferme la boîte, au ras du bord qui défile */
@@ -1224,6 +1224,15 @@ body.padbar .mfoot { bottom: calc(clamp(10px, 2.4vh, 24px) + 34px); } /* (pied d
 #gpuLost { z-index: 98; }
 #gpuRep { z-index: 99; }
 /* Quitter le salon ? (Retour dans un salon, netLeaveAsk) : fenêtre au milieu de l'écran ; Rester en jaune, où arrive le focus */
+#comun { z-index: 41; background: rgba(5,6,4,.6); } /* usuario y entrada a la partida común (src/09cc-comun.js) */
+#comun .nl-box { width: min(560px, 100%); }
+#comun p { margin: 0 0 12px; } #comun label { display: block; margin: 0 0 6px; font-weight: 700; }
+#comName { width: 100%; box-sizing: border-box; font: inherit; font-size: 22px; padding: 11px 14px; background: rgba(0,0,0,.45); color: var(--paper); border: 1px solid var(--faint); border-radius: 0; user-select: text; }
+#comName:focus { outline: 2px solid var(--acc); outline-offset: 0; }
+#comErr { min-height: 1.3em; margin: 6px 0 4px !important; font-weight: 700; color: var(--acc); } #comN { color: var(--dim); }
+#comun .com-f, #comun .com-w { padding-bottom: 24px; } #comun .btns { margin-top: 14px; }
+#comun .com-w, #comun.va .com-f { display: none; } #comun.va .com-w { display: block; }
+#comVa { font-size: 20px; font-weight: 700; }
 #netLeave, #ecoAsk { z-index: 60; background: rgba(5,6,4,.72); } /* #ecoAsk : économie d'énergie, la question du premier lancement au doigt (09zl-economie.js) */
 /* Migration de l'hôte (src/09c-net.js, netMigShow), comme les anciens Call of Duty : voile sombre par-dessus la partie et la pause, le titre en
    pochoir, une phrase, la barre jaune qui avance ; la partie est figée dessous (playHold), rien ne s'y clique. Contrôlé par menus.js (migration-hote) */
@@ -1779,7 +1788,7 @@ body.touch .es-row { grid-template-columns: 22px 1fr 22px auto auto; }
    ========================================================================== */
 html, body { overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
 /* pas de zoom au double toucher dans les menus et les fenêtres (manipulation). Pas sur toute la page : la zone de jeu garde ses gestes à elle (touch-action: none) */
-.scr, .overlay, #whatsnew, #avEditor, #pwaOffer, #gpuLost, #gpuRep, #netLeave, #ecoAsk, #matchload, button, a, label, input, select, textarea { touch-action: manipulation; }
+.scr, .overlay, #whatsnew, #avEditor, #pwaOffer, #gpuLost, #gpuRep, #netLeave, #comun, #ecoAsk, #matchload, button, a, label, input, select, textarea { touch-action: manipulation; }
 body.touch #game { touch-action: none; }
 /* Fenêtre d'installation, à l'ouverture du jeu sur écran tactile (src/09r-pwa.js) : au-dessus de tout, même de « Tournez votre téléphone » */
 #pwaOffer { position: fixed; inset: 0; z-index: 95; display: grid; place-items: center; overflow-y: auto; padding: max(16px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left)); background: linear-gradient(rgba(4,5,4,.86), rgba(4,5,4,.86)), #050505 var(--key-art) 71% center / cover no-repeat; } /* l'illustration sous un voile : voir #loading */
@@ -2127,7 +2136,7 @@ body.touch #perf { top: auto; right: auto; left: var(--sl); bottom: var(--sb); }
   .po-never { margin-top: calc(var(--u) * .6); }
   #pwaOffer.steps .po-pts { display: none; }
   /* fenêtres (Quoi de neuf, photo, affichage 3D, rapport) : marges resserrées, texte en u, boutons collés en bas */
-  #whatsnew, #avEditor, #gpuLost, #gpuRep, #netLeave, #ecoAsk { padding: max(8px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
+  #whatsnew, #avEditor, #gpuLost, #gpuRep, #netLeave, #comun, #ecoAsk { padding: max(8px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
   .wn-box, .av-box, .gl-box, .gr-box, .nl-box { max-height: calc(var(--app-h, 100vh) - 16px); padding: calc(var(--u) * 3) calc(var(--u) * 5) 0; }
   .wn-box h2, .av-box h2, .gl-box h2, .gr-box h2, .nl-box h2 { margin: 0 0 calc(var(--u) * 2); font-size: calc(var(--u) * 7.4); }
   .wn-box > .btns, .av-box > .btns, .gl-box > .btns, .gr-box > .btns, .nl-box > .btns { margin: calc(var(--u) * 2.4) calc(var(--u) * -5) 0; padding: calc(var(--u) * 2) calc(var(--u) * 5) calc(var(--u) * 2.4); gap: calc(var(--u) * 2); }
@@ -2574,7 +2583,7 @@ body.touch #perf { top: auto; right: auto; left: var(--sl); bottom: var(--sb); }
        (pages dans src/09c-net.js). #netBin garde les éléments que les rangées reprennent (état, pseudo, code, lien, discussion) quand la page
        affichée ne les montre pas. -->
   <section class="scr fit launch" id="scr-multi">
-    <header class="shead"><button class="back" type="button" data-back>Retour</button><div><h2>Multijoueur</h2><p>Parties en ligne, publiques ou entre amis, jusqu'à 8 joueurs</p></div></header>
+    <header class="shead"><button class="back" type="button" data-back>Retour</button><div><h2>Multijoueur</h2><p>Parties en ligne, publiques ou entre amis, jusqu'à 12 joueurs</p></div></header>
     <div class="lbx">
       <div class="lb-left">
         <div class="lm-col" id="netList"></div>
@@ -2906,6 +2915,19 @@ body.touch #perf { top: auto; right: auto; left: var(--sl); bottom: var(--sb); }
     <h2 id="nlTitle">Quitter le salon ?</h2>
     <p id="nlMsg"></p>
     <div class="btns"><button id="nlStay" class="btn primary" type="button" data-focus>Rester dans le salon</button><button id="nlQuit" class="btn danger" type="button">Quitter le salon</button></div>
+  </div>
+</div>
+<div id="comun" class="hidden" role="dialog" aria-modal="true" aria-labelledby="comT">
+  <div class="nl-box">
+    <h2 id="comT">Entra a la partida</h2>
+    <div class="com-f">
+      <p>Todos caen en la misma partida y los equipos se reparten solos.</p>
+      <label for="comName">Tu usuario</label>
+      <input id="comName" type="text" maxlength="16" placeholder="Escribe tu usuario" autocomplete="nickname" autocapitalize="words" spellcheck="false" enterkeyhint="go">
+      <p id="comErr" role="alert"></p><p id="comN" role="status"></p>
+      <div class="btns"><button id="comMenu" class="btn" type="button">Menú</button><button id="comOtro" class="btn" type="button">Solo o sala privada</button><button id="comGo" class="btn primary" type="button" data-focus>Entrar</button></div>
+    </div>
+    <div class="com-w"><p id="comVa" role="status"></p><div class="btns"><button id="comNo" class="btn" type="button">Cancelar</button></div></div>
   </div>
 </div>
 <div id="ecoAsk" class="hidden" role="dialog" aria-modal="true" aria-labelledby="ecTitle">
