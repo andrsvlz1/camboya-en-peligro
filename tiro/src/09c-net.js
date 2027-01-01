@@ -923,6 +923,7 @@ function netApply(id, P) {
   e.health = clamp(numOr(s[11]), 0, 100);
   if (P.ak && typeof P.ak === 'object') NET.ak.set(id, P.ak); // événements appliqués par cet expéditeur, par expéditeur (netAckOf) : lu avant ses événements, qui le suivent dans le même état
   e.kills = P.k | 0; e.deaths = P.d | 0; e.assists = P.a | 0; e.score = P.sc | 0;
+  cabNet(e, P.cb);
   if (P.dr) fpvNet(e, P.dr);
   if (P.mk) mechaNet(e, P.mk);
   if (alive && !e.alive) {
@@ -1053,7 +1054,7 @@ function updateRemote(e, dt) {
     const ox = e.pos.x, oz = e.pos.z;
     e.pos.x += (tx - e.pos.x) * k; e.pos.z += (tz - e.pos.z) * k; e.pos.y += (N.tgt.y - e.pos.y) * k;
     if (e.pos.distanceTo(N.tgt) > 6) e.pos.copy(N.tgt);
-    e.vel.set((e.pos.x - ox) / Math.max(dt, 1e-3), 0, (e.pos.z - oz) / Math.max(dt, 1e-3));
+    e.vel.set((e.pos.x - ox) / Math.max(dt, 1e-3), 0, (e.pos.z - oz) / Math.max(dt, 1e-3)); cabRemoto(e);
     e.yaw += angDiff(e.yaw, N.yaw) * k; e.lookYaw = e.yaw; e.pitch += (N.pitch - e.pitch) * k;
     e.crouchAmt = damp(e.crouchAmt, e.crouch ? 1 : 0, 10, dt);
     e.slideAmt = damp(e.slideAmt || 0, e.slide ? 1 : 0, e.slide ? 12 : 7, dt); // comme ctlMove
@@ -1175,6 +1176,7 @@ function netPresence(e, now) {
     e.crouch ? ((e.slideT || 0) > 0 ? 2 : 1) : 0, e.sprinting ? 1 : 0, e.alive ? 1 : 0, (me ? VM.ads : e.arms.adsW) > 0.5 ? 1 : 0, Math.max(0, Math.round(e.health))];
   const p = { ts: Math.round(now), n: me ? NET.nick : e.name, t: e.team, w: me ? curW().def.id : armsW(e).def.id, g: me ? curW().def.key : armsW(e).def.key, s, f: me ? NET.shots : e.arms.shots, k: e.kills, d: e.deaths, a: e.assists, sc: e.score, sk: skinOf(e), ev: netEvList(e, now) };
   const dr = fpvPub(e); if (dr) p.dr = dr; // drone kamikaze en vol (08e-fpv.js)
+  const cb = cabPub(e); if (cb) p.cb = cb; // en el metrocable (02ys-cable.js)
   const mk = mechaPub(e); if (mk) p.mk = mk; // mecha posé (08f-mecha.js)
   if (!me) p.b = 1;
   else { // accusé (netPredHealth, netTradeOpen) : dernier événement appliqué de chaque expéditeur des 3 dernières secondes, avant une touche en attente

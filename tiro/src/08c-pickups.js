@@ -135,7 +135,7 @@ function updateDrops(dt) {
   // invite sous le réticule : la touche ou le bouton du mode d'entrée (actGlyph, 09x-invites.js) ; au doigt, le bouton Ramasser est à l'écran
   // à la manette, le ramassage est X maintenu (padReloadUse) : l'invite le dit, et un filet se remplit pendant l'appui
   const g = DROP.cur ? actGlyph('use') : '', a = DROP.cur && esc(A.slots[A.cur].def.name), b = DROP.cur && esc(DROP.cur.def.name), hold = inputMode() === 'pad';
-  const mp = mechaPrompt(); // à portée de son mecha, ou à bord : monter, descendre (08g-mecha-pilote.js)
+  const mp = mechaPrompt() || cabAviso(); // à portée de son mecha, ou à bord : monter, descendre (08g-mecha-pilote.js)
   const txt = mp ? mp : DROP.cur ? `${g ? (hold ? _t('Maintenir {0} pour échanger {1} contre {2}', g, a, b) : _t('{0} Échanger {1} contre {2}', g, a, b)) : _t('Échanger {0} contre {1}', a, b)}<i>${DROP.cur.mag} / ${DROP.cur.reserve}</i>` : DROP.msgT > 0 ? esc(DROP.msg) : '';
   const el = $('pickup');
   if (txt !== DROP.txt) { DROP.txt = txt; el.innerHTML = txt; el.style.opacity = txt ? 1 : 0; }

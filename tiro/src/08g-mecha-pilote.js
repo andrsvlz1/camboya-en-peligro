@@ -30,7 +30,7 @@ function mechaNear() {
 /* La commande d'usage (E, bouton, X maintenu) : descendre, ou monter ; faux si rien à faire (elle sert alors à ramasser une arme) */
 function mechaUse() {
   if (MECHA_P.me) { if (!MECHA_P.me.air) mechaExit(MECHA_P.me); return true; } // (pas en plein saut)
-  const me = mechaNear(); if (!me) return false;
+  const me = mechaNear(); if (!me) return cabUsa(); // o el metrocable
   mechaBoard(me); return true;
 }
 function mechaBoard(me) {

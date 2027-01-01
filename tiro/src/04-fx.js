@@ -185,7 +185,7 @@ function initFx() {
   }
   // poussière en suspension dans la lumière
   // poussière : uniquement autour de la caméra et assez grosse pour ne jamais tomber sous le pixel (sinon elle scintille)
-  const n = 160, g = new THREE.BufferGeometry(), p = new Float32Array(n * 3);
+  const n = COARSE ? 160 : 320, g = new THREE.BufferGeometry(), p = new Float32Array(n * 3);
   for (let i = 0; i < n; i++) { p[i * 3] = rand(-9, 9); p[i * 3 + 1] = rand(0.3, 4); p[i * 3 + 2] = rand(-9, 9); }
   g.setAttribute('position', new THREE.BufferAttribute(p, 3));
   // grains ronds et flous, jamais à moins de 2,5 m de l'œil : près de l'arme, ils passaient pour des pièces du modèle

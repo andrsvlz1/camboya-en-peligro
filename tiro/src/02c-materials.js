@@ -195,6 +195,9 @@ wmA = sampledDiffuseColor.a;
 diffuseColor.a = opacity;
 #endif
 vec3 wmN = vec3(0.0, 0.0, 1.0); float wmR = 1.0;
+#ifdef WM_CHARCO
+float wmWet = 0.0;
+#endif
 #ifdef WM_SPLAT
 {
   vec2 gp = wmGp; vec4 sp = wmSp;
@@ -216,6 +219,15 @@ vec3 wmN = vec3(0.0, 0.0, 1.0); float wmR = 1.0;
   wmN = normalize((n0.xyz * 2.0 - 1.0) * bw.x + (n1.xyz * 2.0 - 1.0) * bw.y + (n2.xyz * 2.0 - 1.0) * bw.z + (n3.xyz * 2.0 - 1.0) * bw.w);
   wmR = n0.a * bw.x + n1.a * bw.y + n2.a * bw.z + n3.a * bw.w; wmR = mix(wmR, 1.0, sp.a * 0.5);
   wmA = bw.x;
+#ifdef WM_CHARCO
+  // pavimento húmedo por manchas, y charcos donde la calle es casi plana: más oscuro, liso y brillante
+  float hu = texture2D(tMacro, vWPos.xz * 0.043 + 0.21).r * 0.65 + texture2D(tMacro, vWPos.xz * 0.16).g * 0.35, duro = bw.y + bw.z * 0.7;
+  float llano = smoothstep(0.965, 0.995, vWNor.y);
+  wmWet = clamp(smoothstep(0.46, 0.6, hu) * 0.45 + smoothstep(0.55, 0.62, hu) * llano * 0.55, 0.0, 1.0) * duro;
+  diffuseColor.rgb *= mix(1.0, 0.62, wmWet);
+  wmN = normalize(mix(wmN, vec3(0.0, 0.0, 1.0), smoothstep(0.5, 0.95, wmWet) * 0.95));
+  wmR = mix(wmR, mix(0.45, 0.07, smoothstep(0.5, 0.95, wmWet)), smoothstep(0.05, 0.5, wmWet));
+#endif
 }
 #endif
 float wmDust = 0.0;
@@ -329,6 +341,9 @@ const WM_AO = `{
   reflectedLight.indirectDiffuse += volLamp(vq) * material.diffuseColor * mix(0.55, 1.0, vAoc); // lampes du décor (02e-light.js)
   float dNV = saturate( dot( geometry.normal, geometry.viewDir ) );
   reflectedLight.indirectSpecular *= computeSpecularOcclusion( dNV, sky, material.roughness );
+#ifdef WM_CHARCO
+  reflectedLight.indirectSpecular *= 1.0 + 0.9 * wmWet;
+#endif
 }`;
 /* Vitre d'une pièce (windowJoinery, 02d-archi.js) : un verre qui ne reflète que selon l'angle (Fresnel, celui de three.js : 4 % de face,
    presque tout en rasant ; matière lisse, non métallique, sans couleur propre) et, derrière, la pièce dessinée dans le shader (« interior
@@ -467,8 +482,9 @@ function volumeLit(m) {
    Par défaut, celui de Khamsin : sable, pavés, dalles, asphalte. */
 const GROUND_SABLE = { base: 'sand', l1: 'cobble', l2: 'pavers', l3: 'asphalt', pom: [0, 0.04, 0, 0], dirt: [0.84, 0.8, 0.76], mul: 1, env: 0.35 };
 function groundMat(splat, bounds, L = GROUND_SABLE) {
-  const m = worldMat({ tex: L.base, rough: 1, env: L.env, macro: 0.28 });
+  const m = worldMat({ tex: L.base, rough: 1, env: L.env, macro: L.macro || 0.28 });
   m.defines.WM_SPLAT = '';
+  if (L.charco && !RQ.q.lean && !TEX_LEAN) m.defines.WM_CHARCO = ''; // calle recién llovida (Juan XXIII, computador)
   if (POM.on) m.defines.WM_POM = '';
   // sol : 16 unités de texture avec les normales des couches et l'environnement brillant, plus que les 13 d'un Pixel (TEX_LEAN, 01a-gpu.js) : sans les
   // trois normales de couches et sans la cube map brillante, 12

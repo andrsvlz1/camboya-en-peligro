@@ -294,7 +294,7 @@ function playerShotFx(d, ads, f, muzzle, kv, kh, hitAny) {
 /* ---------- Mise à jour ---------- */
 function updatePlayer(dt, now) {
   const e = PL.ent;
-  if (!e.alive) { updateDeadPlayer(dt); return; }
+  if (!e.alive) { FinalShader.uniforms.uMb.value.w = 0; updateDeadPlayer(dt); return; }
   const w = curW(), d = w.def;
   // regard
   if (KS.map.open) { ksMapMouse(mouseDX, mouseDY); mouseDX = 0; mouseDY = 0; }
@@ -333,7 +333,8 @@ function updatePlayer(dt, now) {
   if (hold) PL.queued = false; // un tir demandé pendant le décompte ne part pas au départ (une gâchette tenue, si)
   e.busy = busy(); e.blockSprint = !!PL.nadeState; e.sprintBusyOk = KS_PHONE.has(KS.mode);
   e.yaw = PL.yaw; e.pitch = PL.pitch;
-  const mv = ctlMove(e, dt);
+  if (CAB.k >= 0) { I.mx = I.mz = 0; I.jump = I.sprint = false; } // en el metrocable: se camina dentro de la cabina (02ys-cable.js)
+  const mv = ctlMove(e, dt); cabMueve(e, dt, st, fw);
   if (voidCheck(e) || ringCheck(e, dt)) return; // tombé dans le vide (îles flottantes), ou resté trop longtemps hors de la zone ronde
   // fin d'une glissade au sol (hors saut) : le joueur reste accroupi ; Maj en avançant, saut ou C le relèvent
   if (PL.wasSliding && !(e.slideT > 0) && !mv.jumped && e.onGround && e.alive) PL.crouchToggle = true;
@@ -427,7 +428,7 @@ function updatePlayer(dt, now) {
   if (e.health < 40) { PL.heartT -= dt; if (PL.heartT <= 0) { sfxHeart(); PL.heartT = 0.9; } }
   PL.suppress = Math.max(0, PL.suppress - dt * 0.8);
   PL.ent.pitch = PL.pitch; PL.ent.yaw = PL.yaw;
-  applyCamera(dt, now, scoped);
+  applyCamera(dt, now, scoped); if (!COARSE) moveBlur(e, dt);
   // soleil sur l'arme : visible si le rayon vers le soleil est libre
   if ((PL.sunTick = (PL.sunTick || 0) + 1) % 6 === 0) {
     const h = rayWorld(camera.position.x, camera.position.y, camera.position.z, SUN_DIR.x, SUN_DIR.y, SUN_DIR.z, 120);
@@ -455,6 +456,14 @@ function updatePlayer(dt, now) {
   if (KNIFE_DEBUG) KNIFE_DEBUG(rigS, dt); // banc de réglage du couteau (?couteau=1)
   if (NADE_DEBUG) NADE_DEBUG(rigS, dt); // banc de réglage des grenades (?grenade=1)
   updateRigs(dt, rigS);
+}
+/* Desenfoque de movimiento (pasada final): cuánto giró la vista en esta imagen y a qué velocidad va el jugador; nada al apuntar */
+const MBL = { yaw: 0, pit: 0, r: 0 };
+function moveBlur(e, dt) {
+  const f = camera.fov * Math.PI / 180, k = 0.45 * clamp(0.0167 / Math.max(dt, 0.004), 0.3, 1.6) * (1 - VM.ads), dy = angDiff(MBL.yaw, PL.yaw), dp = PL.pitch - MBL.pit; MBL.yaw = PL.yaw; MBL.pit = PL.pitch;
+  const v = hyp(e.vel.x, e.vel.z); MBL.r = damp(MBL.r, e.slideT > 0 ? 0.05 : v > 5.5 ? 0.028 : 0, 6, dt);
+  const x = Math.abs(dy) > 0.6 ? 0 : clamp(dy / (f * camera.aspect) * k, -0.03, 0.03), y = Math.abs(dp) > 0.6 ? 0 : clamp(-dp / f * k, -0.03, 0.03), r = MBL.r * (1 - VM.ads);
+  FinalShader.uniforms.uMb.value.set(x, y, r, Math.abs(x) + Math.abs(y) > 0.0015 || r > 0.003 ? 1 : 0);
 }
 /* Poussière soulevée derrière les pieds pendant la glissade */
 function slideDust(e, dt) { // e : le joueur ou un bot

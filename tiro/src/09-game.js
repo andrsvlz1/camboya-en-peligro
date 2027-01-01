@@ -735,6 +735,7 @@ function matchTick(dt, bg) {
   for (let i = MATCH.events.length - 1; i >= 0; i--) if (MATCH.events[i].t <= t) { const ev = MATCH.events[i]; MATCH.events.splice(i, 1); ev.fn(); }
   uavTick(dt);
   if (!fin && !hold) modeUpdate(dt);
+  cabPaso(hold ? 0 : dt);
   pfrLap(3); updatePlayer(dt, t); pfrLap(0); // pfrLap : étapes de l'enregistreur de performances (09zo-perfs.js)
   botsTick(dt, t); pfrLap(1);
   updateNades(dt); updateThrowKnives(dt); updateSmokes(dt); updateDrops(dt); updateProps(dt); pfrLap(2);

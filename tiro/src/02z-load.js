@@ -31,7 +31,7 @@ async function skyPhotoLoad(P) {
   const t = d && (await new Promise((res) => new THREE.TextureLoader().load(d.map, res, undefined, () => res(null))));
   if (!t) return;
   t.wrapS = THREE.RepeatWrapping; t.wrapT = THREE.ClampToEdgeWrapping; t.generateMipmaps = false; t.minFilter = t.magFilter = THREE.LinearFilter;
-  SKYP.tex = t; SKYP.P = P; SkyShader.uniforms.tSky.value = t; SkyShader.uniforms.uSkyP.value.set(P.rot || 0, P.gain || 1, 0, 0);
+  SKYP.tex = t; SKYP.P = P; SkyShader.uniforms.tSky.value = t; SkyShader.uniforms.uSkyP.value.set(P.rot || 0, P.gain || 1, 0, P.tibio || 0);
   skyMat.defines.SKY_PHOTO = ''; skyMat.needsUpdate = true;
 }
 function skyPhotoUpdate(t) {

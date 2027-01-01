@@ -625,6 +625,8 @@ const SkyShader = {
       if (h > -0.01) {
         vec2 st = vec2(fract(atan(d.z, d.x) * 0.15915494 + 0.5 + uSkyP.x), asin(clamp(h, 0.0, 1.0)) * 0.63661977);
         vec3 ph = pow(texture2D(tSky, st).rgb, vec3(2.2)) * uSkyP.y;
+        // uSkyP.w : hora dorada sobre una foto de día: nubes y horizonte tibios, más hacia el sol (Juan XXIII)
+        if (uSkyP.w > 0.0) { float cl = smoothstep(0.1, 0.75, dot(ph, vec3(0.33))), cs = max(0.0, dot(normalize(d.xz + 1e-4), normalize(sunDir.xz))); float wk = uSkyP.w * clamp((1.0 - smoothstep(0.0, 0.5, h)) * (0.45 + 0.55 * cs) + cl * 0.5, 0.0, 1.0); ph *= mix(vec3(1.0), vec3(1.34, 0.98, 0.66), wk); ph += vec3(0.5, 0.24, 0.08) * uSkyP.w * pow(cs, 6.0) * (1.0 - smoothstep(0.0, 0.45, h)); }
         col = mix(col, ph, smoothstep(-0.005, 0.035, h) * (1.0 - uSkyP.z)); // uSkyP.z : la photo s'efface devant le ciel calculé (tempête de Simoun)
       }
 #else
@@ -725,7 +727,7 @@ if (CSM_HW.on) {
 		c.xyz /= c.w; c.z += bias;
 		return c.x >= 0.0 && c.x <= 1.0 && c.y >= 0.0 && c.y <= 1.0 && c.z <= 1.0;
 	}
-	float csmTap( sampler2DShadow m, vec2 base, float u, float v, vec2 inv, float z ) { return texture( m, vec3( base + vec2( u, v ) * inv, z ) ); }
+	float csmTap( sampler2DShadow m, vec2 base, float u, float v, vec2 inv, float z ) { return texture( m, vec3( base + vec2( u, v ) * inv${COARSE ? '' : ' * 1.5'}, z ) ); }
 	// filtre en tente de 5 x 5 texels en 9 lectures comparées et interpolées (Castaño, « optimized PCF »)
 	float csmShadow5( sampler2DShadow m, vec2 size, float bias, vec4 c ) {
 		if ( ! csmCoord( c, bias ) ) return 1.0;
@@ -913,7 +915,7 @@ const FinalShader = {
     tBloom: { value: null }, uBloom: { value: 1 }, tRays: { value: null }, uSharp: { value: 0 }, uTexel: { value: new THREE.Vector2(1, 1) },
     uGradeLo: { value: new V3(...ATMO_DEFAULT.grade.lo) }, uGradeHi: { value: new V3(...ATMO_DEFAULT.grade.hi) }, uRayTint: { value: new V3(...ATMO_DEFAULT.rays) },
     uSat: { value: 1.1 }, uCon: { value: 1.07 }, uVig: { value: 0.85 }, uLift: { value: 0 },
-    uRS: RS.u, uRY: RS.ry,
+    uRS: RS.u, uRY: RS.ry, uMb: { value: new THREE.Vector4(0, 0, 0, 0) }, // desenfoque: giro de la vista (x, y), velocidad (radial), encendido
   },
   /* visibilité du soleil (reflets d'optique) : la même pour tout l'écran, lue une fois par sommet du triangle plein
      écran plutôt qu'à chaque pixel (10 lectures de texture de moins par pixel quand le soleil est à l'écran) */
@@ -932,7 +934,7 @@ const FinalShader = {
     }`,
   fragmentShader: `
     uniform sampler2D tDiffuse, tBloom, tRays; uniform float uTime,uDamage,uHurt,uDesat,uFlash,uExposure,uAberr,uScope,uSunOn,uRays,uBloom,uSharp; uniform vec2 uRes, uSun, uTexel;
-    uniform vec3 uGradeLo, uGradeHi, uRayTint; uniform float uSat, uCon, uVig, uLift; uniform vec4 uRS, uRY;
+    uniform vec3 uGradeLo, uGradeHi, uRayTint; uniform float uSat, uCon, uVig, uLift; uniform vec4 uRS, uRY, uMb;
     varying vec2 vUv; varying float vSunVis;
     ${RS_GLSL}
     float hsh(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7)))*43758.5453); }
@@ -1018,7 +1020,13 @@ const FinalShader = {
         col.g = src(uv).g;
         col.b = src(uv + cd*ab).b;
       }
-      // halo lumineux (bloom) : ajouté ici plutôt que dans l'image multi-échantillonnée, même décalage chromatique
+${COARSE ? '' : `      // desenfoque de movimiento: al girar rápido y al correr; el arma y el centro de la pantalla quedan nítidos
+      if (uMb.w > 0.0) {
+        float mk = smoothstep(0.26, 0.6, length((uv - vec2(0.7, 0.1)) * vec2(1.0, 0.85))) * smoothstep(0.015, 0.12, r2);
+        vec2 mv = (uMb.xy + cd * uMb.z) * mk;
+        if (dot(mv, mv) > 4e-7) { vec3 ac = col; for (int i = 0; i < 6; i++) ac += src(clamp(uv + mv * (float(i) / 5.0 - 0.5), 0.001, 0.999)); col = ac / 7.0; }
+      }
+`}      // halo lumineux (bloom) : ajouté ici plutôt que dans l'image multi-échantillonnée, même décalage chromatique
       col += vec3(texture2D(tBloom, uv - cd*ab).r, texture2D(tBloom, uv).g, texture2D(tBloom, uv + cd*ab).b) * uBloom;
       // rayons crépusculaires : calculés en demi-résolution par RaysPass
       if (uSunOn * uRays > 0.001) {

@@ -23,7 +23,7 @@ function j2Capa(x, z) {
   const S = J23.suelo, i = Math.floor((x + S.x) * S.p), j = Math.floor((z + S.z) * S.p); if (i < 0 || j < 0 || i >= S.x * 2 * S.p || j >= S.z * 2 * S.p) return [0, 0];
   const v = J2.suelo[j * S.x * 2 * S.p + i]; return [(v >> 4) / 15, (v & 15) / 15];
 }
-const GROUND_J23 = { base: 'lawn', l1: 'via', l2: 'cemento', l3: 'dirt', pom: [0, 0, 0, 0], dirt: [0.5, 0.42, 0.33], mul: 0, env: 0.4 };
+const GROUND_J23 = { charco: !COARSE, macro: 0.5,  base: 'lawn', l1: 'via', l2: 'cemento', l3: 'dirt', pom: [0, 0, 0, 0], dirt: [0.5, 0.42, 0.33], mul: 0, env: 0.4 };
 function j2Ground() {
   const S = SPLAT, W = S.w * S.ppm, H = S.d * S.ppm, out = new Uint8Array(W * H * 4), N = makeNoise(2323);
   for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
@@ -46,18 +46,35 @@ const j2Hex = (h) => { h = h.replace('#', ''); return [0, 2, 4].map((k) => parse
 /* ---------- Geometría exacta del barrio (dist/j23/barrio.bin, sacada de nuestro juego con medellin/web/js/exportar.js) ---------- */
 Object.assign(TEXSCALE, { bloque: 2.4, bloquep: 2.4, revoque: 2.78, pavimento: 2.38, asfalto: 3.125, via: 3.9, cemento: 3.0, tejagris: 2.2 });
 const J2_MAT = { c0: 'bloque', c1: 'revoque', c2: 'revoque', c3: 'bloquep', c4: 'bloquep', c5: 'teja', c6: 'zincj', lam: 'pintado', lamv: 'glass', c7: 'revoque', c8: 'revoque', c9: 'revoque', mate: 'revoque', losa: 'revoque', metal: 'pintado', vidrio: 'glass' };
+function j2Hoja(m) {
+  const base = m.userData.patch; m.defines.WM_LEAF = ''; m.defines.J2_HOJA = '';
+  m.userData.patch = (s) => {
+    base(s); Object.assign(s.uniforms, WIND_U); leafLight(s);
+    s.fragmentShader = s.fragmentShader.replace('vec3( 1.0, 1.1, 0.45 ) * ( pow( back, 3.0 ) * 0.55 + 0.04 )', 'vec3( 1.0, 0.98, 0.5 ) * ( pow( back, 4.0 ) * 0.13 + 0.01 )'); // hoja gruesa: deja pasar menos
+    s.fragmentShader = s.fragmentShader.replace('reflectedLight.directDiffuse += dotNL * directLight.color', 'reflectedLight.directDiffuse += 0.8 * dotNL * directLight.color');
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\n' + WIND_HEAD).replace('#include <begin_vertex>', `#include <begin_vertex>
+#ifdef USE_INSTANCING
+{ vec3 wp = (modelMatrix * instanceMatrix * vec4(transformed, 1.0)).xyz; float h = clamp(transformed.y * 0.3, 0.0, 1.0); if (distance(wp, cameraPosition) < 70.0) transformed += windDisp(wp, vec3(0.12, 0.08, 0.02) * h); }
+#endif`);
+  };
+  m.onBeforeCompile = m.userData.patch;
+}
 function j2Materiales(M) {
   makeFdMaterials(M); const D = THREE.DoubleSide;
   // relieve plano: con él, todos los materiales del barrio usan programas que ya usa el juego original. Sin relieve y a dos caras, un Adreno 750 los rechaza
   const px = (a) => { const t = new THREE.DataTexture(new Uint8Array(a), 1, 1, THREE.RGBAFormat); t.needsUpdate = true; return t; }, plano = () => px([128, 128, 255, 255]);
   TEX.liso = { map: px([255, 255, 255, 255]), normal: plano() }; TEXSCALE.liso = 1;
-  M('bloque', { tex: 'bloque', grime: 0.55, streak: 0.7, dust: 0.12, macro: 0.5, side: D });
-  M('bloquep', { tex: 'bloquep', grime: 0.45, streak: 0.7, dust: 0.1, macro: 0.4, side: D });
-  M('revoque', { tex: 'revoque', grime: 0.4, streak: 0.75, dust: 0.1, macro: 0.4, side: D });
-  M('teja', { tex: 'tejagris', macro: 0.3, side: D });
-  M('zincj', { tex: 'corrugated', metal: 0.25, ma: true, env: 0.6, macro: 0.3, side: D });
+  // ruido grande que rompe lo parejo (macro, grime, streak), relieve de la textura más hondo (normalScale) y ondas del revoque hecho a mano (relief)
+  M('bloque', { tex: 'bloque', grime: 0.75, streak: 0.85, dust: 0.14, macro: 0.72, normalScale: 1.7, relief: COARSE ? 0 : 0.1, side: D });
+  M('bloquep', { tex: 'bloquep', grime: 0.65, streak: 0.85, dust: 0.12, macro: 0.6, normalScale: 1.7, relief: COARSE ? 0 : 0.1, side: D });
+  M('revoque', { tex: 'revoque', grime: 0.7, streak: 0.95, dust: 0.12, macro: 0.62, normalScale: 1.6, relief: COARSE ? 0 : 0.3, side: D });
+  M('teja', { tex: 'tejagris', macro: 0.55, normalScale: 1.5, side: D });
+  M('zincj', { tex: 'corrugated', metal: 0.35, ma: true, env: 0.9, macro: 0.5, side: D });
   M('mata', { tex: 'liso', rough: 0.8, env: 0.35, macro: 0.15, side: D });
   for (const k of ['oak', 'ash']) { TEX['hoja_' + k] = { map: J2.hojas[k], normal: plano() }; TEXSCALE['hoja_' + k] = 1; M('hoja_' + k, { tex: 'hoja_' + k, cut: 0.42, rough: 0.8, env: 0.35, macro: 0.1, scale: 1 }); }
+  // computador: hojas que dejan pasar el sol por detrás y se mueven con el viento. En celular se quedan los programas de siempre (un Adreno 750 rechazó los nuevos)
+  M('mataviva', { tex: 'liso', rough: 0.8, env: 0.35, macro: 0.15, side: D });
+  if (!COARSE) for (const k of ['mataviva', 'hoja_oak', 'hoja_ash']) j2Hoja(MAT[k]);
   M('pintado', { tex: 'liso', rough: 0.5, metal: 0.2, env: 0.5, macro: 0.05, side: D });
 }
 async function j2Archivo(n) {
@@ -104,7 +121,7 @@ function j2Mallas() {
         const i = x[f + k]; let r = mapa.get(i);
         if (r === undefined) {
           const X = p[i * 3] * q, Y = p[i * 3 + 1] * q, Z = p[i * 3 + 2] * q, nx = n[i * 3] / 127, ny = n[i * 3 + 1] / 127, nz = n[i * 3 + 2] / 127, pl = Math.abs(ny) > 0.6, l = hyp(nx, nz) || 1, s = 1 / (M.uvS || 1);
-          const ao = lejos || pl ? 1 : lerp(0.7, 1, smoothstep(-0.1, 1.2, Y - gy0(X, Z)));
+          const ao = lejos || pl ? 1 : lerp(0.5, 1, smoothstep(-0.1, 1.5, Y - gy0(X, Z)));
           r = B.vert(X, Y, Z, nx, ny, nz, (pl ? X : (X * nz - Z * nx) / l) * s, (pl ? -Z : Y) * s, vid ? 0.05 : Math.min(1, J2_SL[c[i * 3]] * e), vid ? 0.06 : Math.min(1, J2_SL[c[i * 3 + 1]] * e), vid ? 0.07 : Math.min(1, J2_SL[c[i * 3 + 2]] * e), ao); mapa.set(i, r);
         }
         v[k] = r;
@@ -130,7 +147,7 @@ function j2Plantas() {
       if (!I.length) continue; const G = new GeoBuf(v.n, I.length);
       for (let i = 0; i < v.n; i++) G.vert(v.p[i * 3], v.p[i * 3 + 1], v.p[i * 3 + 2], v.no[i * 3], v.no[i * 3 + 1], v.no[i * 3 + 2], v.u ? v.u[i * 2] : 0, v.u ? v.u[i * 2 + 1] : 0, foto ? 1 : v.c[i * 3], foto ? 1 : v.c[i * 3 + 1], foto ? 1 : v.c[i * 3 + 2], 1);
       for (let f = 0; f < I.length; f += 3) G.tri(I[f], I[f + 1], I[f + 2]);
-      const base = G.geometry(), mat = MAT[foto ? 'hoja_' + v.mapa : 'mata'], m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), Y = new V3(0, 1, 0), co = new THREE.Color();
+      const base = G.geometry(), mat = MAT[foto ? 'hoja_' + v.mapa : COARSE ? 'mata' : 'mataviva'], m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), Y = new V3(0, 1, 0), co = new THREE.Color();
       for (const [c, L] of cel) {
         const g = new THREE.BufferGeometry(); for (const a in base.attributes) g.setAttribute(a, base.attributes[a]); g.setIndex(base.index);
         const o = new THREE.InstancedMesh(g, mat, L.length); let y0 = 1e9, y1 = -1e9;
@@ -169,6 +186,7 @@ function juan23Level() {
   }));
   M.restore();
   J23.carros.forEach(([t, x, z, r, c]) => { if (t !== 'moto') vehicle(PF.car(t === 'carro' ? 'hatch' : 'suv'), x, gy0(x, z), z, (-r * Math.PI) / 180, { tint: c ? j2Hex(c) : [0.8, 0.8, 0.78] }); else M.place(PF.moped(), x, gy0(x, z), z, (r * Math.PI) / 180, { tint: [0.16, 0.16, 0.18] }); });
+  cabNivel(); // metrocable (02ys-cable.js)
   const N = makeNoise(77);
   j2Plantas(); J2.bin.g = J2.bin.v = J2.bin.ch = null; // ya está en la tarjeta gráfica
   reliefMesh(142, 760, { tint: [1, 1, 1], tintAt: (x, z) => {
@@ -197,9 +215,14 @@ function j2Bases(D) {
   D.dom = [0.2, 0.5, 0.8].map((t) => cerca(V, A[0] + (B[0] - A[0]) * t, A[2] + (B[2] - A[2]) * t)).map((p) => [p[0], p[2]]);
   J2.red = { unida: R.length, via: V.length, total: N.length, bases: Math.round(hyp(A[0] - B[0], A[2] - B[2])), poi: POI.length };
 }
-const ATMO_J23 = Object.assign({}, ATMO_FD, {
-  sun: [0.5, 0.66, 0.34], sunColor: 0xfff1da, sunI: 2.1, hdri: null, envGround: 0x6b5a48, hemi: [0xe2e4e6, 0x8a7460, 0.6], vmHemi: [0xdcdcd8, 0x6a5a48], vmSun: 0xfff1da, fog: [0.7, 0.78, 0.86], fogD: 0.0016, fogH: [60, 0], fogSun: 0.15,
-  bounce: [1.25, 1.08, 0.92], grade: { lo: [0.96, 0.98, 1.03], hi: [1.03, 1.01, 0.96], exp: 0.74, sat: 0.94, con: 1.05 },
+/* Tarde dorada: sol bajo al occidente, sombras largas, bruma tibia que se enciende a contraluz y rayos del sol (computador) */
+const ATMO_J23 = Object.assign({}, ATMO_DEFAULT, {
+  sun: [-0.74, 0.42, 0.42], sunColor: 0xffc78f, sunI: 3.1, vmSun: 0xffcb98, hdri: COARSE ? null : 'sunset',
+  fog: [0.8, 0.7, 0.6], fogD: 0.0021, fogH: [60, 0], fogSun: 0.34,
+  hemi: [0xc2d0e8, 0x8c6a4c, 0.6], vmHemi: [0xbccbe6, 0x7a5a40], envGround: 0x6b5240,
+  bounce: [1.5, 1.14, 0.82], dust: [0.84, 0.72, 0.58], motes: [1.6, 1.2, 0.78],
+  grade: { lo: [0.93, 0.98, 1.07], hi: [1.06, 1.0, 0.91], exp: 0.93, sat: 0.97, con: 1.09 }, rays: [1.0, 0.74, 0.46], raysThr: 2.0, raysCap: 3.5,
+  bloom: [0.28, 0.5, 1.3], aoFloor: 0.27,
 });
 const J2_TEX = ['bloque', 'bloquep', 'revoque', 'via', 'cemento', 'tejagris', 'lawn', 'dirt', 'steel', 'plaster', 'concrete', 'wood', 'paintwood', 'rollshutter', 'canvas'];
 const j2Def = (id, S) => ({
@@ -210,11 +233,11 @@ const j2Def = (id, S) => ({
   sound: { pack: 'amb_floreal', bed: 0.3, spots: [{ id: 'a_bird', every: [6, 14], gain: 0.22, dist: [10, 30], y: [4, 10] }] },
   art: { cam: [22, 24, 30], look: [18, 14, -20], fov: 60 }, landmarks: [], splat: { x0: -152, z0: -162, w: 304, d: 324, ppm: 2 }, far: 760,
   build() { bendInit(MAP); juan23Level(); }, nav() { j2Bases(this); }, // solo puntos a los que se llega caminando
-  update(t, dt) { floraUpdate(t, dt); j2Vista(); }, unload() { bendClear(); J2.matas = null; },
+  update(t, dt) { floraUpdate(t, dt); j2Vista(); cabDibuja(dt); }, unload() { bendClear(); J2.matas = null; cabFin(); },
   spawns: [], spawnsB: [], poi: [], dom: [[0, 0], [0, 0], [0, 0]], yo: null, mecha: [],
   lane: (x) => (x < -17 ? 'L' : x > 17 ? 'E' : 'M'), sniper: null, coverZ: 50, heli: [50, 60], cam: 70, camY: 62,
   surface: (p) => { const c = j2Capa(p.x, p.z); return c[0] > 0.5 || c[1] > 0.5 || j2Piso(p.x, p.z) > -500 || p.y > j2H(p.x, p.z) + 0.3 ? 'concrete' : 'grass'; },
   zones: id === 's99cc' ? [['Estación Juan XXIII', 48, 95, -105, -66], ['Calle 48F', 40, 95, -66, 60], ['Calle 48EE', -36, -8, -52, 52], ['Carrera 99cc', 8, 36, -52, 30], ['Callejones de abajo', -95, -36, -52, 52], ['La curva', -8, 52, 24, 52], ['Juan XXIII', -95, 95, -105, 105]] : [[S.n, -95, 95, -105, 105]],
-  atmo: ATMO_J23, skyPhoto: { key: 'kloofendal_48d', rot: 0.35, gain: 1.4 },
+  atmo: ATMO_J23, skyPhoto: { key: 'sunflowers', rot: 0.68, gain: 1.5, tibio: 1 },
 });
 for (const id in J2_SECTORES) MAP_DEFS[id] = j2Def(id, J2_SECTORES[id]);

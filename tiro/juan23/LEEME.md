@@ -10,6 +10,8 @@ Sectores: `juan23/sectores.json` (nombre y centro). Para rehacer o agregar uno (
 4. Agregarlo a `MAPS` (`src/02-map.js`), foto en `assets/maps/<id>.webp`, y `python3 publica.py`.
 Bases y rutas: `j2Bases` (`src/02yq-juan23.js`). En `s99cc` el jugador siempre sale en el punto de Street View (`yo`). Pruebas: `dist/vistas.js` (`todo`, `simula`, `dron`).
 
+Metrocable: `src/02ys-cable.js` (cables, cabinas, ascensor y viaje) con el recorrido de `src/02yr-cable-datos.js`, que sale de `juan23/cable.py`. Un sector nuevo toma su `c` y `base` de `sectores.json`: correr `cable.py` después de agregarlo.
+
 ## Publicar por Cloudflare (túnel gratuito)
 1. `python3 servidor.py 8020 pub wifi` (sin `wifi` solo abre en este computador).
 2. `cloudflared tunnel --config /dev/null --no-autoupdate --protocol http2 --url http://127.0.0.1:8020`
